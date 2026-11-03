@@ -1,0 +1,45 @@
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import SideNav from "./components/SideNav";
+import Hero from "./components/Hero";
+import Integrations from "./components/Integrations";
+import About from "./components/About";
+import Services from "./components/Services";
+import Mission from "./components/Mission";
+import Challenges from "./components/Challenges";
+import ResultsSlider from "./components/ResultsSlider";
+import Approach from "./components/Approach";
+import Team from "./components/Team";
+import CaseStudies from "./components/CaseStudies";
+import Insights from "./components/Insights";
+import Calculator from "./components/Calculator";
+import Testimonials from "./components/Testimonials";
+import FAQ from "./components/FAQ";
+import FinalCTA from "./components/FinalCTA";
+
+export default function Home() {
+  return (
+    <>
+      <Header />
+      <SideNav />
+      <main id="top">
+        <Hero />
+        <Integrations />
+        <About />
+        <Services />
+        <Mission />
+        <Challenges />
+        <ResultsSlider />
+        <Approach />
+        <Team />
+        <CaseStudies />
+        <Insights />
+        <Calculator />
+        <Testimonials />
+        <FAQ />
+        <FinalCTA />
+      </main>
+      <Footer />
+    </>
+  );
+}
