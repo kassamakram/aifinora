@@ -2796,13 +2796,20 @@
           height: 72px;
         }
         .header-inner {
-          padding: 0 22px;
+          gap: 16px;
+          padding: 0 16px;
         }
         .brand img {
-          width: 165px;
+          width: min(165px, calc(100vw - 120px));
         }
         .mobile-toggle {
-          display: block;
+          display: inline-flex;
+          flex: 0 0 44px;
+          align-items: center;
+          justify-content: center;
+          width: 44px;
+          height: 44px;
+          padding: 0;
         }
         .nav {
           display: none;
@@ -2810,6 +2817,11 @@
           left: 0;
           right: 0;
           top: 72px;
+          height: auto;
+          max-height: calc(100vh - 72px);
+          max-height: calc(100dvh - 72px);
+          overflow-y: auto;
+          overscroll-behavior: contain;
           background: white;
           flex-direction: column;
           align-items: stretch;
