@@ -106,27 +106,30 @@ export default function Header() {
           <div
             className={`services-menu-group ${isServicesOpen ? "expanded" : ""}`}
             onMouseEnter={() => {
-              if (window.matchMedia("(min-width: 901px)").matches) {
+              if (window.matchMedia("(min-width: 781px)").matches) {
                 setIsServicesOpen(true);
               }
             }}
             onMouseLeave={(event) => {
+              const nextTarget = event.relatedTarget;
               if (
-                window.matchMedia("(min-width: 901px)").matches &&
+                window.matchMedia("(min-width: 781px)").matches &&
+                !(nextTarget instanceof Node &&
+                  event.currentTarget.contains(nextTarget)) &&
                 !event.currentTarget.contains(document.activeElement)
               ) {
                 setIsServicesOpen(false);
               }
             }}
             onFocusCapture={() => {
-              if (window.matchMedia("(min-width: 901px)").matches) {
+              if (window.matchMedia("(min-width: 781px)").matches) {
                 setIsServicesOpen(true);
               }
             }}
             onBlurCapture={(event) => {
               if (
                 !event.currentTarget.contains(event.relatedTarget as Node | null) &&
-                (window.matchMedia("(max-width: 900px)").matches ||
+                (window.matchMedia("(max-width: 780px)").matches ||
                   !event.currentTarget.matches(":hover"))
               ) {
                 setIsServicesOpen(false);
@@ -170,7 +173,11 @@ export default function Header() {
                       {group.services.map((service) => (
                         <li key={service.slug}>
                           <Link
-                            href={`/services#${service.slug}`}
+                            href={
+                              service.slug === "ask-finora"
+                                ? "/ask-finora"
+                                : `/services#${service.slug}`
+                            }
                             onClick={closeMobileMenu}
                           >
                             {service.name}
