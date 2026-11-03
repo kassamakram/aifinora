@@ -198,8 +198,8 @@ export default function Header() {
           <Link href="/#team" onClick={closeMobileMenu}>
             Team
           </Link>
-          <Link href="/#faq" onClick={closeMobileMenu}>
-            FAQs
+          <Link href="/contact-us" onClick={closeMobileMenu}>
+            Contact 
           </Link>
         </nav>
         <a
