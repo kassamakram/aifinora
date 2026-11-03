@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import SideNav from "./components/SideNav";
@@ -16,6 +17,12 @@ import Calculator from "./components/Calculator";
 import Testimonials from "./components/Testimonials";
 import FAQ from "./components/FAQ";
 import FinalCTA from "./components/FinalCTA";
+
+export const metadata: Metadata = {
+  title: "AI Finora | AI-Powered Financial Clarity",
+  description:
+    "Get expert bookkeeping, financial reporting, and intelligent automation with AI Finora. Make every number move your business forward.",
+};
 
 export default function Home() {
   return (
