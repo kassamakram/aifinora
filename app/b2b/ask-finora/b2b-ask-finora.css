@@ -4691,3 +4691,7 @@
   
 
   
+.hero {
+    margin-top: 0 !important;
+    padding-bottom: 0px;
+}
