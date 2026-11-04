@@ -176,7 +176,9 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
-                                : `/services#${service.slug}`
+                                : service.slug === "ask-finora-for-business"
+                                  ? "/b2b/ask-finora"
+                                  : `/services#${service.slug}`
                             }
                             onClick={closeMobileMenu}
                           >
