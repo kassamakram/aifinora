@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import EcosystemSlider from "./EcosystemSlider";
 import "./about.css";
 
 const companyHighlights = [
@@ -25,7 +26,7 @@ export default function AboutPage() {
   return (
     <>
       <Header />
-      <main>
+      <main className="about-page">
         <section className="about-hero" aria-labelledby="about-hero-title">
           <img
             className="about-hero__image"
@@ -119,301 +120,420 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="about-page-section about-page-section--center" aria-labelledby="about-journey-title">
-          <div className="about-page-container">
-            <span className="about-page-eyebrow">Our Story</span>
+        <section className="about-journey" aria-labelledby="about-journey-title">
+          <div className="about-journey__heading">
+            <span className="about-journey__eyebrow">Our Story</span>
             <h2 id="about-journey-title">
               The Story Behind <span>AI Finora</span>
             </h2>
-            <p className="about-page-lead">
+            <p>
               Traditional financial management was manual, fragmented, and
-              slow. AI Finora was created to simplify finance by combining
-              intelligent technology with financial expertise.
+              slow. AI Finora was created to simplify finance by combining AI
+              with financial expertise, helping businesses make smarter and
+              faster decisions.
             </p>
-            <div className="about-journey">
-              {[
-                ["The Challenge", "Financial management was fragmented and difficult to understand.", "01"],
-                ["The Idea", "Make financial expertise and intelligent tools work together.", "02"],
-                ["The Opportunity", "Use technology to make financial information more useful.", "03"],
-                ["The Evolution", "Build better financial experiences for businesses and individuals.", "04"],
-              ].map(([title, description, number]) => (
-                <article className="about-journey__card" key={number}>
-                  <span className="about-journey__number">{number}</span>
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                </article>
-              ))}
-            </div>
+          </div>
+          <div className="about-journey__visual">
             <img
-              className="about-journey__image"
-              src="/assets/ai-finora-logo.png"
-              alt="AI Finora"
+              className="about-journey__artwork"
+              src="/assets/ai-challange.png"
+              alt=""
+              aria-hidden="true"
             />
+            <article className="about-journey-card about-journey-card--challenge">
+              <span className="about-journey-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="m16 3 12 7-12 7L4 10l12-7Zm-12 12 12 7 12-7M4 20l12 7 12-7" />
+                </svg>
+              </span>
+              <div>
+                <h3>The Challenge</h3>
+                <p>
+                  Financial management was largely manual, fragmented across
+                  tools, and slow to deliver clear, timely insights.
+                </p>
+              </div>
+            </article>
+            <article className="about-journey-card about-journey-card--idea">
+              <span className="about-journey-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M11 22h10m-9 4h8m-7-8a8 8 0 1 1 6 0c-1.3.8-2 2-2 4h-4c0-2-.7-3.2-2-4Z" />
+                  <path d="M16 1v3m11 2-2 2M5 6l2 2m18 8h3M4 16H1" />
+                </svg>
+              </span>
+              <div>
+                <h3>The Idea</h3>
+                <p>
+                  That&apos;s when AI Finora was born — a smart finance
+                  platform that combines AI with financial expertise to turn
+                  complex data into clear, actionable decisions.
+                </p>
+              </div>
+            </article>
+            <article className="about-journey-card about-journey-card--opportunity">
+              <span className="about-journey-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M5 26h23M8 24V15h5v9m3 0V9h5v15m3 0V4h5v20" />
+                </svg>
+              </span>
+              <div>
+                <h3>The Opportunity</h3>
+                <p>
+                  Advances in AI opened a new possibility — to bring data,
+                  automation, and financial expertise together for a simpler,
+                  more efficient way to manage finance.
+                </p>
+              </div>
+            </article>
+            <article className="about-journey-card about-journey-card--evolution">
+              <span className="about-journey-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M27 5c-8 0-15 3-19 9-2 3-2 6-1 8 2 1 5 1 8-1 6-4 9-11 9-19Z" />
+                  <path d="m6 22-3 7m8-11 7 7m-2-9 7 1m-13-5 1-7m8 2 4-4" />
+                  <circle cx="19" cy="11" r="2" />
+                </svg>
+              </span>
+              <div>
+                <h3>The Evolution</h3>
+                <p>
+                  From a simple idea to a growing platform, AI Finora helps
+                  businesses streamline finance, gain deeper insights, and
+                  make faster, smarter decisions.
+                </p>
+              </div>
+            </article>
           </div>
         </section>
 
-        <section className="about-page-section about-page-section--center" aria-labelledby="about-mission-title">
-          <div className="about-page-container">
-            <span className="about-page-eyebrow">Mission &amp; Vision</span>
-            <h2 id="about-mission-title">
+        <section
+          className="about-mission-vision"
+          aria-labelledby="about-mission-vision-title"
+        >
+          <div className="about-mission-vision__heading">
+            <span className="about-mission-vision__eyebrow">
+              Mission &amp; Vision
+            </span>
+            <h2 id="about-mission-vision-title">
               What Drives Us <span>Forward</span>
             </h2>
-            <p className="about-page-lead">
+            <p>
               Our mission and vision guide everything we build, from the
               solutions we create to the impact we strive to make.
             </p>
-            <div className="about-mission-cards">
-              <article className="about-mission-card">
-                <img src="/assets/target.png" alt="" aria-hidden="true" />
-                <h3>Our Mission</h3>
-                <p>
-                  Make financial management smarter, simpler, and more
-                  accessible through intelligent technology.
-                </p>
-              </article>
-              <article className="about-mission-card about-mission-card--vision">
-                <img src="/assets/clarity.png" alt="" aria-hidden="true" />
-                <h3>Our Vision</h3>
-                <p>
-                  Build a future where businesses and individuals make better
-                  financial decisions through AI-powered intelligence.
-                </p>
-              </article>
-            </div>
+          </div>
+          <div className="about-mission-vision__cards">
+            <article className="about-mission-vision-card about-mission-vision-card--mission blue">
+              <img
+                className="about-mission-vision-card__icon"
+                src="/assets/mission.png"
+                alt=""
+                aria-hidden="true"
+              />
+              <h3>Our Mission</h3>
+              <p>
+                Make financial management smarter, simpler, and more
+                accessible through intelligent technology.
+              </p>
+            </article>
+            <article className="about-mission-vision-card purple about-mission-vision-card--vision">
+              <img
+                className="about-mission-vision-card__icon about-mission-vision-card__icon--vision"
+                src="/assets/vision-icon.png"
+                alt=""
+                aria-hidden="true"
+              />
+              <h3>Our Vision</h3>
+              <p>
+                Build a future where businesses and individuals can make
+                better financial decisions through AI-powered financial
+                intelligence.
+              </p>
+            </article>
           </div>
         </section>
 
-        <section className="about-approach-band" aria-labelledby="about-approach-title">
-          <div className="about-page-container about-approach-band__inner">
-            <div>
-              <span className="about-page-eyebrow">Our Approach</span>
+        <section
+          className="about-approach"
+          aria-labelledby="about-approach-title"
+        >
+          <img
+            className="about-approach__background"
+            src="/assets/About image 5.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div className="about-approach__inner">
+            <div className="about-approach__copy">
+              <span className="about-section-label about-section-label--light">
+                Our Approach
+              </span>
               <h2 id="about-approach-title">
-                Where Finance Meets <span>Artificial Intelligence</span>
+                Where Finance Meets
+                <span>Artificial Intelligence</span>
               </h2>
               <p>
                 We combine financial expertise with advanced AI to automate
-                work, deliver clear insights, and create simpler workflows.
+                work, deliver clear insights, and create simpler, more
+                efficient financial workflows.
               </p>
             </div>
-            <img
-              src="/assets/about-img-2.png"
-              alt="AI-driven financial insights"
-            />
           </div>
         </section>
 
-        <section className="about-page-section" aria-labelledby="about-difference-title">
-          <div className="about-page-container about-difference">
-            <div className="about-difference__heading">
-              <span className="about-page-eyebrow">Why AI Finora</span>
-              <h2 id="about-difference-title">
-                What Makes Us <span>Different</span>
-              </h2>
+        <section
+          className="about-difference"
+          aria-labelledby="about-difference-title"
+        >
+          <div className="about-difference__decoration about-difference__decoration--top" aria-hidden="true" />
+          <div className="about-difference__decoration about-difference__decoration--bottom" aria-hidden="true" />
+          <div className="about-difference__inner">
+            <div className="about-difference__copy">
+              <span className="about-section-label">Why AI Finora</span>
+              <h2 id="about-difference-title">What Makes Us Different</h2>
               <p>
                 A smarter, more efficient way to manage and grow your financial
                 operations with AI.
               </p>
             </div>
-            <div className="about-feature-grid">
-              {[
-                ["AI-Powered Innovation", "Using AI to solve real financial challenges.", "▦"],
-                ["Financial Intelligence", "Turn financial data into actionable insights.", "↗"],
-                ["Simplified Operations", "Automate, organize, and stay in control.", "ϟ"],
-                ["Scalable Solutions", "Built to grow with your needs.", "▤"],
-              ].map(([title, description, icon]) => (
-                <article className="about-feature-card" key={title}>
-                  <span aria-hidden="true">{icon}</span>
-                  <div>
-                    <h3>{title}</h3>
-                    <p>{description}</p>
-                  </div>
-                </article>
-              ))}
+            <div className="about-difference__features">
+              <article className="about-difference-card about-difference-card--innovation">
+                <span className="about-difference-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <rect x="8" y="8" width="16" height="16" rx="2" />
+                    <path d="M12 13h8m-8 5h5m-8-7H4m3 5H4m3 5H4m24-10h-3m3 5h-3m3 5h-3M12 4V1m5 7V1m5 7V1m-10 30v-7m5 7v-7m5 7v-7" />
+                  </svg>
+                </span>
+                <span className="about-difference-card__divider" />
+                <div>
+                  <h3>AI-Powered Innovation</h3>
+                  <p>Using AI to solve real financial challenges.</p>
+                </div>
+              </article>
+              <article className="about-difference-card about-difference-card--intelligence">
+                <span className="about-difference-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path d="M4 27h25M7 24V16h5v8m4 0V10h5v14m4 0V4h5v20" />
+                    <path d="m8 11 7-5 5 2 8-6" />
+                  </svg>
+                </span>
+                <span className="about-difference-card__divider" />
+                <div>
+                  <h3>Financial Intelligence</h3>
+                  <p>Turn your financial data into actionable insights.</p>
+                </div>
+              </article>
+              <article className="about-difference-card about-difference-card--operations">
+                <span className="about-difference-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path d="M18 2 7 17h8l-1 13 12-17h-9l1-11Z" />
+                  </svg>
+                </span>
+                <span className="about-difference-card__divider" />
+                <div>
+                  <h3>Simplified Operations</h3>
+                  <p>Automate, organize, and stay in control.</p>
+                </div>
+              </article>
+              <article className="about-difference-card about-difference-card--scalable">
+                <span className="about-difference-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path d="m16 3 12 7-12 7L4 10l12-7Zm-12 12 12 7 12-7M4 20l12 7 12-7" />
+                  </svg>
+                </span>
+                <span className="about-difference-card__divider" />
+                <div>
+                  <h3>Scalable Solutions</h3>
+                  <p>Built to grow with your needs.</p>
+                </div>
+              </article>
             </div>
           </div>
         </section>
+        <EcosystemSlider />
 
-        <section className="about-page-section" aria-labelledby="about-ecosystem-title">
-          <div className="about-page-container about-ecosystem">
-            <div className="about-ecosystem__heading">
-              <span className="about-page-eyebrow">Our Ecosystem</span>
-              <h2 id="about-ecosystem-title">
-                Financial Solutions Designed Around <span>Your Needs</span>
+        <section
+          className="about-principles"
+          aria-labelledby="about-principles-title"
+        >
+          <div className="about-principles__inner">
+            <header className="about-principles__heading">
+              <span className="about-section-label">Our Values</span>
+              <h2 id="about-principles-title">
+                The Principles Behind Everything <span>We Do</span>
               </h2>
               <p>
-                Comprehensive financial solutions for businesses and
-                individuals, powered by AI and built for real-world needs.
+                Our values shape how we build, innovate, and support your
+                financial success.
               </p>
-            </div>
-            <div className="about-solution-cards">
-              <article className="about-solution-card">
-                <img src="/assets/about-img.webp" alt="AI Finora business offices" />
-                <h3>Business Financial Solutions</h3>
-                <p>Manage, automate, and grow your business finances.</p>
-                <a className="btn btn-primary" href="/service">
-                  Explore for Business <span className="arrow">→</span>
-                </a>
-              </article>
-              <article className="about-solution-card">
-                <img
-                  src="/assets/service-overview.png"
-                  alt="A financial overview dashboard"
-                />
-                <h3>Personal Financial Solutions</h3>
-                <p>Plan, track, and achieve your personal financial goals.</p>
-                <a className="btn btn-primary" href="/service">
-                  Explore for Personal <span className="arrow">→</span>
-                </a>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section className="about-page-section about-page-section--center" aria-labelledby="about-values-title">
-          <div className="about-page-container">
-            <span className="about-page-eyebrow">Our Values</span>
-            <h2 id="about-values-title">
-              The Principles Behind Everything <span>We Do</span>
-            </h2>
-            <p className="about-page-lead">
-              Our values shape how we build, innovate, and support your
-              financial success.
-            </p>
-            <div className="about-values">
-              <div className="about-values__list">
+            </header>
+            <div className="about-principles__content">
+              <div className="about-principles__list" aria-label="Our values">
                 {[
                   ["Innovation", "✧"],
-                  ["Transparency", "▱"],
+                  ["Transparency", "◈"],
                   ["Trust", "◇"],
                   ["Simplicity", "ϟ"],
                   ["Excellence", "☆"],
-                ].map(([title, icon], index) => (
+                ].map(([value, icon], index) => (
                   <div
-                    className={`about-value${index === 0 ? " is-active" : ""}`}
-                    key={title}
+                    className={`about-principle${index === 0 ? " is-active" : ""}`}
+                    key={value}
                   >
-                    <span aria-hidden="true">{icon}</span>
-                    <strong>{title}</strong>
-                    <span aria-hidden="true">›</span>
+                    <span className="about-principle__icon" aria-hidden="true">
+                      {icon}
+                    </span>
+                    <span>{value}</span>
+                    <span className="about-principle__arrow" aria-hidden="true">
+                      ›
+                    </span>
                   </div>
                 ))}
               </div>
-              <article className="about-values__feature">
-                <span className="about-page-eyebrow">Our Value in Focus</span>
-                <h3>Innovation</h3>
-                <p>
-                  Continuously improving financial technology to deliver
-                  smarter, more efficient solutions.
-                </p>
-                <ul>
-                  <li>AI-driven financial tools</li>
-                  <li>Continuous product improvement</li>
-                  <li>Solutions for real business needs</li>
-                </ul>
+              <article className="about-principles-feature">
+                <div className="about-principles-feature__copy">
+                  <span className="about-principles-feature__eyebrow">
+                    Our Value in Focus
+                  </span>
+                  <h3>Innovation</h3>
+                  <p>
+                    Continuously improving financial technology to deliver
+                    smarter, more efficient solutions.
+                  </p>
+                  <ul>
+                    <li>AI-driven financial tools</li>
+                    <li>Continuous product improvement</li>
+                    <li>Solutions for real business needs</li>
+                  </ul>
+                </div>
                 <img
                   src="/assets/service-overview(1).png"
-                  alt="AI Finora financial analytics dashboard"
+                  alt="Illustrative AI Finora financial analytics dashboard"
                 />
               </article>
             </div>
           </div>
         </section>
 
-        <section className="about-trust-band" aria-labelledby="about-trust-title">
+        <section
+          className="about-trust"
+          aria-labelledby="about-trust-title"
+        >
           <img
-            className="about-trust-band__image"
-            src="/assets/service-hero-bg.png"
+            className="about-trust__background"
+            src="/assets/trust-and-security-bg.png"
             alt=""
             aria-hidden="true"
           />
-          <div className="about-page-container about-trust-band__inner">
-            <img src="/assets/target.png" alt="" aria-hidden="true" />
-            <div>
-              <span className="about-page-eyebrow">Trust &amp; Security</span>
+          <div className="about-trust__inner">
+            <div className="about-trust__copy">
+              <span className="about-section-label about-section-label--light">
+                Trust &amp; Security
+              </span>
               <h2 id="about-trust-title">
-                Built Around Trust <span>and Responsibility</span>
+                Built Around Trust
+                <span>and Responsibility</span>
               </h2>
-              <p>
-                Your financial data deserves the highest level of protection.
-                We take privacy seriously and are committed to responsible,
-                secure financial technology.
-              </p>
             </div>
-            <div className="about-trust-band__points">
-              <span>Data Protection</span>
-              <span>Financial Data Privacy</span>
-              <span>Responsible AI</span>
-              <span>Security Practices</span>
-              <span>Transparency &amp; Accountability</span>
+            <p className="about-trust__description">
+              Your financial data deserves the highest level of protection.
+              We take security seriously and are committed to responsible,
+              transparent technology.
+            </p>
+            <div className="about-trust__features" aria-label="Our commitments">
+              <span><b aria-hidden="true">▣</b> Data Protection</span>
+              <span><b aria-hidden="true">◈</b> Financial Data Privacy</span>
+              <span><b aria-hidden="true">⌘</b> Responsible AI</span>
+              <span><b aria-hidden="true">◇</b> Security Practices</span>
+              <span><b aria-hidden="true">✓</b> Transparency &amp; Accountability</span>
             </div>
           </div>
         </section>
 
-        <section className="about-page-section">
-          <div className="about-page-container about-difference about-difference--reverse">
-            <div className="about-difference__heading">
-              <span className="about-page-eyebrow">Why AI Finora</span>
-              <h2>
+        <section
+          className="about-why"
+          aria-labelledby="about-why-title"
+        >
+          <img
+            className="about-why__background"
+            src="/assets/why-aifinora-bg.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div className="about-why__inner">
+            <div className="about-why__copy">
+              <span className="about-section-label">Why AI Finora</span>
+              <h2 id="about-why-title">
                 What Makes AI Finora <span>Different</span>
               </h2>
               <p>
                 A smarter, AI-powered approach to financial management that
                 gives you more control, clarity, and room to grow.
               </p>
-              <img
-                className="about-difference__image"
-                src="/assets/service-overview.png"
-                alt="A clear view of business finances"
-              />
             </div>
-            <div className="about-feature-grid">
-              {[
-                ["AI-Powered Innovation", "Using AI to solve real financial challenges.", "▦"],
-                ["Financial Intelligence", "Turn financial data into actionable insights.", "↗"],
-                ["Simplified Operations", "Automate, organize, and stay in control.", "ϟ"],
-                ["Scalable Solutions", "Built to grow with your needs.", "▤"],
-              ].map(([title, description, icon]) => (
-                <article className="about-feature-card" key={title}>
-                  <span aria-hidden="true">{icon}</span>
-                  <div>
-                    <h3>{title}</h3>
-                    <p>{description}</p>
-                  </div>
-                </article>
-              ))}
+            <div className="about-why__features">
+              <article className="about-why-card about-why-card--innovation">
+                <span className="about-why-card__icon" aria-hidden="true">▦</span>
+                <div>
+                  <h3>AI-Powered Innovation</h3>
+                  <p>Using AI to solve real financial challenges.</p>
+                </div>
+              </article>
+              <article className="about-why-card about-why-card--intelligence">
+                <span className="about-why-card__icon" aria-hidden="true">↗</span>
+                <div>
+                  <h3>Financial Intelligence</h3>
+                  <p>Turn your financial data into actionable insights.</p>
+                </div>
+              </article>
+              <article className="about-why-card about-why-card--operations">
+                <span className="about-why-card__icon" aria-hidden="true">ϟ</span>
+                <div>
+                  <h3>Simplified Operations</h3>
+                  <p>Automate, organize, and stay in control.</p>
+                </div>
+              </article>
+              <article className="about-why-card about-why-card--scalable">
+                <span className="about-why-card__icon" aria-hidden="true">▱</span>
+                <div>
+                  <h3>Scalable Solutions</h3>
+                  <p>Built to grow with your needs.</p>
+                </div>
+              </article>
             </div>
           </div>
         </section>
 
-        <section className="about-contact-band" aria-labelledby="about-contact-title">
+        <section className="about-cta" aria-labelledby="about-cta-title">
           <img
-            className="about-contact-band__image"
-            src="/assets/service-hero-bg.png"
+            className="about-cta__background"
+            src="/assets/cta-banner-bg.png"
             alt=""
             aria-hidden="true"
           />
-          <div className="about-contact-band__content">
-            <span className="about-contact-band__eyebrow">
-              Ready to Transform Your Finances?
-            </span>
-            <h2 id="about-contact-title">
-              Let&apos;s Build a Smarter
-              <br />
-              Financial Future <span>Together</span>
-            </h2>
-            <p>
-              Explore our innovative solutions or get in touch with our team.
-            </p>
-            <div className="about-contact-band__actions">
-              <a className="btn btn-primary" href="/service">
-                Explore Our Solutions <span className="arrow">→</span>
-              </a>
-              <a
-                className="btn btn-light"
-                href="mailto:info@aifinora.com?subject=Get%20in%20Touch"
-              >
-                Contact Our Team <span className="arrow">↗</span>
-              </a>
+          <div className="about-cta__inner">
+            <div className="about-cta__copy">
+              <span className="about-cta__eyebrow">
+                Ready to Transform Your Finances?
+              </span>
+              <h2 id="about-cta-title">
+                Let&apos;s Build a Smarter
+                <br />
+                Financial Future <span>Together</span>
+              </h2>
+              <p>
+                Explore our innovative solutions or get in touch with our team.
+              </p>
+              <div className="about-cta__actions">
+                <a className="btn btn-primary" href="/service">
+                  Explore Our Solutions <span className="arrow">→</span>
+                </a>
+                <a
+                  className="btn btn-light"
+                  href="mailto:info@aifinora.com?subject=Get%20in%20Touch"
+                >
+                  Contact Our Team <span className="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </div>
         </section>
