@@ -1,6 +1,7 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import EcosystemSlider from "./EcosystemSlider";
+import PrinciplesSection from "./PrinciplesSection";
 import "./about.css";
 
 const companyHighlights = [
@@ -351,68 +352,7 @@ export default function AboutPage() {
         </section>
         <EcosystemSlider />
 
-        <section
-          className="about-principles"
-          aria-labelledby="about-principles-title"
-        >
-          <div className="about-principles__inner">
-            <header className="about-principles__heading">
-              <span className="about-section-label">Our Values</span>
-              <h2 id="about-principles-title">
-                The Principles Behind Everything <span>We Do</span>
-              </h2>
-              <p>
-                Our values shape how we build, innovate, and support your
-                financial success.
-              </p>
-            </header>
-            <div className="about-principles__content">
-              <div className="about-principles__list" aria-label="Our values">
-                {[
-                  ["Innovation", "✧"],
-                  ["Transparency", "◈"],
-                  ["Trust", "◇"],
-                  ["Simplicity", "ϟ"],
-                  ["Excellence", "☆"],
-                ].map(([value, icon], index) => (
-                  <div
-                    className={`about-principle${index === 0 ? " is-active" : ""}`}
-                    key={value}
-                  >
-                    <span className="about-principle__icon" aria-hidden="true">
-                      {icon}
-                    </span>
-                    <span>{value}</span>
-                    <span className="about-principle__arrow" aria-hidden="true">
-                      ›
-                    </span>
-                  </div>
-                ))}
-              </div>
-              <article className="about-principles-feature">
-                <div className="about-principles-feature__copy">
-                  <span className="about-principles-feature__eyebrow">
-                    Our Value in Focus
-                  </span>
-                  <h3>Innovation</h3>
-                  <p>
-                    Continuously improving financial technology to deliver
-                    smarter, more efficient solutions.
-                  </p>
-                  <ul>
-                    <li>AI-driven financial tools</li>
-                    <li>Continuous product improvement</li>
-                    <li>Solutions for real business needs</li>
-                  </ul>
-                </div>
-                <img
-                  src="/assets/service-overview(1).png"
-                  alt="Illustrative AI Finora financial analytics dashboard"
-                />
-              </article>
-            </div>
-          </div>
-        </section>
+        <PrinciplesSection />
 
         <section
           className="about-trust"
@@ -435,16 +375,60 @@ export default function AboutPage() {
               </h2>
             </div>
             <p className="about-trust__description">
-              Your financial data deserves the highest level of protection.
-              We take security seriously and are committed to responsible,
-              transparent technology.
+              Your financial data deserves the highest level of protection. We
+              follow strong security practices, data privacy standards, and
+              responsible AI principles to keep your information safe and
+              secure.
             </p>
             <div className="about-trust__features" aria-label="Our commitments">
-              <span><b aria-hidden="true">▣</b> Data Protection</span>
-              <span><b aria-hidden="true">◈</b> Financial Data Privacy</span>
-              <span><b aria-hidden="true">⌘</b> Responsible AI</span>
-              <span><b aria-hidden="true">◇</b> Security Practices</span>
-              <span><b aria-hidden="true">✓</b> Transparency &amp; Accountability</span>
+              <span>
+                <b aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <rect x="10" y="21" width="28" height="22" rx="4" />
+                    <path d="M16 21v-7a8 8 0 0 1 16 0v7m-8 9v5" />
+                    <circle cx="24" cy="30" r="1.5" />
+                  </svg>
+                </b>
+                <strong>Data Protection</strong>
+              </span>
+              <span>
+                <b aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <ellipse cx="24" cy="11" rx="15" ry="7" />
+                    <path d="M9 11v26c0 4 7 7 15 7s15-3 15-7V11M9 20c0 4 7 7 15 7s15-3 15-7m-30 9c0 4 7 7 15 7s15-3 15-7" />
+                  </svg>
+                </b>
+                <strong>Financial Data Privacy</strong>
+              </span>
+              <span>
+                <b aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <rect x="11" y="11" width="26" height="26" rx="4" />
+                    <path d="M18 11V5m12 6V5m-12 38v-6m12 6v-6M11 18H5m6 12H5m38-12h-6m6 12h-6" />
+                    <text x="24" y="29" textAnchor="middle">AI</text>
+                  </svg>
+                </b>
+                <strong>Responsible AI</strong>
+              </span>
+              <span>
+                <b aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="m24 5 17 7v11c0 10-7 17-17 20C14 40 7 33 7 23V12l17-7Z" />
+                    <path d="m16 24 6 6 11-12" />
+                  </svg>
+                </b>
+                <strong>Security Practices</strong>
+              </span>
+              <span>
+                <b aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="M4 24s7-13 20-13 20 13 20 13-7 13-20 13S4 24 4 24Z" />
+                    <circle cx="24" cy="24" r="7" />
+                    <circle cx="24" cy="24" r="2" />
+                  </svg>
+                </b>
+                <strong>Transparency & Accountability</strong>
+              </span>
             </div>
           </div>
         </section>
@@ -473,11 +457,7 @@ export default function AboutPage() {
             <div className="about-why__features">
               <article className="about-why-card about-why-card--innovation">
                 <span className="about-why-card__icon" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" focusable="false">
-                    <rect x="11" y="11" width="26" height="26" rx="3" />
-                    <path d="M19 11V5m10 6V5m0 38v-6m-10 6v-6M11 19H5m6 10H5m38 0h-6m6-10h-6" />
-                    <path d="M19 29v-9h3a3 3 0 0 1 0 6h-3m7 3v-9l5 9v-9" />
-                  </svg>
+                  AI
                 </span>
                 <div>
                   <h3>AI-Powered Innovation</h3>
