@@ -472,28 +472,46 @@ export default function AboutPage() {
             </div>
             <div className="about-why__features">
               <article className="about-why-card about-why-card--innovation">
-                <span className="about-why-card__icon" aria-hidden="true">▦</span>
+                <span className="about-why-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <rect x="11" y="11" width="26" height="26" rx="3" />
+                    <path d="M19 11V5m10 6V5m0 38v-6m-10 6v-6M11 19H5m6 10H5m38 0h-6m6-10h-6" />
+                    <path d="M19 29v-9h3a3 3 0 0 1 0 6h-3m7 3v-9l5 9v-9" />
+                  </svg>
+                </span>
                 <div>
                   <h3>AI-Powered Innovation</h3>
                   <p>Using AI to solve real financial challenges.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--intelligence">
-                <span className="about-why-card__icon" aria-hidden="true">↗</span>
+                <span className="about-why-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="M7 25h8v16H7zm13-9h8v25h-8zm13-9h8v34h-8zM7 18l11-9 9 5L41 3m-7 0h7v7" />
+                  </svg>
+                </span>
                 <div>
                   <h3>Financial Intelligence</h3>
                   <p>Turn your financial data into actionable insights.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--operations">
-                <span className="about-why-card__icon" aria-hidden="true">ϟ</span>
+                <span className="about-why-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="M27 4 9 27h13l-2 17 19-25H25l2-15Z" />
+                  </svg>
+                </span>
                 <div>
                   <h3>Simplified Operations</h3>
                   <p>Automate, organize, and stay in control.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--scalable">
-                <span className="about-why-card__icon" aria-hidden="true">▱</span>
+                <span className="about-why-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="m24 5 19 10-19 10L5 15 24 5Zm-19 17 19 10 19-10M5 31l19 11 19-11" />
+                  </svg>
+                </span>
                 <div>
                   <h3>Scalable Solutions</h3>
                   <p>Built to grow with your needs.</p>
@@ -504,34 +522,50 @@ export default function AboutPage() {
         </section>
 
         <section className="about-cta" aria-labelledby="about-cta-title">
-          <img
-            className="about-cta__background"
-            src="/assets/cta-banner-bg.png"
-            alt=""
-            aria-hidden="true"
-          />
-          <div className="about-cta__inner">
-            <div className="about-cta__copy">
-              <span className="about-cta__eyebrow">
-                Ready to Transform Your Finances?
-              </span>
-              <h2 id="about-cta-title">
-                Let&apos;s Build a Smarter
-                <br />
-                Financial Future <span>Together</span>
-              </h2>
-              <p>
-                Explore our innovative solutions or get in touch with our team.
-              </p>
+          <div className="about-cta__panel">
+            <img
+              className="about-cta__background"
+              src="/assets/cta-banner-bg.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <div className="about-cta__inner">
+              <div className="about-cta__copy">
+                <span className="about-cta__eyebrow">
+                  <span className="about-cta__eyebrow-mark" aria-hidden="true" />
+                  Ready to Transform Your Finances?
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M3 14.5 8 9.5l3 3L17 6.5M11.5 6.5H17V12" />
+                  </svg>
+                </span>
+                <h2 id="about-cta-title">
+                  Let&apos;s Build a Smarter
+                  <br />
+                  Financial Future <span>Together</span>
+                </h2>
+                <p>
+                  Explore our innovative solutions or get in touch with our team.
+                </p>
+              </div>
               <div className="about-cta__actions">
                 <a className="btn btn-primary" href="/service">
-                  Explore Our Solutions <span className="arrow">→</span>
+                  <span className="about-cta__button-icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M4 10h11m-4-4 4 4-4 4" />
+                    </svg>
+                  </span>
+                  Explore Our Solutions
                 </a>
                 <a
                   className="btn btn-light"
                   href="mailto:info@aifinora.com?subject=Get%20in%20Touch"
                 >
-                  Contact Our Team <span className="arrow">↗</span>
+                  <span className="about-cta__button-icon" aria-hidden="true">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M3.5 5.5h13v9h-13zM4 6l6 5 6-5" />
+                    </svg>
+                  </span>
+                  Contact Our Team
                 </a>
               </div>
             </div>

@@ -21,7 +21,6 @@ const serviceGroups = [
     audience: "B2B",
     category: "Core Accounting & Financial Technology",
     services: [
-      { name: "Ask Finora for Business", slug: "ask-finora-for-business" },
       { name: "Real-Time Bookkeeping", slug: "real-time-bookkeeping" },
       {
         name: "Month-End Close Automation",
@@ -176,8 +175,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
-                                : service.slug === "ask-finora-for-business"
-                                  ? "/b2b/ask-finora"
+                                : service.slug === "real-time-bookkeeping"
+                                  ? "/real-time-bookkeeping"
                                   : `/services#${service.slug}`
                             }
                             onClick={closeMobileMenu}
@@ -198,8 +197,8 @@ export default function Header() {
               </div>
             </div>
           </div>
-          <Link href="/#results" onClick={closeMobileMenu}>
-            Results
+          <Link href="/about" onClick={closeMobileMenu}>
+            About
           </Link>
           <Link href="/#approach" onClick={closeMobileMenu}>
             Our Approach

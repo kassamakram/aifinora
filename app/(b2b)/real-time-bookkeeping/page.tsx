@@ -4,12 +4,12 @@ import Footer from "../../components/Footer";
 import B2BAskFinoraExperience from "./B2BAskFinoraExperience";
 
 export const metadata: Metadata = {
-  title: "Ask Finora for Business — AI-Powered Financial Intelligence",
+  title: "Real-Time Bookkeeping — AI-Powered Financial Intelligence",
   description:
-    "Turn complex business financial data into clear answers, useful insights, and confident decisions with Ask Finora.",
+    "Get clear, timely insights into your business finances with AI-powered bookkeeping and financial intelligence.",
 };
 
-export default function B2BAskFinoraPage() {
+export default function B2BRealTimeBookkeepingPage() {
   return (
     <>
       <Header />
