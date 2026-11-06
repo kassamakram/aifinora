@@ -1578,7 +1578,7 @@ box-shadow: 0 10px 25px #0082e04d;
 .about-solution-card__icon {
   position: absolute;
   z-index: 1;
-  bottom: -27px;
+  bottom: 12px;
   left: 24px;
   display: grid;
   width: 62px;
