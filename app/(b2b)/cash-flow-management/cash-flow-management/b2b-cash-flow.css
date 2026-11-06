@@ -30,7 +30,16 @@
 .cash-flow-page p {
   margin-top: 0;
 }
+.cf-planner-explain{
 
+  margin-top: 10px !important;
+}
+.cf-report-footnote{
+    margin-top: 10px !important;
+}
+.cf-alert-note{
+      margin-top: 10px !important;
+}
 .cash-flow-page h1,
 .cash-flow-page h2,
 .cash-flow-page h3 {
@@ -172,7 +181,7 @@
 .cf-hero {
   position: relative;
   overflow: hidden;
-  padding: 95px 0 118px;
+  padding: 125px 0 118px;
   background:
     radial-gradient(ellipse at 88% 40%, #dff8ff 0, transparent 40%),
     radial-gradient(ellipse at 10% 110%, #e8f6ff 0, transparent 41%),
@@ -791,13 +800,17 @@
   background: #f1f9fd;
 }
 
+.cf-section.cf-forecast {
+  padding: 56px 0;
+}
+
 .cf-forecast-grid {
   grid-template-columns: 1.1fr 0.8fr;
-  gap: 40px;
+  gap: 32px;
 }
 
 .cf-calendar {
-  padding: 28px 26px 24px;
+  padding: 22px 22px 18px;
   border: 1px solid #d8eaf5;
   border-radius: 28px;
   background: #fff;
@@ -805,7 +818,7 @@
 }
 
 .cf-cal-head {
-  margin-bottom: 20px;
+  margin-bottom: 14px;
 }
 
 .cf-cal-head strong {
@@ -857,7 +870,7 @@
 }
 
 .cf-weekday {
-  padding: 8px 0;
+  padding: 6px 0;
   color: #9ab0be;
   font-size: 10px;
   font-weight: 800;
@@ -866,8 +879,8 @@
 
 .cf-day {
   position: relative;
-  min-height: 58px;
-  padding: 5px 7px;
+  min-height: 46px;
+  padding: 4px 6px;
   border: 1px solid #e6f0f6;
   border-radius: 9px;
   background: #fff;
@@ -884,7 +897,7 @@
   display: block;
   width: 7px;
   height: 7px;
-  margin-top: 9px;
+  margin-top: 6px;
   border-radius: 50%;
 }
 
@@ -898,13 +911,13 @@
 
 .cf-day small {
   display: block;
-  margin-top: 4px;
+  margin-top: 2px;
   font-size: 9px;
 }
 
 .cf-cal-note {
-  margin-top: 20px;
-  padding: 15px;
+  margin-top: 14px;
+  padding: 12px;
   border-radius: 12px;
   background: #e9fbfc;
   color: #326477;
@@ -918,7 +931,7 @@
 .cf-forecast-pills {
   display: grid;
   gap: 12px;
-  margin-top: 32px;
+  margin-top: 24px;
 }
 
 .cf-forecast-pills > div {
@@ -1445,6 +1458,14 @@
     padding: 90px 0;
   }
 
+  .cf-section.cf-forecast {
+    padding: 36px 0;
+  }
+
+  .cf-forecast-grid {
+    gap: 24px;
+  }
+
   .cf-section-intro {
     margin-bottom: 44px;
   }
@@ -1512,7 +1533,7 @@
   }
 
   .cf-day {
-    min-height: 48px;
+    min-height: 42px;
     padding: 4px;
   }
 

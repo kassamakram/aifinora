@@ -589,7 +589,7 @@ export default function B2BCashFlowExperience() {
           </a>
         </section>
       </div>
-      <button className="cf-scroll-top" type="button" aria-label="Back to top" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>↑</button>
+      {/* <button className="cf-scroll-top" type="button" aria-label="Back to top" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>↑</button> */}
     </main>
   );
 }
