@@ -439,9 +439,7 @@
         .service-hero__benefits li + li {
           border-left: 0;
         }
-        .service-hero__benefits li:last-child {
-          grid-column: 1 / -1;
-        }
+        
         .service-hero__benefit-icon svg{
           width: 25px;
           height: 25px;

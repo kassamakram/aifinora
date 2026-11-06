@@ -5,23 +5,22 @@ import Link from "next/link";
 
 const serviceGroups = [
   {
-    audience: "B2C",
     category: "Personal Financial Solutions",
     services: [
       { name: "Ask Finora", slug: "ask-finora" },
       { name: "Personal Bookkeeping", slug: "personal-bookkeeping" },
       {
         name: "Personal Cash Flow Management",
-        slug: "personal-cash-flow-management",
+        slug: "cash-flow-management",
       },
-      { name: "Personal Wealth Management", slug: "personal-wealth-management" },
+      { name: "Personal Wealth Management", slug: "cash-flow-management" },
     ],
   },
   {
-    audience: "B2B",
     category: "Core Accounting & Financial Technology",
     services: [
       { name: "Real-Time Bookkeeping", slug: "real-time-bookkeeping" },
+      { name: "Cash Flow Management", slug: "cash-flow-management" },
       {
         name: "Month-End Close Automation",
         slug: "month-end-close-automation",
@@ -34,7 +33,6 @@ const serviceGroups = [
     ],
   },
   {
-    audience: "B2B",
     category: "E-commerce & Specialist Accounting",
     services: [
       { name: "Amazon Reconciliation", slug: "amazon-reconciliation" },
@@ -61,7 +59,6 @@ const serviceGroups = [
     ],
   },
   {
-    audience: "B2B",
     category: "Service Business & Food and Beverage Solutions",
     services: [
       { name: "Client Billing", slug: "client-billing" },
@@ -162,11 +159,8 @@ export default function Header() {
                   <section
                     className="services-mega-menu__group"
                     key={group.category}
-                    aria-label={`${group.audience}: ${group.category}`}
+                    aria-label={group.category}
                   >
-                    <span className="services-mega-menu__audience">
-                      {group.audience}
-                    </span>
                     <h2>{group.category}</h2>
                     <ul>
                       {group.services.map((service) => (
@@ -177,6 +171,8 @@ export default function Header() {
                                 ? "/ask-finora"
                                 : service.slug === "real-time-bookkeeping"
                                   ? "/real-time-bookkeeping"
+                                  : service.slug === "cash-flow-management"
+                                    ? "/cash-flow-management"
                                   : `/services#${service.slug}`
                             }
                             onClick={closeMobileMenu}
