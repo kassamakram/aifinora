@@ -13,7 +13,10 @@ const serviceGroups = [
         name: "Personal Cash Flow Management",
         slug: "cash-flow-management",
       },
-      { name: "Personal Wealth Management", slug: "cash-flow-management" },
+      {
+        name: "Personal Wealth Management",
+        slug: "personal-wealth-management",
+      },
     ],
   },
   {
@@ -171,6 +174,8 @@ export default function Header() {
                                 ? "/ask-finora"
                                 : service.slug === "personal-bookkeeping"
                                   ? "/personal-bookkeeping"
+                                  : service.slug === "personal-wealth-management"
+                                    ? "/personal-wealth-management"
                                 : service.slug === "real-time-bookkeeping"
                                   ? "/real-time-bookkeeping"
                                   : service.slug === "cash-flow-management"
