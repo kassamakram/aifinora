@@ -174,6 +174,8 @@ export default function Header() {
                                 ? "/ask-finora"
                                 : service.slug === "month-end-close-automation"
                                   ? "/month-end-close-automation"
+                                : service.slug === "financial-dashboards-and-insights"
+                                  ? "/financial-dashboards-and-insights"
                                 : service.slug === "personal-bookkeeping"
                                   ? "/personal-bookkeeping"
                                   : service.slug === "personal-wealth-management"
