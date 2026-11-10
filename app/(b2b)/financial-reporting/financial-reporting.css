@@ -1,0 +1,2179 @@
+
+        .financialReporting {
+            --ink: #0a244b;
+            --navy: #081d3f;
+            --navy2: #103a64;
+            --cyan: #0dc9dd;
+            --blue: #1178eb;
+            --line: #dbeaf5;
+            --pale: #f3faff;
+            --muted: #627d9b;
+            --white: #fff;
+            --green: #0bad94;
+            --radius: 24px
+        }
+
+        .financialReporting * {
+            box-sizing: border-box
+        }
+
+        .financialReporting {
+            scroll-behavior: smooth
+        }
+
+        .financialReporting {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: var(--ink);
+            background: white;
+            font-size: 15px;
+            line-height: 1.6
+        }
+
+        .financialReporting h1, .financialReporting h2, .financialReporting h3, .financialReporting h4, .financialReporting p {
+            margin-top: 0
+        }
+
+        .financialReporting h1, .financialReporting h2, .financialReporting h3, .financialReporting h4 {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.15;
+            letter-spacing: -.052em
+        }
+
+        .financialReporting h2 {
+            font-size: clamp(33px, 3.2vw, 49px);
+            font-weight: 700
+        }
+
+        .financialReporting h3 {
+            letter-spacing: -.036em
+        }
+
+        .financialReporting a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        .financialReporting button, .financialReporting select, .financialReporting input {
+            font: inherit
+        }
+
+        .financialReporting button {
+            cursor: pointer
+        }
+
+        .financialReporting button:focus-visible, .financialReporting a:focus-visible, .financialReporting select:focus-visible {
+            outline: 3px solid #18c6f6;
+            outline-offset: 3px
+        }
+
+        .financialReporting ::selection {
+            background: #9beefa;
+            color: #092348
+        }
+
+        .financialReporting .container {
+            width: min(1350px, calc(100% - 72px));
+            margin: auto
+        }
+
+        .financialReporting .sec {
+            padding: 100px 0
+        }
+
+        .financialReporting .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .21em;
+            text-transform: uppercase;
+            color: #1579c3;
+            margin-bottom: 20px
+        }
+
+        .financialReporting .eyebrow:before {
+            content: "";
+            height: 2px;
+            width: 29px;
+            background: linear-gradient(90deg, #10e4e5, #1178e8);
+            border-radius: 5px
+        }
+
+        .financialReporting .heading-lead {
+            color: #607b98;
+            max-width: 560px;
+            font-size: 17px;
+            line-height: 1.85
+        }
+
+        .financialReporting .cyan {
+            color: #04bdd6
+        }
+
+        .financialReporting .txtcenter {
+            text-align: center
+        }
+
+        .financialReporting .txtcenter .eyebrow {
+            justify-content: center
+        }
+
+        .financialReporting .txtcenter .heading-lead {
+            margin: 0 auto
+        }
+
+        .financialReporting .section-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center
+        }
+
+        .financialReporting .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            border: 0;
+            border-radius: 12px;
+            padding: 16px 23px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: transform .25s, box-shadow .25s;
+            background: linear-gradient(110deg, #12d3de, #1672e9);
+            color: #fff;
+            box-shadow: 0 12px 25px rgba(1, 128, 230, .15);
+            white-space: nowrap
+        }
+
+        .financialReporting .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 28px rgba(0, 160, 220, .22)
+        }
+
+        .financialReporting .btn-outline {
+            border: 1px solid #bcd4e7;
+            background: white;
+            color: var(--ink);
+            box-shadow: none
+        }
+
+        .financialReporting .btn-outline:hover {
+            background: #eff8ff
+        }
+
+        .financialReporting .btn-dark {
+            background: #0c2754;
+            box-shadow: none
+        }
+
+        .financialReporting .btn-light-outline {
+            border: 1px solid rgba(199, 227, 255, .38);
+            background: transparent;
+            color: white;
+            box-shadow: none
+        }
+
+        .financialReporting .btn-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .financialReporting .nav {
+            height: 82px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, .97);
+            border-bottom: 1px solid #e6f0f9;
+            backdrop-filter: blur(12px)
+        }
+
+        .financialReporting .nav-in {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px
+        }
+
+        .financialReporting .brand {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0
+        }
+
+        .financialReporting .brand img {
+            width: 176px;
+            max-height: 46px;
+            object-fit: contain
+        }
+
+        .financialReporting .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center
+        }
+
+        .financialReporting .nav-links a {
+            font-size: 12px;
+            font-weight: 700;
+            color: #395677;
+            transition: color .2s
+        }
+
+        .financialReporting .nav-links a:hover {
+            color: #087bca
+        }
+
+        .financialReporting .mobile-toggle {
+            display: none;
+            background: none;
+            border: 1px solid #d7e8f5;
+            border-radius: 10px;
+            padding: 8px 11px;
+            color: var(--ink);
+            font-size: 22px
+        }
+
+        .financialReporting .hero {
+            overflow: hidden;
+            background: linear-gradient(135deg, #061731 0%, #0a2855 57%, #0a4975 100%);
+            color: white;
+            position: relative;
+            padding: 92px 0 108px;
+            min-height: 730px
+        }
+
+        .financialReporting .hero:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            /* background: radial-gradient(ellipse at 79% 29%, rgba(0, 221, 255, .28), transparent 32%), radial-gradient(ellipse at 53% 100%, rgba(26, 96, 233, .23), transparent 39%); */
+            pointer-events: none;
+            display: none;
+        }
+.industry a {
+    width: unset;
+    border:none;
+}
+        .financialReporting .hero:after {
+            content: "";
+            position: absolute;
+            width: 850px;
+            height: 850px;
+            border: 1px solid rgba(50, 181, 234, .14);
+            border-radius: 50%;
+            right: -360px;
+            top: -320px;
+            box-shadow: 0 0 0 90px rgba(75, 175, 255, .025), 0 0 0 185px rgba(75, 175, 255, .02);
+            pointer-events: none
+        }
+
+        .financialReporting .hero-grid {
+            display: grid;
+            grid-template-columns: .91fr 1.09fr;
+            align-items: center;
+            gap: 68px;
+            position: relative;
+            z-index: 2
+        }
+
+        .financialReporting .hero .eyebrow {
+            color: #9ad9f1
+        }
+
+        .financialReporting .hero h1 {
+            font-size: clamp(41px, 4.25vw, 66px);
+            font-weight: 700;
+            margin: 0 0 25px;
+            max-width: 650px
+        }
+
+        .financialReporting .hero .lead {
+            font-size: 17px;
+            color: #bed2e9;
+            max-width: 520px;
+            line-height: 1.85;
+            margin-bottom: 31px
+        }
+
+        .financialReporting .hero-stat {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-top: 39px;
+            flex-wrap: wrap
+        }
+
+        .financialReporting .hero-stat span {
+            font-size: 11px;
+            color: #c6e4f4;
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .financialReporting .hero-stat b {
+            color: #11e4e3;
+            font-size: 17px
+        }
+
+        .financialReporting .hero-art {
+            height: 535px;
+            position: relative;
+            isolation: isolate
+        }
+
+        .financialReporting .orb {
+            position: absolute;
+            width: 530px;
+            height: 530px;
+            border: 1px solid rgba(42, 226, 241, .5);
+            border-radius: 50%;
+            left: 35px;
+            top: 0;
+            transform: rotate(-12deg);
+            box-shadow: 0 0 90px rgba(0, 179, 252, .1)
+        }
+
+        .financialReporting .orb:before, .financialReporting .orb:after {
+            content: "";
+            position: absolute;
+            height: 11px;
+            width: 11px;
+            background: #32f4f4;
+            border-radius: 50%;
+            box-shadow: 0 0 19px #00b9e9
+        }
+
+        .financialReporting .orb:before {
+            top: 42px;
+            left: 92px
+        }
+
+        .financialReporting .orb:after {
+            bottom: 33px;
+            right: 102px
+        }
+
+        .financialReporting .folio {
+            position: absolute;
+            background: linear-gradient(160deg, #fff, #e7f6ff);
+            color: var(--ink);
+            border: 1px solid rgba(169, 221, 246, .86);
+            box-shadow: 0 35px 55px rgba(0, 9, 38, .25);
+            border-radius: 20px;
+            overflow: hidden
+        }
+
+        .financialReporting .folio-back {
+            width: 375px;
+            height: 360px;
+            right: 0;
+            top: 74px;
+            transform: rotate(9deg);
+            opacity: .78
+        }
+
+        .financialReporting .folio-mid {
+            width: 405px;
+            height: 390px;
+            right: 40px;
+            top: 47px;
+            transform: rotate(-5deg)
+        }
+
+        .financialReporting .folio-main {
+            width: 470px;
+            height: 389px;
+            right: 70px;
+            top: 105px;
+            transform: rotate(-1deg);
+            background: #fff
+        }
+
+        .financialReporting .folio-top {
+            padding: 17px 21px;
+            border-bottom: 1px solid #e2edf6;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px
+        }
+
+        .financialReporting .dots {
+            display: flex;
+            gap: 5px
+        }
+
+        .financialReporting .dots i {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #ffb28e
+        }
+
+        .financialReporting .dots i:nth-child(2) {
+            background: #f6d879
+        }
+
+        .financialReporting .dots i:nth-child(3) {
+            background: #70d8c9
+        }
+
+        .financialReporting .folio-badge {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .1em;
+            color: #2d94c3
+        }
+
+        .financialReporting .folio-body {
+            padding: 23px
+        }
+
+        .financialReporting .folio-title {
+            font-weight: 800;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 17px;
+            letter-spacing: -.04em;
+            margin-bottom: 5px
+        }
+
+        .financialReporting .folio-note {
+            font-size: 11px;
+            color: #7893ab
+        }
+
+        .financialReporting .hero-kpis {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 17px 0
+        }
+
+        .financialReporting .hero-kpis div {
+            padding: 13px 11px;
+            border: 1px solid #e2eff7;
+            border-radius: 12px;
+            background: #f5faff
+        }
+
+        .financialReporting .hero-kpis small {
+            display: block;
+            font-size: 9px;
+            color: #66829c
+        }
+
+        .financialReporting .hero-kpis strong {
+            display: block;
+            font-size: 18px;
+            font-weight: 800;
+            color: #0d2a56
+        }
+
+        .financialReporting .hero-kpis em {
+            font-size: 9px;
+            font-style: normal;
+            color: #00a991
+        }
+
+        .financialReporting .hero-chart {
+            border: 1px solid #e4eef6;
+            border-radius: 13px;
+            padding: 12px;
+            height: 135px;
+            background: linear-gradient(180deg, white, #f6fcff)
+        }
+
+        .financialReporting .hero-chart svg {
+            height: 98px;
+            width: 100%;
+            overflow: visible
+        }
+
+        .financialReporting .hero-bottom {
+            display: flex;
+            gap: 14px;
+            margin-top: 12px
+        }
+
+        .financialReporting .micro-doc {
+            flex: 1;
+            background: #ebf7fc;
+            border-radius: 11px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 9px
+        }
+
+        .financialReporting .micro-doc b {
+            font-size: 10px;
+            display: block
+        }
+
+        .financialReporting .micro-doc small {
+            font-size: 9px;
+            color: #5d819f
+        }
+
+        .financialReporting .micro-doc .mini-icon {
+            display: grid;
+            place-items: center;
+            width: 25px;
+            height: 25px;
+            background: #c6f3ff;
+            color: #008bce;
+            border-radius: 7px
+        }
+
+        .financialReporting .float-tag {
+            position: absolute;
+            z-index: 6;
+            box-shadow: 0 15px 28px rgba(0, 10, 31, .18);
+            background: white;
+            color: #102d55;
+            padding: 13px 16px;
+            border-radius: 13px;
+            border: 1px solid #d6effb;
+            transform: rotate(3deg)
+        }
+
+        .financialReporting .float-tag span {
+            display: block;
+            font-size: 9px;
+            color: #738ba1
+        }
+
+        .financialReporting .float-tag strong {
+            font-size: 16px;
+            display: block
+        }
+
+        .financialReporting .float-tag one {
+            font-size: 10px
+        }
+
+        .financialReporting .ft-one {
+            top: 29px;
+            right: 17px
+        }
+
+        .financialReporting .ft-two {
+            bottom: 6px;
+            left: 0;
+            transform: rotate(-4deg)
+        }
+
+        .financialReporting .ft-two strong {
+            color: #0daebd
+        }
+
+        .financialReporting .hero-underline {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 26px;
+            background: linear-gradient(110deg, #0cbcc7, #157ce2);
+            clip-path: polygon(0 76%, 50% 0%, 100% 70%, 100% 100%, 0 100%);
+            opacity: .7
+        }
+
+        .financialReporting .pain {
+            background: #fff
+        }
+
+        .financialReporting .pain-wrap {
+            display: grid;
+            grid-template-columns: .86fr 1.14fr;
+            align-items: start;
+            gap: 88px
+        }
+
+        .financialReporting .pain-left {
+            position: sticky;
+            top: 135px
+        }
+
+        .financialReporting .pain-left h2 {
+            margin-bottom: 17px
+        }
+
+        .financialReporting .pain-r {
+            display: flex;
+            flex-direction: column;
+            gap: 16px
+        }
+
+        .financialReporting .pain-item {
+            display: grid;
+            grid-template-columns: 72px 1fr;
+            gap: 21px;
+            align-items: start;
+            padding: 31px 30px;
+            background: #f6fbfe;
+            border: 1px solid #e1eff7;
+            border-radius: 22px
+        }
+
+        .financialReporting .pain-item:nth-child(2) {
+            transform: translateX(34px);
+            background: #fff;
+            box-shadow: 0 20px 35px rgba(36, 78, 108, .05)
+        }
+
+        .financialReporting .pain-item:nth-child(3) {
+            background: #eaf8fc
+        }
+
+        .financialReporting .pain-number {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #00bad4;
+            letter-spacing: -.1em
+        }
+
+        .financialReporting .pain-item h3 {
+            font-size: 19px;
+            margin-bottom: 7px
+        }
+
+        .financialReporting .pain-item p {
+            margin: 0;
+            color: #65819d;
+            font-size: 15px
+        }
+
+        .financialReporting .pain-quote {
+            margin-top: 34px;
+            border-left: 3px solid #03cadf;
+            padding-left: 19px;
+            color: #1b4c78;
+            font-size: 16px;
+            font-weight: 600
+        }
+
+        .financialReporting .statements {
+            background: #f2f9fd;
+            position: relative
+        }
+
+        .financialReporting .statement-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 85px;
+            align-items: center
+        }
+
+        .financialReporting .sheet-stage {
+            background: #e5f4fa;
+            border-radius: 32px;
+            padding: 28px;
+            min-height: 475px;
+            position: relative
+        }
+
+        .financialReporting .sheet-stage:after {
+            content: "";
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: #bceffa;
+            filter: blur(40px);
+            top: 40px;
+            left: 20px;
+            opacity: .55
+        }
+
+        .financialReporting .sheet-ui {
+            position: relative;
+            z-index: 2;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 25px 65px rgba(11, 54, 92, .13);
+            padding: 23px;
+            min-height: 425px
+        }
+
+        .financialReporting .sheet-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e3eff6;
+            padding-bottom: 15px;
+            margin-bottom: 16px
+        }
+
+        .financialReporting .sheet-top span {
+            font-size: 11px;
+            color: #7795a7
+        }
+
+        .financialReporting .sheet-top b {
+            font-size: 14px
+        }
+
+        .financialReporting .chip {
+            font-size: 10px;
+            background: #e6f7fc;
+            color: #139ab4;
+            padding: 6px 10px;
+            border-radius: 40px;
+            font-weight: 800
+        }
+
+        .financialReporting .sheet-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 2px;
+            border-bottom: 1px solid #ecf3f7;
+            font-size: 12px;
+            color: #607d98
+        }
+
+        .financialReporting .sheet-row strong {
+            color: #0c2b55
+        }
+
+        .financialReporting .sheet-row.total {
+            background: #e7f8fd;
+            margin: 13px -8px 0;
+            padding: 12px;
+            border: 0;
+            border-radius: 10px;
+            font-weight: 800;
+            color: #062a56
+        }
+
+        .financialReporting .sheet-tabs {
+            display: flex;
+            gap: 9px;
+            flex-wrap: wrap;
+            margin-top: 30px
+        }
+
+        .financialReporting .sheet-tab {
+            border: 1px solid #d5e7f1;
+            border-radius: 999px;
+            padding: 11px 16px;
+            background: #fff;
+            color: #1b4a73;
+            font-weight: 800;
+            font-size: 11px;
+            transition: border-color .25s;
+        }
+
+        .financialReporting .sheet-tab.active {
+            background: #0d2a56;
+            color: white;
+            border-color: #0d2a56
+        }
+        .financialReporting .sheet-tab:hover{
+            border-color: #0d2a56;
+        }
+        .financialReporting .statement-layout .heading-lead {
+            margin-bottom: 26px
+        }
+
+        .financialReporting .info-panel {
+            padding: 21px 25px;
+            border: 1px solid #dbeaf4;
+            border-radius: 18px;
+            background: white;
+            margin-top: 26px
+        }
+
+        .financialReporting .info-panel h3 {
+            font-size: 17px;
+            margin-bottom: 8px
+        }
+
+        .financialReporting .info-panel p {
+            font-size: 13px;
+            color: #6783a1;
+            margin: 0
+        }
+
+        .financialReporting .capabilities {
+            background: white
+        }
+
+        .financialReporting .caps-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 60px;
+            align-items: end;
+            margin-bottom: 47px
+        }
+
+        .financialReporting .caps-head .heading-lead {
+            max-width: 430px
+        }
+
+        .financialReporting .caps-grid {
+            display: grid;
+            grid-template-columns: 1.18fr .82fr .82fr;
+            grid-template-rows: 240px 240px;
+            gap: 18px
+        }
+
+        .financialReporting .cap {
+            border-radius: 25px;
+            border: 1px solid #e0edf5;
+            padding: 30px;
+            background: #f8fcfe;
+            position: relative;
+            overflow: hidden;
+            transition: transform .25s, box-shadow .25s
+        }
+
+        .financialReporting .cap:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 22px 40px rgba(11, 52, 90, .08)
+        }
+
+        .financialReporting .cap.large {
+            grid-row: span 2;
+            background: linear-gradient(150deg, #0a2c5d, #055081);
+            color: white;
+            padding: 37px
+        }
+
+        .financialReporting .cap.large:before {
+            content: "";
+            position: absolute;
+            width: 330px;
+            height: 330px;
+            border: 1px solid rgba(37, 212, 232, .3);
+            border-radius: 50%;
+            bottom: -130px;
+            right: -60px;
+            box-shadow: 0 0 0 45px rgba(28, 172, 223, .08), 0 0 0 100px rgba(27, 155, 211, .04)
+        }
+
+        .financialReporting .cap-icon {
+            display: grid;
+            place-items: center;
+            width: 47px;
+            height: 47px;
+            border-radius: 13px;
+            font-size: 23px;
+            background: #d8f6fa;
+            color: #0588b5;
+            margin-bottom: 24px
+        }
+
+        .financialReporting .cap h3 {
+            font-size: 19px;
+            margin-bottom: 10px
+        }
+
+        .financialReporting .cap p {
+            font-size: 13px;
+            color: #65819d;
+            margin: 0;
+            line-height: 1.7;
+            max-width: 300px
+        }
+
+        .financialReporting .cap.large p {
+            color: #b4d7e9
+        }
+
+        .financialReporting .cap.large .cap-icon {
+            background: rgba(5, 229, 250, .13);
+            color: #77f6ff
+        }
+
+        .financialReporting .cap-visual {
+            position: absolute;
+            bottom: 38px;
+            left: 32px;
+            right: 32px;
+            height: 155px;
+            border-radius: 17px;
+            background: rgba(255, 255, 255, .1);
+            padding: 18px;
+            display: flex;
+            align-items: end;
+            gap: 12px
+        }
+
+        .financialReporting .cap-visual i {
+            display: block;
+            flex: 1;
+            height: var(--h);
+            background: linear-gradient(180deg, #35ecf8, #168bec);
+            border-radius: 6px 6px 0 0;
+            box-shadow: 0 0 20px rgba(5, 209, 247, .13)
+        }
+
+        .financialReporting .cap small {
+            position: absolute;
+            right: 25px;
+            top: 28px;
+            font-size: 10px;
+            letter-spacing: .12em;
+            color: #9ab7c9
+        }
+
+        .financialReporting .workflow {
+            background: linear-gradient(180deg, #eff9fd, #f9fdff)
+        }
+
+        .financialReporting .steps-line {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            margin-top: 52px
+        }
+
+        .financialReporting .steps-line:before {
+            content: "";
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, #64d7ed, #117ef5);
+            top: 32px;
+            left: 11%;
+            width: 78%
+        }
+
+        .financialReporting .step {
+            position: relative;
+            text-align: center;
+            background: none;
+            border: 0;
+            padding: 0 11px;
+            color: #16345d
+        }
+
+        .financialReporting .step-num {
+            position: relative;
+            z-index: 1;
+            margin: 0 auto 23px;
+            width: 65px;
+            height: 65px;
+            display: grid;
+            place-items: center;
+            border: 1px solid #bcd9eb;
+            border-radius: 50%;
+            background: white;
+            box-shadow: 0 8px 18px rgba(37, 118, 154, .08);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-weight: 800;
+            font-size: 19px
+        }
+
+        .financialReporting .step.active .step-num {
+            color: white;
+            background: linear-gradient(150deg, #07cfda, #1677e9);
+            box-shadow: 0 9px 28px rgba(2, 159, 218, .26);
+            border-color: transparent
+        }
+
+        .financialReporting .step h3 {
+            font-size: 15px;
+            margin: 0 0 5px
+        }
+
+        .financialReporting .step p {
+            font-size: 11px;
+            color: #7a95aa;
+            margin: 0
+        }
+
+        .financialReporting .workflow-detail {
+            margin: 40px auto 0;
+            padding: 24px 34px;
+            max-width: 770px;
+            background: white;
+            border: 1px solid #dcecf6;
+            border-radius: 19px;
+            box-shadow: 0 12px 30px rgba(12, 68, 111, .04);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px
+        }
+
+        .financialReporting .workflow-detail b {
+            font-size: 12px;
+            color: #049aba;
+            letter-spacing: .08em
+        }
+
+        .financialReporting .workflow-detail h3 {
+            font-size: 19px;
+            margin: 5px 0 0
+        }
+
+        .financialReporting .workflow-detail p {
+            font-size: 12px;
+            color: #647f99;
+            line-height: 1.6;
+            margin: 0;
+            max-width: 360px
+        }
+
+        .financialReporting .analytics {
+            background: #091e41;
+            color: white;
+            position: relative;
+            overflow: hidden
+        }
+
+        .financialReporting .analytics:before {
+            content: "";
+            position: absolute;
+            width: 700px;
+            height: 700px;
+            right: -290px;
+            top: -200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 185, 249, .2), transparent 66%)
+        }
+
+        .financialReporting .analytics h2 {
+            color: white
+        }
+
+        .financialReporting .analytics .heading-lead {
+            color: #a6c3dc
+        }
+
+        .financialReporting .analytic-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 70px;
+            align-items: center;
+            position: relative
+        }
+
+        .financialReporting .metric-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 27px
+        }
+
+        .financialReporting .metric-btn {
+            background: rgba(255, 255, 255, .05);
+            border: 1px solid #365579;
+            color: #c7e1f4;
+            border-radius: 11px;
+            padding: 10px 13px;
+            font-size: 11px;
+            font-weight: 800;
+            transition:  border-color .25s, ;
+        }
+
+        .financialReporting .metric-btn.active {
+            background: linear-gradient(115deg, #08becf, #136ce1);
+            border-color: transparent;
+            color: white
+        }
+        .financialReporting .metric-btn:hover {
+            border-color: #08becf;
+        }
+
+        .financialReporting .an-chart {
+            background: linear-gradient(145deg, #0d335f, #102b57);
+            border: 1px solid #28517b;
+            border-radius: 25px;
+            padding: 28px;
+            box-shadow: 0 20px 80px rgba(0, 10, 30, .13);
+            min-height: 360px
+        }
+
+        .financialReporting .an-chart-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 19px
+        }
+
+        .financialReporting .an-chart-top span {
+            font-size: 11px;
+            color: #8fc1de
+        }
+
+        .financialReporting .an-chart-top strong {
+            font-size: 29px;
+            color: white;
+            font-family: 'Segoe UI', Arial, sans-serif
+        }
+
+        .financialReporting .chart-bars {
+            height: 220px;
+            display: flex;
+            align-items: end;
+            gap: 17px;
+            border-bottom: 1px solid #345a7a;
+            position: relative;
+            padding: 0 13px
+        }
+
+        .financialReporting .chart-bars:before {
+            content: "";
+            position: absolute;
+            inset: 20% 0;
+            pointer-events: none;
+            background: repeating-linear-gradient(to bottom, transparent 0 48px, rgba(161, 218, 255, .09) 49px 50px)
+        }
+
+        .financialReporting .chart-col {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: flex-end;
+            height: 100%;
+            position: relative;
+            z-index: 1
+        }
+
+        .financialReporting .chart-col .bar {
+            width: 100%;
+            max-width: 58px;
+            height: var(--v);
+            background: linear-gradient(180deg, #46e6ef 0%, #1679e8 100%);
+            border-radius: 7px 7px 0 0;
+            transition: height .35s ease
+        }
+
+        .financialReporting .chart-col small {
+            position: absolute;
+            top: 100%;
+            margin-top: 9px;
+            font-size: 10px;
+            color: #9fc7db
+        }
+
+        .financialReporting .an-chart-foot {
+            margin-top: 34px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            color: #9cbed4;
+            font-size: 11px
+        }
+
+        .financialReporting .an-chart-foot b {
+            color: #3de8d0
+        }
+
+        .financialReporting .pack {
+            background: #fff
+        }
+
+        .financialReporting .pack-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+            align-items: end;
+            margin-bottom: 35px
+        }
+
+        .financialReporting .pack-controls {
+            display: flex;
+            gap: 9px;
+            align-items: center
+        }
+
+        .financialReporting .pack select {
+            background: #f4faff;
+            border: 1px solid #d8e9f3;
+            color: #0b345d;
+            border-radius: 10px;
+            padding: 11px 15px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .financialReporting .tabs {
+            display: flex;
+            gap: 8px;
+            padding: 8px;
+            background: #eef7fb;
+            border-radius: 13px;
+            width: max-content;
+            max-width: 100%;
+            flex-wrap: wrap;
+            margin-bottom: 19px
+        }
+
+        .financialReporting .report-tab {
+            border: 0;
+            background: none;
+            border-radius: 9px;
+            padding: 11px 16px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #577894
+        }
+
+        .financialReporting .report-tab.active {
+            background: white;
+            color: #0d3763;
+            box-shadow: 0 5px 15px rgba(35, 89, 120, .08)
+        }
+
+        .financialReporting .pack-panel {
+            display: grid;
+            grid-template-columns: 1.1fr .65fr;
+            border: 1px solid #d9e8f2;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 24px 55px rgba(30, 71, 110, .08)
+        }
+
+        .financialReporting .pack-report {
+            padding: 32px 40px 34px
+        }
+
+        .financialReporting .pack-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: start;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e8eff5
+        }
+
+        .financialReporting .pack-top h3 {
+            font-size: 22px;
+            margin: 0 0 5px
+        }
+
+        .financialReporting .pack-top p {
+            font-size: 12px;
+            color: #7390a6;
+            margin: 0
+        }
+
+        .financialReporting .pack-data {
+            margin-top: 16px;
+            min-height: 255px
+        }
+
+        .financialReporting .data-row {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            gap: 15px;
+            padding: 11px 5px;
+            border-bottom: 1px solid #e9f1f7;
+            font-size: 13px;
+            color: #4c6d8d
+        }
+
+        .financialReporting .data-row span:last-child {
+            font-weight: 700;
+            color: #13375f
+        }
+
+        .financialReporting .data-row.key {
+            background: #e9f9fa;
+            border-radius: 10px;
+            padding: 12px 13px;
+            border: none;
+            margin-top: 10px;
+            color: #082e4d;
+            font-weight: 800
+        }
+
+        .financialReporting .pack-side {
+            background: linear-gradient(154deg, #e8f9fc, #edf6ff);
+            border-left: 1px solid #dcecf3;
+            padding: 33px 29px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 30px
+        }
+
+        .financialReporting .pack-side .icon-round {
+            width: 50px;
+            height: 50px;
+            background: #c9eff7;
+            border-radius: 14px;
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+            color: #088cba
+        }
+
+        .financialReporting .pack-side h3 {
+            font-size: 22px;
+            margin: 17px 0 10px
+        }
+
+        .financialReporting .pack-side p {
+            color: #526e88;
+            font-size: 13px
+        }
+
+        .financialReporting .pack-side .note {
+            border-top: 1px solid #c9e3ec;
+            padding-top: 17px;
+            font-size: 11px;
+            color: #6086a3
+        }
+
+        .financialReporting .sample-label {
+            font-size: 10px;
+            color: #167e9f;
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: .13em
+        }
+
+        .financialReporting .review {
+            background: #f3f9fc
+        }
+
+        .financialReporting .review-layout {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 85px;
+            align-items: center
+        }
+
+        .financialReporting .basis-switch {
+            display: flex;
+            gap: 9px;
+            margin: 23px 0
+        }
+
+        .financialReporting .basis-switch button {
+            border: 1px solid #cce1ed;
+            border-radius: 11px;
+            padding: 11px 20px;
+            color: #255579;
+            font-weight: 700;
+            font-size: 12px;
+            background: white
+        }
+
+        .financialReporting .basis-switch button.active {
+            background: #0b315f;
+            color: white
+        }
+
+        .financialReporting .review-board {
+            padding: 36px;
+            background: #fff;
+            border: 1px solid #deedf6;
+            border-radius: 24px;
+            box-shadow: 0 22px 45px rgba(27, 77, 112, .05)
+        }
+
+        .financialReporting .review-board h3 {
+            font-size: 22px;
+            margin-bottom: 27px
+        }
+
+        .financialReporting .review-item {
+            display: flex;
+            gap: 16px;
+            align-items: start;
+            margin: 22px 0
+        }
+
+        .financialReporting .check {
+            flex: 0 0 28px;
+            width: 28px;
+            height: 28px;
+            background: #dff8f8;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: #08b3c8;
+            font-weight: 800
+        }
+
+        .financialReporting .review-item b {
+            font-size: 13px
+        }
+
+        .financialReporting .review-item p {
+            font-size: 11px;
+            color: #7992a7;
+            margin: 3px 0 0
+        }
+
+        .financialReporting .industry {
+            background: #fff
+        }
+
+        .financialReporting .industry-switches {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 38px 0 29px
+        }
+
+        .financialReporting .indbtn {
+            padding: 12px 18px;
+            background: #f4faff;
+            border: 1px solid #dbeaf4;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #3b6183
+        }
+
+        .financialReporting .indbtn.active {
+            background: #092f61;
+            color: #fff
+        }
+
+        .financialReporting .industry-showcase {
+            display: grid;
+            grid-template-columns: .95fr 1.05fr;
+            gap: 30px;
+            align-items: stretch;
+            border: 1px solid #dcebf4;
+            border-radius: 24px;
+            overflow: hidden
+        }
+
+        .financialReporting .industry-content {
+            padding: 39px 41px
+        }
+
+        .financialReporting .industry-content h3 {
+            font-size: 25px;
+            font-weight: 700;
+        }
+
+        .financialReporting .industry-content p {
+            color: #607e98;
+            font-size: 14px
+        }
+
+        .financialReporting .industry-content a {
+            display: inline-flex;
+            margin-top: 16px;
+            font-weight: 700;
+            font-size: 14px;
+            color: #0485d4
+        }
+
+        .financialReporting .industry-graphic {
+            position: relative;
+            min-height: 300px;
+            background: linear-gradient(135deg, #092c59, #0b77a1);
+            padding: 42px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+.industry {
+    display: block;
+    grid-template-columns: none;
+}
+        .financialReporting .industry-graphic:before {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(87, 245, 246, .3);
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            top: -30px;
+            right: -30px
+        }
+
+        .financialReporting .industry-diagram {
+            width: 100%;
+            max-width: 380px;
+            z-index: 2;
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(147, 227, 255, .19);
+            border-radius: 16px;
+            padding: 25px
+        }
+
+        .financialReporting .industry-diagram h4 {
+            color: white;
+            font-size: 15px;
+            letter-spacing: -.02em
+        }
+
+        .financialReporting .industry-diagram .barrow {
+            height: 17px;
+            background: rgba(255, 255, 255, .1);
+            border-radius: 20px;
+            margin: 14px 0;
+            position: relative;
+            overflow: hidden
+        }
+
+        .financialReporting .industry-diagram .barrow:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: var(--w);
+            background: linear-gradient(90deg, #11d8db, #72edfd);
+            border-radius: 20px
+        }
+
+        .financialReporting .faq {
+            background: #f6fbfe
+        }
+
+        .financialReporting .faq-layout {
+            display: grid;
+            grid-template-columns: .82fr 1.18fr;
+            gap: 80px
+        }
+
+        .financialReporting .faq-list details {
+            border-bottom: 1px solid #d9e9f3;
+            padding: 22px 6px
+        }
+
+        .financialReporting .faq-list details:first-child {
+            border-top: 1px solid #d9e9f3
+        }
+
+        .financialReporting .faq-list summary {
+            cursor: pointer;
+            list-style: none;
+            font-weight: 700;
+            font-size: 16px;
+            display: flex;
+            gap: 20px;
+            justify-content: space-between
+        }
+
+        .financialReporting .faq-list summary::-webkit-details-marker {
+            display: none
+        }
+
+        .financialReporting .faq-list summary:after {
+            content: "+";
+            font-size: 22px;
+            color: #03a8c5;
+            line-height: 1
+        }
+
+        .financialReporting .faq-list details[open] summary:after {
+            content: "−"
+        }
+
+        .financialReporting .faq-list p {
+            color: #607f9a;
+            font-size: 13px;
+            line-height: 1.75;
+            padding-right: 40px;
+            padding-top: 12px;
+            margin: 0
+        }
+
+        .financialReporting .final {
+            padding: 75px 0 120px;
+            background: #f6fbfe
+        }
+
+        .financialReporting .final-card {
+            border-radius: 27px;
+            color: white;
+            background: linear-gradient(110deg, #061f46, #084c80);
+            padding: 58px 65px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            position: relative;
+            overflow: hidden
+        }
+
+        .financialReporting .final-card:before {
+            content: "";
+            position: absolute;
+            width: 620px;
+            height: 620px;
+            right: -200px;
+            bottom: -470px;
+            border: 1px solid rgba(33, 234, 233, .3);
+            border-radius: 50%;
+            box-shadow: 0 0 0 38px rgba(27, 179, 245, .06), 0 0 0 85px rgba(27, 179, 245, .03)
+        }
+
+        .financialReporting .final-card h2 {
+            font-size: 34px;
+            color: white;
+            margin-bottom: 10px
+        }
+
+        .financialReporting .final-card p {
+            color: #b4d2e8;
+            margin: 0;
+            max-width: 560px
+        }
+
+        .financialReporting .final-card .btn {
+            z-index: 2
+        }
+
+        .financialReporting .footer {
+            background: #061a36;
+            color: #adc9df;
+            padding: 54px 0 30px
+        }
+
+        .financialReporting .footer-grid {
+            display: grid;
+            grid-template-columns: 1.7fr 1fr 1fr 1fr;
+            gap: 65px
+        }
+
+        .financialReporting .footer-brand {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 24px;
+            font-weight: 800;
+            color: white
+        }
+
+        .financialReporting .footer-brand span {
+            color: #14d5e7
+        }
+
+        .financialReporting .footer p {
+            font-size: 12px;
+            line-height: 1.9
+        }
+
+        .financialReporting .footer h4 {
+            font-size: 13px;
+            color: white;
+            margin: 5px 0 19px;
+            letter-spacing: 0
+        }
+
+        .financialReporting .footer a {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 12px
+        }
+
+        .financialReporting .footer a:hover {
+            color: #30f1ee
+        }
+
+        .financialReporting .brand img, .financialReporting .nav-links a, .financialReporting .btn, .financialReporting .btn svg, .financialReporting .pain-item, .financialReporting .folio, .financialReporting .float-tag, .financialReporting .micro-doc, .financialReporting .hero-kpis>div, .financialReporting .sheet-tab, .financialReporting .info-panel, .financialReporting .cap-icon, .financialReporting .workflow-detail, .financialReporting .step, .financialReporting .step-num, .financialReporting .metric-btn, .financialReporting .an-chart, .financialReporting .pack select, .financialReporting .report-tab, .financialReporting .pack-panel, .financialReporting .pack-side .icon-round, .financialReporting .data-row, .financialReporting .review-board, .financialReporting .review-item, .financialReporting .check, .financialReporting .indbtn, .financialReporting .industry-showcase, .financialReporting .industry-diagram, .financialReporting .industry-content a, .financialReporting .faq-list details, .financialReporting .faq-list summary, .financialReporting .final-card, .financialReporting .footer a {
+            transition:
+                color .22s ease,
+                background-color .22s ease,
+                border-color .22s ease,
+                box-shadow .24s ease,
+                transform .24s ease,
+                translate .24s ease;
+        }
+
+        .financialReporting .nav-links a, .financialReporting .footer a {
+            position: relative;
+        }
+
+        .financialReporting .nav-links a:after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -7px;
+            height: 2px;
+            border-radius: 2px;
+            background: linear-gradient(90deg, #0dc9dd, #1178eb);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .22s ease;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .financialReporting .brand:hover img {
+                transform: scale(1.035);
+            }
+
+            .financialReporting .nav-links a:hover:after {
+                transform: scaleX(1);
+            }
+
+            .financialReporting .btn:hover svg, .financialReporting .industry-content a:hover svg {
+                transform: translateX(4px);
+            }
+
+            .financialReporting .pain-item:hover, .financialReporting .folio:hover, .financialReporting .float-tag:hover, .financialReporting .micro-doc:hover, .financialReporting .hero-kpis>div:hover, .financialReporting .info-panel:hover, .financialReporting .workflow-detail:hover, .financialReporting .an-chart:hover, .financialReporting .pack-panel:hover, .financialReporting .review-board:hover, .financialReporting .industry-showcase:hover, .financialReporting .industry-diagram:hover, .financialReporting .final-card:hover {
+                translate: 0 -4px;
+                box-shadow: 0 22px 45px rgba(11, 52, 90, .13);
+            }
+
+            .financialReporting .hero-kpis>div:hover, .financialReporting .micro-doc:hover, .financialReporting .pack-side .icon-round:hover, .financialReporting .check:hover {
+                transform: translateY(-2px);
+            }
+
+            .financialReporting .cap:not(.large):hover {
+                border-color: #b7e5ef;
+            }
+
+            .financialReporting .cap:hover .cap-icon, .financialReporting .pack-side .icon-round:hover, .financialReporting .check:hover {
+                transform: translateY(-2px) rotate(-4deg);
+            }
+
+            .financialReporting .step:hover .step-num {
+                transform: translateY(-3px) scale(1.05);
+                box-shadow: 0 12px 25px rgba(2, 159, 218, .18);
+            }
+
+            .financialReporting .step:not(.active):hover .step-num {
+                border-color: #48c8dd;
+                color: #087da9;
+            }
+
+            .financialReporting .metric-btn:not(.active):hover {
+                background: rgba(15, 196, 218, .12);
+                color: #fff;
+                transform: translateY(-2px);
+            }
+
+            .financialReporting .chart-col:hover .bar {
+                filter: brightness(1.16);
+            }
+
+            .financialReporting .report-tab:not(.active):hover, .financialReporting .sheet-tab:not(.active):hover {
+                background: #e5f7fc;
+                color: #0c4273;
+                transform: translateY(-2px);
+            }
+
+            .financialReporting .data-row:not(.key):hover {
+                background: #f3fbfe;
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .financialReporting .basis-switch button:not(.active):hover, .financialReporting .indbtn:not(.active):hover {
+                background: #e7f8fc;
+                border-color: #9cdeeb;
+                color: #0c4273;
+                transform: translateY(-2px);
+            }
+
+            .financialReporting .industry-content a:hover {
+                color: #05a7c8;
+            }
+
+            .financialReporting .faq-list details:hover {
+                border-color: #a8dce9;
+            }
+
+            .financialReporting .faq-list summary:hover {
+                color: #087fac;
+            }
+
+            .financialReporting .faq-list summary:after {
+                transition: transform .22s ease;
+            }
+
+            .financialReporting .faq-list details[open] summary:after {
+                transform: rotate(180deg);
+            }
+
+            .financialReporting .footer a:hover {
+                color: #30f1ee;
+                transform: translateX(3px);
+            }
+        }
+
+        .financialReporting .footbar {
+            border-top: 1px solid #224365;
+            margin-top: 42px;
+            padding-top: 20px;
+            font-size: 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        @media(max-width:1100px) {
+            .financialReporting .nav-links {
+                gap: 15px
+            }
+
+            .financialReporting .nav-links a {
+                font-size: 10px
+            }
+
+            .financialReporting .container {
+                width: min(100% - 50px, 1180px)
+            }
+
+            .financialReporting .hero-grid {
+                gap: 10px
+            }
+
+            .financialReporting .hero-art {
+                transform: scale(.88);
+                transform-origin: center right
+            }
+
+            .financialReporting .caps-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto
+            }
+
+            .financialReporting .cap.large {
+                grid-row: span 2;
+                min-height: 480px
+            }
+
+            .financialReporting .cap:not(.large) {
+                min-height: 220px
+            }
+
+            .financialReporting .cap:nth-last-child(1) {
+                grid-column: 2
+            }
+
+            .financialReporting .section-grid, .financialReporting .pain-wrap, .financialReporting .statement-layout, .financialReporting .analytic-layout, .financialReporting .review-layout, .financialReporting .faq-layout {
+                gap: 40px
+            }
+        }
+
+        @media(max-width:800px) {
+            .financialReporting .nav {
+                height: 70px
+            }
+
+            .financialReporting .nav-links {
+                display: none;
+                position: absolute;
+                top: 69px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 22px 30px;
+                flex-direction: column;
+                align-items: stretch;
+                border-bottom: 1px solid #d8e7f2;
+                gap: 16px
+            }
+
+            .financialReporting .nav-links.open {
+                display: flex
+            }
+
+            .financialReporting .nav .btn {
+                margin-left: auto;
+                padding: 11px 13px;
+                font-size: 11px
+            }
+
+            .financialReporting .mobile-toggle {
+                display: block
+            }
+
+            .financialReporting .brand img {
+                width: 135px
+            }
+
+            .financialReporting .container {
+                width: calc(100% - 38px)
+            }
+
+            .financialReporting .sec {
+                padding: 50px 0
+            }
+
+            .financialReporting h2 {
+                font-size: 34px
+            }
+
+            .financialReporting .hero {
+                padding: 75px 0 65px;
+                min-height: auto
+            }
+
+            .financialReporting .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 10px
+            }
+
+            .financialReporting .hero h1 {
+                font-size: clamp(40px, 8vw, 55px)
+            }
+
+            .financialReporting .hero-art {
+                height: 450px;
+                transform: scale(.85);
+                transform-origin: center center;
+                margin-top: 13px
+            }
+
+            .financialReporting .pain-wrap, .financialReporting .statement-layout, .financialReporting .section-grid, .financialReporting .analytic-layout, .financialReporting .review-layout, .financialReporting .faq-layout {
+                grid-template-columns: 1fr
+            }
+
+            .financialReporting .pain-left {
+                position: static
+            }
+
+            .financialReporting .pain-item:nth-child(2) {
+                transform: none
+            }
+
+            .financialReporting .caps-head {
+                display: block
+            }
+
+            .financialReporting .caps-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .financialReporting .cap.large {
+                grid-column: span 2;
+                grid-row: auto;
+                min-height: 390px
+            }
+
+            .financialReporting .cap-visual {
+                height: 100px
+            }
+
+            .financialReporting .steps-line {
+                grid-template-columns: repeat(3, 1fr);
+                row-gap: 28px
+            }
+
+            .financialReporting .steps-line:before {
+                display: none
+            }
+
+            .financialReporting .workflow-detail {
+                display: block
+            }
+
+            .financialReporting .workflow-detail p {
+                margin-top: 12px
+            }
+
+            .financialReporting .pack-head {
+                display: block
+            }
+
+            .financialReporting .pack-controls {
+                margin-top: 24px
+            }
+
+            .financialReporting .pack-panel {
+                grid-template-columns: 1fr
+            }
+
+            .financialReporting .pack-side {
+                border-left: none;
+                border-top: 1px solid #dcecf3
+            }
+
+            .financialReporting .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px
+            }
+
+            .financialReporting .final-card {
+                padding: 37px;
+                display: block
+            }
+
+            .financialReporting .final-card .btn {
+                margin-top: 22px
+            }
+
+            .financialReporting .industry-showcase {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:530px) {
+            .financialReporting .nav-in {
+                gap: 10px
+            }
+
+            .financialReporting .brand img {
+                width: 124px
+            }
+
+            .financialReporting .nav .btn {
+                font-size: 10px;
+                padding: 10px
+            }
+
+            .financialReporting .hero-grid {
+                grid-template-columns: minmax(0, 1fr)
+            }
+
+            .financialReporting .hero-grid>div {
+                min-width: 0
+            }
+
+            .financialReporting .hero .lead {
+                max-width: 100%
+            }
+
+            .financialReporting .btn-row .btn {
+                width: 100%
+            }
+
+            .financialReporting .hero h1 {
+                font-size: 39px
+            }
+
+            .financialReporting .hero .lead {
+                font-size: 15px
+            }
+
+            .financialReporting .hero-art {
+                transform: scale(.61);
+                transform-origin: top left;
+                width: 600px;
+                height: 324px;
+                margin-left: -43px;
+                margin-bottom: 10px
+            }
+
+            .financialReporting .hero-stat {
+                gap: 13px
+            }
+
+            .financialReporting .pain-item {
+                grid-template-columns: 52px 1fr;
+                padding: 23px
+            }
+
+            .financialReporting .caps-grid {
+                grid-template-columns: 1fr
+            }
+
+            .financialReporting .cap.large {
+                grid-column: auto;
+                min-height: 380px
+            }
+
+            .financialReporting .cap:not(.large) {
+                min-height: 210px
+            }
+
+            .financialReporting .cap:nth-last-child(1) {
+                grid-column: auto
+            }
+
+            .financialReporting .steps-line {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .financialReporting .steps-line .step p {
+                font-size: 10px
+            }
+
+            .financialReporting .workflow-detail {
+                padding: 24px
+            }
+
+            .financialReporting .sheet-stage {
+                padding: 12px
+            }
+
+            .financialReporting .sheet-ui {
+                padding: 14px
+            }
+
+            .financialReporting .sheet-row {
+                font-size: 11px
+            }
+
+            .financialReporting .pack-report {
+                padding: 22px 18px
+            }
+
+            .financialReporting .pack-top {
+                display: block
+            }
+
+            .financialReporting .pack-top .chip {
+                display: inline-block;
+                margin-top: 12px
+            }
+
+            .financialReporting .data-row {
+                font-size: 11px
+            }
+
+            .financialReporting .pack-side {
+                padding: 24px 20px
+            }
+
+            .financialReporting .pack-controls {
+                display: block
+            }
+
+            .financialReporting .pack-controls .btn {
+                margin-top: 12px
+            }
+
+            .financialReporting .report-tab {
+                padding: 9px 12px
+            }
+
+            .financialReporting .review-board {
+                padding: 22px
+            }
+
+            .financialReporting .industry-content {
+                padding: 24px
+            }
+
+            .financialReporting .footer-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .financialReporting .footbar {
+                display: block
+            }
+
+            .financialReporting .hero-art .float-tag {
+                font-size: 10px
+            }
+
+            .financialReporting .final-card h2 {
+                font-size: 30px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .financialReporting * {
+                animation: none !important;
+                scroll-behavior: auto !important;
+                transition: none !important
+            }
+
+            .financialReporting .btn:hover, .financialReporting .cap:hover, .financialReporting .brand:hover img, .financialReporting .hero-kpis>div:hover, .financialReporting .micro-doc:hover, .financialReporting .step:hover .step-num, .financialReporting .metric-btn:hover, .financialReporting .report-tab:hover, .financialReporting .sheet-tab:hover, .financialReporting .data-row:hover, .financialReporting .basis-switch button:hover, .financialReporting .indbtn:hover, .financialReporting .footer a:hover {
+                transform: none !important
+            }
+
+            .financialReporting .pain-item:hover, .financialReporting .folio:hover, .financialReporting .float-tag:hover, .financialReporting .info-panel:hover, .financialReporting .workflow-detail:hover, .financialReporting .an-chart:hover, .financialReporting .pack-panel:hover, .financialReporting .review-board:hover, .financialReporting .industry-showcase:hover, .financialReporting .industry-diagram:hover, .financialReporting .final-card:hover, .financialReporting .micro-doc:hover, .financialReporting .hero-kpis>div:hover, .financialReporting .step:hover .step-num, .financialReporting .metric-btn:hover, .financialReporting .report-tab:hover, .financialReporting .sheet-tab:hover, .financialReporting .data-row:hover, .financialReporting .basis-switch button:hover, .financialReporting .indbtn:hover, .financialReporting .footer a:hover {
+                translate: none !important
+            }
+        }
+    

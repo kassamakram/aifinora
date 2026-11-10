@@ -176,6 +176,8 @@ export default function Header() {
                                   ? "/month-end-close-automation"
                                 : service.slug === "financial-dashboards-and-insights"
                                   ? "/financial-dashboards-and-insights"
+                                : service.slug === "financial-reporting"
+                                  ? "/financial-reporting"
                                 : service.slug === "personal-bookkeeping"
                                   ? "/personal-bookkeeping"
                                   : service.slug === "personal-wealth-management"
