@@ -1,0 +1,3907 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Keep your income, expenses, and financial records organized with a simple, reliable personal bookkeeping service."
+    />
+    <title>Personal Bookkeeping</title>
+    <style>
+      :root {
+        --navy: #10234d;
+        --deep: #091935;
+        --blue: #405fb8;
+        --cyan: #67cddd;
+        --teal: #19b6c5;
+        --sky: #edfafd;
+        --bg: #f7f9fb;
+        --ink: #17284b;
+        --muted: #66748a;
+        --border: #dce6ec;
+        --white: #fff;
+        --shadow: 0 24px 65px rgba(20, 41, 84, 0.085);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .hero {
+        position: relative;
+        isolation: isolate;
+        width: 100%;
+        aspect-ratio: 1920 / 819;
+        min-height: 90vh;
+        overflow: hidden;
+        background: var(--white);
+      }
+
+      .hero-art {
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .hero-content {
+        width: min(1350px, calc(100% - 10.8vw));
+        margin-left: max(5.4vw, calc((100% - 1552px) / 2));
+        padding-top: clamp(90px, 6.55vw, 125px);
+      }
+
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin: 0 0 26px;
+        color: var(--navy);
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: 3.2px;
+        line-height: 1.2;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 49px;
+        height: 4px;
+        background: #00cce6;
+        content: "";
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(48px, 3.8vw, 68px);
+        font-weight: 600;
+        letter-spacing: -3.1px;
+        line-height: 1.01;
+      }
+
+      .grad {
+        background: linear-gradient(320deg, #405eb5 0%, #21bcda 90%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .intro {
+        max-width: 670px;
+        margin: 18px 0 0;
+        color: #3f5f85;
+        font-size: 22px;
+        line-height: 1.48;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 21px;
+        margin-top: 29px;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 64px;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+        border: 1px solid transparent;
+        border-radius: 20px;
+        padding: 0 30px;
+        color: var(--navy);
+        font: inherit;
+        font-size: 18px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 160ms ease, box-shadow 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 3px;
+      }
+
+      .button-primary {
+        min-width: 220px;
+        background: linear-gradient(110deg, #08c9df, #2872fa);
+        box-shadow: 0 12px 24px rgba(25, 182, 197, 0.16);
+        color: var(--white);
+      }
+
+      .button-secondary {
+        min-width: 313px;
+        border-color: #cbdcf1;
+        background: rgba(255, 255, 255, 0.75);
+        box-shadow: 0 5px 14px rgba(20, 41, 84, 0.04);
+      }
+
+      .button svg {
+        flex: 0 0 auto;
+      }
+
+      .play-icon {
+        display: grid;
+        width: 32px;
+        height: 32px;
+        place-items: center;
+        border: 3px solid #227bff;
+        border-radius: 50%;
+        color: #227bff;
+      }
+
+      .benefits {
+        display: flex;
+        width: fit-content;
+        align-items: center;
+        gap: 21px;
+        margin: 49px 0 0;
+        padding: 0;
+        color: #28466f;
+        list-style: none;
+      }
+
+      .benefits li {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        white-space: nowrap;
+      }
+
+      .benefits li + li {
+        border-left: 1px solid #c9d8e8;
+        padding-left: 21px;
+      }
+
+      .benefit-icon {
+        display: grid;
+        width: 45px;
+        height: 45px;
+        flex: 0 0 auto;
+        place-items: center;
+        border-radius: 13px;
+        background: rgba(222, 250, 253, 0.84);
+        color: #05b9dc;
+      }
+
+      .why-section {
+        position: relative;
+        overflow: hidden;
+        min-height: 768px;
+        background:
+          radial-gradient(ellipse at 68% 43%, rgba(201, 241, 252, 0.62), transparent 43%),
+          linear-gradient(112deg, #fbfdff 0%, #f5fbff 54%, #f4f9ff 100%);
+      }
+
+      .why-section::before {
+        position: absolute;
+        right: 33%;
+        bottom: -240px;
+        width: 760px;
+        height: 360px;
+        border-radius: 50%;
+        background: rgba(206, 243, 252, 0.55);
+        content: "";
+        transform: rotate(17deg);
+      }
+
+      .why-layout {
+        position: relative;
+        display: grid;
+        width: 100%;
+        max-width: 1350px;
+        min-height: 788px;
+        grid-template-columns: 31% 69%;
+        align-items: center;
+        margin: 0 auto;
+      }
+
+      .why-copy {
+        z-index: 1;
+        max-width: 365px;
+        padding-bottom: 5px;
+      }
+
+      .why-copy .eyebrow {
+        gap: 12px;
+        margin-bottom: 27px;
+        font-size: 15px;
+        letter-spacing: 2.1px;
+      }
+
+      .why-copy .eyebrow::before {
+        width: 33px;
+        height: 3px;
+      }
+
+      .why-copy h2 {
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(42px, 3.8vw, 52px);
+        font-weight: 600;
+        letter-spacing: -2px;
+        line-height: 1.08;
+      }
+
+      .why-copy h2 span {
+        display: block;
+      }
+
+      .why-copy > p:last-child {
+        max-width: 360px;
+        margin: 19px 0 0;
+        color: #4a6687;
+        font-size: 18px;
+        line-height: 1.5;
+      }
+
+      .why-visual {
+        position: relative;
+        min-width: 0;
+        height: 700px;
+      }
+
+      .orbit {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 78%;
+        height: 69%;
+        border: 4px solid rgba(103, 205, 221, 0.45);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .orbit::before,
+      .orbit::after {
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        border: 4px solid var(--white);
+        border-radius: 50%;
+        background: #35cee6;
+        box-shadow: 0 0 0 2px rgba(53, 206, 230, 0.12);
+        content: "";
+      }
+
+      .orbit::before {
+        top: 7%;
+        left: 19%;
+      }
+
+      .orbit::after {
+        right: 3%;
+        bottom: 28%;
+      }
+
+      .why-art {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: min(64%, 520px);
+        height: auto;
+        overflow: visible;
+        filter: drop-shadow(0 22px 24px rgba(31, 129, 197, 0.16));
+        transform: translate(-50%, -49%);
+      }
+
+      .problem-card {
+        position: absolute;
+        z-index: 1;
+        display: flex;
+        width: 235px;
+        min-height: 208px;
+        flex-direction: column;
+        align-items: flex-start;
+        border: 1px solid rgba(255, 255, 255, 0.92);
+        border-radius: 30px;
+        padding: 18px 22px 20px;
+        background: rgba(255, 255, 255, 0.88);
+        box-shadow: 0 18px 42px rgba(69, 133, 188, 0.13);
+        backdrop-filter: blur(8px);
+      }
+
+      .problem-card--expenses {
+        top: 6%;
+        left: 2%;
+      }
+
+      .problem-card--subscriptions {
+        top: 7%;
+        right: 1%;
+      }
+
+      .problem-card--records {
+        bottom: 6%;
+        left: 2.5%;
+      }
+
+      .problem-card--spending {
+        right: 0.5%;
+        bottom: 6%;
+      }
+
+      .problem-icon {
+        display: grid;
+        width: 60px;
+        height: 60px;
+        flex: 0 0 auto;
+        place-items: center;
+        margin-bottom: 10px;
+        border-radius: 19px;
+        background: linear-gradient(145deg, #e6fbff, #d5f3fc);
+        color: #05afd0;
+      }
+
+      .problem-card h3 {
+        margin: 0;
+        color: var(--navy);
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: -0.5px;
+        line-height: 1.14;
+      }
+
+      .problem-card p {
+        margin: 8px 0 0;
+        color: #4d6888;
+        font-size: 15px;
+        line-height: 1.4;
+      }
+
+      .meaning-section {
+        position: relative;
+        overflow: hidden;
+        padding: 62px 0 76px;
+        background:
+          radial-gradient(ellipse at 50% 82%, rgba(233, 247, 255, 0.62), transparent 58%),
+          var(--white);
+          height:90vh;
+      }
+
+      .meaning-inner {
+        width: min(1350px, calc(100% - 9.4vw));
+        margin: 0 auto;
+      }
+
+      .meaning-heading {
+        max-width: 1080px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .meaning-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 16px;
+        border-radius: 999px;
+        padding: 9px 27px;
+        background: #e5f7fc;
+        color: var(--navy);
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.7px;
+        line-height: 1.2;
+        text-transform: uppercase;
+      }
+
+      .meaning-kicker span {
+        color: #00b8d5;
+        font-weight: 700;
+      }
+
+      .meaning-heading h2 {
+        margin: 26px 0 13px;
+        color: var(--deep);
+        font-size: clamp(38px, 4.1vw, 58px);
+        font-weight: 600;
+        letter-spacing: -2.2px;
+        line-height: 1.12;
+      }
+
+      .meaning-heading > p {
+        max-width: 900px;
+        margin: 0 auto;
+        color: #536078;
+        font-size: 19px;
+        line-height: 1.55;
+      }
+
+      .meaning-cards {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 44px;
+        margin-top: 81px;
+      }
+
+      .meaning-card {
+        position: relative;
+        display: flex;
+        min-height: 348px;
+        flex-direction: column;
+        align-items: center;
+        border: 1px solid #e0ebf7;
+        border-radius: 31px;
+        padding: 30px 28px 27px;
+        background: rgba(255, 255, 255, 0.88);
+        box-shadow: 0 13px 28px rgba(34, 91, 150, 0.1);
+        text-align: center;
+      }
+
+      .meaning-card--featured {
+        border: 2px solid #09c9e2;
+        background: linear-gradient(150deg, #f1fdff 4%, #fff 60%, #e8faff 100%);
+        box-shadow: 0 15px 32px rgba(0, 192, 220, 0.2);
+      }
+
+      .meaning-feature {
+        position: absolute;
+        top: -25px;
+        left: 50%;
+        display: flex;
+        min-height: 43px;
+        align-items: center;
+        gap: 10px;
+        border-radius: 999px;
+        padding: 0 21px;
+        background: linear-gradient(100deg, #08cde2, #1687e7);
+        box-shadow: 0 8px 18px rgba(14, 155, 214, 0.2);
+        color: var(--white);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        white-space: nowrap;
+        transform: translateX(-50%);
+      }
+
+      .meaning-icon {
+        display: grid;
+        width: 150px;
+        height: 145px;
+        flex: 0 0 auto;
+        place-items: center;
+        margin: 5px 0 7px;
+        color: #168de5;
+      }
+
+      .meaning-card h3 {
+        margin: 0;
+        color: var(--deep);
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -0.8px;
+        line-height: 1.2;
+      }
+
+      .meaning-card p {
+        max-width: 370px;
+        margin: 13px auto 0;
+        color: #515d75;
+        font-size: 17px;
+        line-height: 1.5;
+      }
+
+      .meaning-vs {
+        position: absolute;
+        z-index: 2;
+        top: 50%;
+        left: calc(33.333% - 7px);
+        display: grid;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+        border: 2px solid #dceeff;
+        border-radius: 50%;
+        background: var(--white);
+        box-shadow: 0 3px 8px rgba(34, 91, 150, 0.08);
+        color: #21649b;
+        font-size: 13px;
+        font-weight: 700;
+        transform: translate(-50%, -50%);
+      }
+
+      .meaning-vs--second {
+        left: calc(66.666% + 7px);
+      }
+
+      .capabilities-section {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 63% 46%, rgba(232, 247, 255, 0.44), transparent 49%),
+          linear-gradient(110deg, #fff 0%, #fbfdff 100%);
+      }
+
+      .capabilities-layout {
+        display: grid;
+        width: min(1350px, calc(100% - 9.4vw));
+        min-height: 90vh;
+        grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.07fr);
+        align-items: center;
+        gap: 34px;
+        margin: 0 auto;
+        padding: 24px 0;
+      }
+
+      .capabilities-intro {
+        align-self: stretch;
+        display: flex;
+        min-width: 0;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 0 12px;
+      }
+
+      .capabilities-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin: 0 0 19px;
+        color: var(--navy);
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 1.7px;
+        line-height: 1.3;
+        text-transform: uppercase;
+      }
+
+      .capabilities-eyebrow::before {
+        width: 39px;
+        height: 3px;
+        flex: 0 0 auto;
+        background: #00cce6;
+        content: "";
+      }
+
+      .capabilities-intro h2 {
+        max-width: 640px;
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(36px, 2.7vw, 43px);
+        font-weight: 600;
+        letter-spacing: -1.9px;
+        line-height: 1.12;
+      }
+
+      .capabilities-break {
+        display: block;
+      }
+
+      .capabilities-intro > p {
+        max-width: 510px;
+        margin: 15px 0 0;
+        color: #435d7e;
+        font-size: 18px;
+        line-height: 1.5;
+      }
+
+      .capabilities-art {
+        display: block;
+        width: 100%;
+        height: auto;
+        /* border-radius: 50%; */
+        /* filter: contrast(2.4) saturate(1.8);
+        mix-blend-mode: screen; */
+        object-fit: contain;
+      }
+
+      .capabilities-illustration {
+        width: min(100%, 540px);
+        margin: 20px 0 -7px -16px;
+        /* border-radius: 50%; */
+        background: radial-gradient(ellipse, #cceeff 0%, #e8f8ff 58%, rgba(255, 255, 255, 0) 76%);
+        isolation: isolate;
+      }
+
+      .capabilities-grid {
+        display: grid;
+        min-width: 0;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 20px 16px;
+        align-content: center;
+      }
+
+      .capability-card {
+        display: flex;
+        min-width: 0;
+        min-height: 218px;
+        grid-column: span 2;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        border: 1px solid #e1ebf5;
+        border-radius: 27px;
+        padding: 8px 15px 16px;
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.98), #f7faff);
+        box-shadow: 0 8px 18px rgba(26, 73, 126, 0.07);
+        text-align: center;
+      }
+
+      .capability-card:nth-child(1),
+      .capability-card:nth-child(5) {
+        border-color: #d7f0fa;
+        background: linear-gradient(145deg, #edfaff, #e1f6fc);
+      }
+
+      .capability-card:nth-child(4) {
+        grid-column: 1 / span 3;
+        grid-row: 2;
+      }
+
+      .capability-card:nth-child(5) {
+        grid-column: 4 / span 3;
+        grid-row: 2;
+      }
+
+      .capability-icon {
+        display: grid;
+        width: 100px;
+        height: 88px;
+        flex: 0 0 auto;
+        place-items: center;
+        margin-bottom: 4px;
+        color: #168de5;
+      }
+
+      .capability-icon svg {
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+      }
+
+      .capability-card h3 {
+        margin: 0;
+        color: var(--deep);
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: -0.5px;
+        line-height: 1.22;
+      }
+
+      .capability-card p {
+        max-width: 265px;
+        margin: 8px 0 0;
+        color: #425b7b;
+        font-size: 16px;
+        line-height: 1.42;
+      }
+
+      .process-section {
+        position: relative;
+        overflow: hidden;
+        padding: clamp(24px, 1.5vw, 30px) 0 clamp(42px, 4vw, 70px);
+        background:
+          radial-gradient(ellipse at 50% 70%, #f5fbff 0%, transparent 62%),
+          radial-gradient(ellipse at 0% 0%, rgba(210, 235, 255, 0.5), transparent 22%),
+          radial-gradient(ellipse at 100% 0%, rgba(210, 235, 255, 0.45), transparent 22%),
+          linear-gradient(110deg, #fff, #f8fcff);
+      }
+
+      .process-inner {
+        width: min(1350px, calc(100% - 9.2vw));
+        margin: 0 auto;
+      }
+
+      .process-heading {
+        margin: 0 auto clamp(28px, 2.8vw, 48px);
+        text-align: center;
+      }
+
+      .process-eyebrow {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin: 0 0 15px;
+        color: var(--navy);
+        font-size: clamp(12px, 0.9vw, 16px);
+        font-weight: 600;
+        letter-spacing: 1.1px;
+        text-transform: uppercase;
+      }
+
+      .process-eyebrow::before {
+        width: 28px;
+        height: 3px;
+        background: #00cce6;
+        content: "";
+      }
+
+      .process-heading h2 {
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(28px, 2.6vw, 44px);
+        font-weight: 600;
+        letter-spacing: -1.5px;
+        line-height: 1.2;
+      }
+
+      .process-heading > p {
+        margin: 7px 0 0;
+        color: #466080;
+        font-size: clamp(14px, 1vw, 18px);
+        line-height: 1.4;
+      }
+
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: clamp(32px, 3.2vw, 56px);
+      }
+
+      .process-card {
+        position: relative;
+        display: flex;
+        min-width: 0;
+        min-height: clamp(190px, 16vw, 278px);
+        flex-direction: column;
+        align-items: center;
+        border: 1px solid #e1edf9;
+        border-radius: clamp(22px, 2.3vw, 36px);
+        padding: clamp(12px, 1.25vw, 22px) 13px 18px;
+        background: rgba(255, 255, 255, 0.76);
+        box-shadow: 0 10px 24px rgba(37, 97, 150, 0.08);
+        text-align: center;
+      }
+
+      .process-card:nth-child(1) {
+        border-color: #d6f1fa;
+        background: linear-gradient(145deg, #eafaff, #e3f7fc);
+      }
+
+      .process-card:nth-child(5) {
+        border-color: #d9f3e7;
+        background: linear-gradient(145deg, #effcf6, #e8f9f2);
+      }
+
+      .process-number {
+        position: absolute;
+        top: -9px;
+        left: clamp(12px, 1vw, 18px);
+        display: grid;
+        width: clamp(30px, 2.5vw, 44px);
+        height: clamp(30px, 2.5vw, 44px);
+        place-items: center;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #10c5e1, #1889e9);
+        color: var(--white);
+        font-size: clamp(12px, 1vw, 17px);
+        font-weight: 700;
+      }
+
+      .process-icon {
+        display: grid;
+        width: clamp(68px, 5.3vw, 92px);
+        height: clamp(62px, 4.8vw, 84px);
+        flex: 0 0 auto;
+        place-items: center;
+        margin-bottom: 7px;
+        color: #168de5;
+      }
+
+      .process-icon svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      .process-card h3 {
+        margin: 0;
+        color: var(--deep);
+        font-size: clamp(16px, 1.45vw, 23px);
+        font-weight: 600;
+        letter-spacing: -0.45px;
+        line-height: 1.15;
+      }
+
+      .process-card p {
+        margin: 8px 0 0;
+        color: #435b7a;
+        font-size: clamp(12px, 0.95vw, 16px);
+        line-height: 1.32;
+      }
+
+      .process-arrow {
+        position: absolute;
+        z-index: 1;
+        top: 50%;
+        right: calc(-1 * clamp(26px, 3vw, 52px));
+        display: grid;
+        width: clamp(26px, 3vw, 45px);
+        height: clamp(26px, 3vw, 45px);
+        place-items: center;
+        border: 1px solid #d6edfc;
+        border-radius: 50%;
+        background: var(--white);
+        box-shadow: 0 4px 12px rgba(37, 97, 150, 0.12);
+        color: #13aee5;
+        transform: translateY(-50%);
+      }
+
+      .reports-section {
+        position: relative;
+        overflow: hidden;
+        min-height: clamp(560px, 42.6vw, 760px);
+        background-color: var(--deep);
+        background-image: url("assets/img-4.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        color: var(--white);
+      }
+
+      .reports-inner {
+        display: grid;
+        width: min(1600px, calc(100% - 9.2vw));
+        min-height: clamp(560px, 42.6vw, 760px);
+        grid-template-columns: minmax(250px, 0.9fr) minmax(350px, 1.6fr) minmax(320px, 0.82fr);
+        align-items: center;
+        gap: clamp(20px, 1.8vw, 32px);
+        margin: 0 auto;
+        padding: 42px 0;
+      }
+
+      .reports-copy {
+        z-index: 1;
+      }
+
+      .reports-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 25px;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: clamp(12px, 1vw, 17px);
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+      }
+
+      .reports-eyebrow::before {
+        width: 26px;
+        height: 2px;
+        background: #00d9eb;
+        content: "";
+      }
+
+      .reports-copy h2 {
+        max-width: 460px;
+        margin: 0;
+        color: var(--white);
+        font-size: clamp(40px, 3.7vw, 60px);
+        font-weight: 600;
+        letter-spacing: -2px;
+        line-height: 1.02;
+      }
+
+      .reports-copy h2 span {
+        display: block;
+        color: #00d5e8;
+      }
+
+      .reports-copy > p:last-child {
+        max-width: 390px;
+        margin: 22px 0 0;
+        color: rgba(255, 255, 255, 0.84);
+        font-size: clamp(15px, 1.15vw, 19px);
+        line-height: 1.55;
+      }
+
+      .report-highlights {
+        z-index: 1;
+        display: grid;
+        gap: clamp(12px, 1.3vw, 23px);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .report-highlight {
+        display: flex;
+        min-height: clamp(68px, 5.2vw, 91px);
+        align-items: center;
+        gap: clamp(12px, 1.1vw, 19px);
+        border: 1px solid rgba(43, 150, 241, 0.37);
+        border-radius: clamp(15px, 1.6vw, 24px);
+        padding: 10px clamp(12px, 1.2vw, 21px);
+        background: rgba(4, 43, 100, 0.9);
+        box-shadow: 0 7px 18px rgba(0, 12, 38, 0.16);
+      }
+
+      .report-icon {
+        display: grid;
+        width: clamp(46px, 4.5vw, 78px);
+        height: clamp(46px, 4.5vw, 78px);
+        flex: 0 0 auto;
+        place-items: center;
+        border-radius: clamp(12px, 1.3vw, 22px);
+        background: linear-gradient(145deg, #e5fcff, #8eeaff);
+        color: #078bdc;
+      }
+
+      .report-icon svg {
+        width: 60%;
+        height: 60%;
+      }
+
+      .report-highlight:nth-child(2) .report-icon {
+        background: linear-gradient(145deg, #e9eaff, #aaa7ff);
+        color: #6254ea;
+      }
+
+      .report-highlight:nth-child(3) .report-icon {
+        background: linear-gradient(145deg, #d6fff5, #6ce5c3);
+        color: #0c9d74;
+      }
+
+      .report-highlight:nth-child(4) .report-icon {
+        background: linear-gradient(145deg, #fff5d5, #ffc75e);
+        color: #d68a08;
+      }
+
+      .report-highlight h3 {
+        margin: 0;
+        color: var(--white);
+        font-size: clamp(14px, 1.2vw, 20px);
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
+      .report-highlight p {
+        margin: 5px 0 0;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: clamp(12px, 1vw, 17px);
+        line-height: 1.35;
+      }
+
+      .sample-report-section {
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 68% 48%, rgba(223, 242, 255, 0.45), transparent 49%),
+          linear-gradient(110deg, #fff, #fbfdff);
+      }
+
+      .sample-report-layout {
+        display: grid;
+        width: min(1350px, calc(100% - 6.8vw));
+        min-height: clamp(680px, 58.7vw, 900px);
+        grid-template-columns: minmax(270px, 0.72fr) minmax(0, 1.8fr);
+        align-items: center;
+        gap: clamp(18px, 2vw, 36px);
+        margin: 0 auto;
+        padding: 38px 0;
+      }
+
+      .sample-report-copy {
+        z-index: 1;
+        padding-left: 1px;
+      }
+
+      .sample-report-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 0 0 20px;
+        color: var(--navy);
+        font-size: clamp(13px, 1vw, 17px);
+        font-weight: 600;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+      }
+
+      .sample-report-eyebrow::before {
+        width: 39px;
+        height: 4px;
+        flex: 0 0 auto;
+        border-radius: 2px;
+        background: #00cce6;
+        content: "";
+      }
+
+      .sample-report-copy h2 {
+        max-width: 430px;
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(33px, 3.1vw, 52px);
+        font-weight: 600;
+        letter-spacing: -1.8px;
+        line-height: 1.08;
+      }
+
+      .sample-report-copy h2 span {
+        display: block;
+        color: #13abd4;
+      }
+
+      .sample-report-copy > p:last-of-type {
+        max-width: 430px;
+        margin: 17px 0 0;
+        color: #344f73;
+        font-size: clamp(16px, 1.15vw, 20px);
+        line-height: 1.48;
+      }
+
+      .sample-report-benefits {
+        display: grid;
+        gap: clamp(10px, 1vw, 18px);
+        margin: clamp(20px, 2vw, 42px) 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .sample-report-benefit {
+        display: flex;
+        min-width: 0;
+        align-items: center;
+        gap: 16px;
+        color: var(--navy);
+        font-size: clamp(16px, 1.25vw, 21px);
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .sample-report-benefit-icon {
+        display: grid;
+        width: clamp(48px, 4vw, 68px);
+        height: clamp(48px, 4vw, 68px);
+        flex: 0 0 auto;
+        place-items: center;
+        border-radius: 17px;
+        background: linear-gradient(145deg, #e5fbff, #d6f6fb);
+        color: #00bad4;
+      }
+
+      .sample-report-benefit-icon svg {
+        width: 58%;
+        height: 58%;
+      }
+
+      .sample-report-art {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .accuracy-section {
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 68% 48%, rgba(226, 245, 255, 0.52), transparent 49%),
+          linear-gradient(110deg, #fff, #fbfdff);
+      }
+
+      .accuracy-layout {
+        display: grid;
+        width: min(1350px, calc(100% - 7vw));
+        min-height: clamp(650px, 51vw, 820px);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+        align-items: center;
+        gap: clamp(20px, 2.5vw, 42px);
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      .accuracy-intro {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .accuracy-eyebrow,
+      .connected-eyebrow,
+      .faq-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 0 0 24px;
+        font-size: clamp(12px, 0.95vw, 16px);
+        font-weight: 600;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+      }
+
+      .accuracy-eyebrow,
+      .faq-eyebrow {
+        color: var(--navy);
+      }
+
+      .accuracy-eyebrow::before,
+      .connected-eyebrow::before,
+      .faq-eyebrow::before {
+        width: 38px;
+        height: 4px;
+        flex: 0 0 auto;
+        border-radius: 2px;
+        background: #00cce6;
+        content: "";
+      }
+
+      .accuracy-intro h2,
+      .connected-intro h2,
+      .faq-heading h2 {
+        margin: 0;
+        font-size: clamp(35px, 3.2vw, 50px);
+        font-weight: 600;
+        letter-spacing: -1.7px;
+        line-height: 1.08;
+      }
+
+      .accuracy-intro h2 {
+        color: var(--navy);
+      }
+
+      .accuracy-intro h2 span,
+      .faq-heading h2 span {
+        display: block;
+        color: #13abd4;
+      }
+
+      .accuracy-intro > p:last-of-type {
+        max-width: 470px;
+        margin: 10px 0 0;
+        color: #3e5879;
+        font-size: clamp(16px, 1.2vw, 20px);
+        line-height: 1.5;
+      }
+
+      .accuracy-art {
+        display: block;
+        width: min(100%, 520px);
+        height: auto;
+        margin: 24px 0 -12px -10px;
+        object-fit: contain;
+      }
+
+      .accuracy-grid {
+        display: grid;
+        min-width: 0;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: clamp(16px, 2vw, 30px) clamp(14px, 1.6vw, 26px);
+      }
+
+      .accuracy-card {
+        position: relative;
+        display: grid;
+        min-width: 0;
+        min-height: clamp(200px, 10vw, 230px);
+        grid-column: span 3;
+        grid-template-columns: clamp(50px, 8vw, 85px) minmax(0, 1fr);
+        align-content: start;
+        align-items: start;
+        gap: clamp(15px, 2vw, 20px);
+        overflow: hidden;
+        border: 1px solid rgba(37, 148, 226, 0.14);
+        border-radius: clamp(25px, 3vw, 38px);
+        padding: clamp(18px, 2vw, 25px);
+        background:
+          radial-gradient(ellipse at 38% 38%, rgba(255, 255, 255, 0.96), transparent 82%),
+          linear-gradient(135deg, #f2fbff, #eaf8ff);
+        box-shadow: 0 13px 28px rgba(43, 107, 170, 0.11);
+      }
+
+      .accuracy-card:nth-child(1),
+      .accuracy-card:nth-child(2) {
+        grid-column: span 3;
+      }
+
+      .accuracy-card:nth-child(n + 3) {
+        min-height: clamp(230px, 18vw, 260px);
+        grid-column: span 2;
+        grid-template-columns: clamp(70px, 7.5vw, 90px) minmax(0, 1fr);
+        gap: clamp(14px, 1.5vw, 20px);
+        padding: clamp(20px, 2vw, 28px);
+      }
+
+      .accuracy-card-copy {
+        position: relative;
+        z-index: 1;
+        min-width: 0;
+        grid-column: 2;
+      }
+
+      .accuracy-card::after {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 38%;
+        background: linear-gradient(110deg, transparent 48%, rgba(31, 177, 247, 0.16) 76%, rgba(19, 173, 241, 0.32));
+        clip-path: polygon(0 100%, 42% 100%, 61% 90%, 76% 66%, 90% 40%, 100% 28%, 100% 100%);
+        content: "";
+        pointer-events: none;
+      }
+
+      .accuracy-card::before {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 33%;
+        background: linear-gradient(110deg, transparent 58%, rgba(13, 175, 247, 0.58));
+        clip-path: polygon(0 100%, 55% 100%, 75% 92%, 89% 65%, 100% 34%, 100% 100%);
+        content: "";
+        pointer-events: none;
+      }
+
+      .accuracy-card:nth-child(2) {
+        border-color: rgba(25, 197, 149, 0.18);
+        background:
+          radial-gradient(ellipse at 38% 38%, rgba(255, 255, 255, 0.96), transparent 82%),
+          linear-gradient(135deg, #f2fffc, #e8fbf6);
+      }
+
+      .accuracy-card:nth-child(2)::after {
+        background: linear-gradient(110deg, transparent 48%, rgba(29, 216, 168, 0.16) 76%, rgba(23, 205, 158, 0.34));
+      }
+
+      .accuracy-card:nth-child(2)::before {
+        background: linear-gradient(110deg, transparent 58%, rgba(17, 214, 162, 0.62));
+      }
+
+      .accuracy-card:nth-child(3) {
+        border-color: rgba(130, 102, 237, 0.16);
+        background:
+          radial-gradient(ellipse at 38% 38%, rgba(255, 255, 255, 0.96), transparent 82%),
+          linear-gradient(135deg, #f9f7ff, #f0edff);
+      }
+
+      .accuracy-card:nth-child(3)::after {
+        background: linear-gradient(110deg, transparent 48%, rgba(133, 99, 245, 0.16) 76%, rgba(129, 91, 243, 0.34));
+      }
+
+      .accuracy-card:nth-child(3)::before {
+        background: linear-gradient(110deg, transparent 58%, rgba(127, 91, 247, 0.64));
+      }
+
+      .accuracy-card:nth-child(4) {
+        border-color: rgba(238, 154, 43, 0.18);
+        background:
+          radial-gradient(ellipse at 38% 38%, rgba(255, 255, 255, 0.96), transparent 82%),
+          linear-gradient(135deg, #fffaf3, #fff3e4);
+      }
+
+      .accuracy-card:nth-child(4)::after {
+        background: linear-gradient(110deg, transparent 48%, rgba(255, 168, 62, 0.18) 76%, rgba(247, 157, 36, 0.37));
+      }
+
+      .accuracy-card:nth-child(4)::before {
+        background: linear-gradient(110deg, transparent 58%, rgba(255, 157, 33, 0.68));
+      }
+
+      .accuracy-card:nth-child(5)::after {
+        background: linear-gradient(110deg, transparent 48%, rgba(31, 177, 247, 0.16) 76%, rgba(19, 173, 241, 0.32));
+      }
+
+      .accuracy-card:nth-child(5)::before {
+        background: linear-gradient(110deg, transparent 58%, rgba(13, 175, 247, 0.58));
+      }
+
+      .accuracy-icon {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: clamp(50px, 8vw, 80px);
+        height: clamp(50px, 8vw, 80px);
+        place-items: center;
+        border: 1px solid rgba(17, 187, 225, 0.18);
+        border-radius: clamp(19px, 2.4vw, 30px);
+        background: linear-gradient(145deg, #f5fdff, #dcf6ff);
+        box-shadow: 0 8px 18px rgba(26, 169, 214, 0.14), inset 0 1px 3px rgba(255, 255, 255, 0.95);
+        color: #1199ea;
+      }
+
+      .accuracy-icon svg {
+        width: 63%;
+        height: 63%;
+      }
+
+      .accuracy-card:nth-child(n + 3) .accuracy-icon {
+        width: clamp(70px, 7.5vw, 90px);
+        height: clamp(70px, 7.5vw, 90px);
+      }
+
+      .accuracy-card:nth-child(2) .accuracy-icon {
+        border-color: rgba(26, 214, 163, 0.18);
+        background: linear-gradient(145deg, #f4fffb, #d9fff3);
+        color: #10c98d;
+      }
+
+      .accuracy-card:nth-child(3) .accuracy-icon {
+        border-color: rgba(140, 103, 255, 0.18);
+        background: linear-gradient(145deg, #fbfaff, #ebe6ff);
+        color: #7757f1;
+      }
+
+      .accuracy-card:nth-child(4) .accuracy-icon {
+        border-color: rgba(255, 162, 51, 0.2);
+        background: linear-gradient(145deg, #fffaf4, #ffebd4);
+        color: #f27900;
+      }
+
+      .accuracy-card:nth-child(5) .accuracy-icon {
+        color: #168de5;
+      }
+
+      .accuracy-card h3 {
+        margin: 0;
+        color: var(--deep);
+        font-size: clamp(18px, 2.1vw, 22px);
+        font-weight: 600;
+        letter-spacing: -0.75px;
+        line-height: 1.08;
+      }
+
+      .accuracy-card p {
+        margin: 9px 0 0;
+        color: #3f5878;
+        font-size: clamp(16px, 1.5vw, 17px);
+        line-height: 1.28;
+      }
+
+      .accuracy-card:nth-child(n + 3) h3 {
+        grid-column: 2;
+        font-size: clamp(18px, 1.55vw, 22px);
+      }
+
+      .accuracy-card:nth-child(n + 3) p {
+        grid-column: 1 / -1;
+        margin: 10px 0 0;
+        padding: 0 clamp(12px, 1.5vw, 18px);
+        font-size: clamp(14px, 1.1vw, 16px);
+      }
+
+      .connected-section {
+        position: relative;
+        overflow: hidden;
+        color: var(--white);
+        background:
+          radial-gradient(ellipse at 96% 0%, rgba(19, 93, 185, 0.34), transparent 34%),
+          radial-gradient(ellipse at 0% 100%, rgba(14, 89, 171, 0.48), transparent 28%),
+          linear-gradient(115deg, #071b3a, #082958 56%, #061a3a);
+      }
+
+      .connected-section::before,
+      .connected-section::after {
+        position: absolute;
+        width: 570px;
+        height: 180px;
+        border: 1px solid rgba(25, 129, 240, 0.25);
+        border-radius: 50%;
+        content: "";
+        pointer-events: none;
+      }
+
+      .connected-section::before {
+        top: -128px;
+        right: -72px;
+        transform: rotate(20deg);
+      }
+
+      .connected-section::after {
+        bottom: -130px;
+        left: -150px;
+        width: 670px;
+        transform: rotate(-13deg);
+      }
+
+      .connected-layout {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: min(1350px, calc(100% - 7vw));
+        min-height: clamp(620px, 50vw, 820px);
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        align-items: center;
+        gap: clamp(28px, 4vw, 66px);
+        margin: 0 auto;
+        padding: 54px 0;
+      }
+
+      .connected-intro {
+        max-width: 620px;
+      }
+
+      .connected-eyebrow {
+        color: rgba(255, 255, 255, 0.88);
+      }
+
+      .connected-intro h2 {
+        color: var(--white);
+      }
+
+      .connected-intro h2 span {
+        display: block;
+        color: #18d5e8;
+      }
+
+      .connected-intro > p {
+        margin: 22px 0 0;
+        color: rgba(237, 245, 255, 0.82);
+        font-size: clamp(16px, 1.3vw, 21px);
+        line-height: 1.5;
+      }
+
+      .connected-note {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-top: 37px;
+        border: 1px solid rgba(31, 152, 238, 0.6);
+        border-radius: 20px;
+        padding: 16px 21px;
+        background: rgba(15, 67, 123, 0.48);
+        color: rgba(244, 249, 255, 0.9);
+        font-size: clamp(14px, 1.1vw, 18px);
+        line-height: 1.45;
+      }
+
+      .connected-note-icon {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        flex: 0 0 auto;
+        place-items: center;
+        border-right: 1px solid rgba(66, 208, 245, 0.65);
+        padding-right: 14px;
+        color: #29dcf0;
+      }
+
+      .connected-note-icon svg {
+        width: 28px;
+        height: 28px;
+      }
+
+      .connected-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(14px, 1.5vw, 24px);
+      }
+
+      .connected-card {
+        min-width: 0;
+        min-height: clamp(190px, 15vw, 245px);
+        border: 1px solid rgba(69, 149, 229, 0.48);
+        border-radius: 27px;
+        padding: clamp(20px, 1.8vw, 28px);
+        background: linear-gradient(145deg, rgba(15, 63, 117, 0.84), rgba(7, 42, 87, 0.86));
+        box-shadow: inset 0 1px rgba(255, 255, 255, 0.05), 0 12px 25px rgba(0, 10, 28, 0.13);
+      }
+
+      .connected-icon {
+        display: grid;
+        width: 62px;
+        height: 62px;
+        place-items: center;
+        margin-bottom: 17px;
+        border-radius: 17px;
+        background: linear-gradient(145deg, #0d5ea6, #08417c);
+        color: #16d4ee;
+      }
+
+      .connected-icon svg {
+        width: 34px;
+        height: 34px;
+      }
+
+      .connected-card h3 {
+        margin: 0;
+        color: var(--white);
+        font-size: clamp(18px, 1.5vw, 24px);
+        font-weight: 600;
+        letter-spacing: -0.45px;
+        line-height: 1.2;
+      }
+
+      .connected-card p {
+        margin: 8px 0 0;
+        color: rgba(231, 240, 255, 0.78);
+        font-size: clamp(14px, 1.1vw, 18px);
+        line-height: 1.45;
+      }
+
+      .faq-section {
+        overflow: hidden;
+        background: linear-gradient(110deg, #fff, #f7fbff);
+      }
+
+      .faq-layout {
+        display: grid;
+        width: min(1350px, calc(100% - 7vw));
+        grid-template-columns: minmax(0, 1.12fr) minmax(300px, 1.2fr) minmax(280px, 0.8fr);
+        align-items: start;
+        gap: clamp(28px, 3vw, 50px);
+        margin: 0 auto;
+        padding: clamp(54px, 5vw, 82px) 0 34px;
+      }
+
+      .faq-heading {
+        margin-bottom: 25px;
+      }
+
+      .faq-heading .faq-eyebrow {
+        margin-bottom: 14px;
+      }
+
+      .faq-heading h2 {
+        color: var(--navy);
+        font-size: clamp(34px, 3vw, 48px);
+      }
+
+      .faq-heading > p {
+        margin: 10px 0 0;
+        color: #4a607d;
+        font-size: clamp(15px, 1.1vw, 18px);
+        line-height: 1.45;
+      }
+
+      .faq-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .faq-item {
+        overflow: hidden;
+        border: 1px solid #dfeaf6;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.94);
+        box-shadow: 0 4px 14px rgba(31, 76, 130, 0.04);
+      }
+
+      .faq-item summary {
+        display: grid;
+        min-height: 70px;
+        grid-template-columns: 48px minmax(0, 1fr) 24px;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 17px;
+        color: var(--navy);
+        cursor: pointer;
+        list-style: none;
+      }
+
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-icon {
+        display: grid;
+        width: 46px;
+        height: 46px;
+        place-items: center;
+        border-radius: 14px;
+        background: #e7f8ff;
+        color: #1589e2;
+      }
+
+      .faq-item:nth-child(2) .faq-icon {
+        background: #f0eaff;
+        color: #8259e8;
+      }
+
+      .faq-item:nth-child(3) .faq-icon {
+        background: #e9fbf2;
+        color: #1bac70;
+      }
+
+      .faq-item:nth-child(4) .faq-icon {
+        background: #fff3e1;
+        color: #ed9828;
+      }
+
+      .faq-icon svg {
+        width: 25px;
+        height: 25px;
+      }
+
+      .faq-question {
+        min-width: 0;
+      }
+
+      .faq-question strong {
+        display: block;
+        font-size: clamp(15px, 1.15vw, 19px);
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .faq-question span {
+        display: block;
+        margin-top: 2px;
+        color: #536782;
+        font-size: clamp(13px, 0.95vw, 16px);
+        line-height: 1.35;
+      }
+
+      .faq-chevron {
+        color: var(--navy);
+        transition: transform 160ms ease;
+      }
+
+      .faq-item[open] .faq-chevron {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        margin: 0;
+        padding: 0 22px 17px 79px;
+        color: #4b617e;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+
+      .category-panel {
+        overflow: hidden;
+        border: 1px solid #dce8f6;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.94);
+        box-shadow: 0 10px 25px rgba(37, 97, 150, 0.08);
+      }
+
+      .faq-report-art {
+        display: block;
+        width: 100%;
+        height: auto;
+        align-self: center;
+        filter: drop-shadow(0 13px 22px rgba(35, 91, 150, 0.14));
+      }
+
+      .category-panel h3 {
+        margin: 0;
+        border-bottom: 1px solid #e3edf8;
+        padding: 17px 19px;
+        color: var(--navy);
+        font-size: clamp(18px, 1.45vw, 24px);
+        font-weight: 600;
+      }
+
+      .category-list {
+        margin: 0;
+        padding: 2px 18px;
+        list-style: none;
+      }
+
+      .category-list li {
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr);
+        align-items: center;
+        gap: 12px;
+        border-bottom: 1px solid #e7eef7;
+        padding: 13px 0;
+      }
+
+      .category-list li:last-child {
+        border-bottom: 0;
+      }
+
+      .category-icon {
+        display: grid;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+        border-radius: 14px;
+        background: #e8fbf2;
+        color: #18ad69;
+      }
+
+      .category-list li:nth-child(2) .category-icon {
+        background: #fff0ef;
+        color: #ec6464;
+      }
+
+      .category-list li:nth-child(3) .category-icon {
+        background: #e7f8ff;
+        color: #149de2;
+      }
+
+      .category-list li:nth-child(4) .category-icon {
+        background: #f0ebff;
+        color: #895be8;
+      }
+
+      .category-list li:nth-child(5) .category-icon {
+        background: #fff4e5;
+        color: #e99a24;
+      }
+
+      .category-icon svg {
+        width: 25px;
+        height: 25px;
+      }
+
+      .category-list strong {
+        display: block;
+        color: var(--navy);
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      .category-list p {
+        margin: 2px 0 0;
+        color: #536782;
+        font-size: 13px;
+        line-height: 1.35;
+      }
+
+      .faq-cta-wrap {
+        width: min(1350px, calc(100% - 7vw));
+        margin: 0 auto clamp(38px, 4vw, 64px);
+      }
+
+      .faq-cta {
+        position: relative;
+        display: grid;
+        min-height: 150px;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 25px;
+        overflow: hidden;
+        border: 1px solid rgba(75, 186, 255, 0.28);
+        border-radius: 30px;
+        padding: 28px clamp(26px, 4vw, 66px);
+        background:
+          radial-gradient(ellipse at 95% 0%, rgba(22, 193, 237, 0.55), transparent 34%),
+          linear-gradient(105deg, #0a3475, #064fa4 68%, #087ddd);
+        box-shadow: 0 16px 36px rgba(17, 79, 148, 0.17);
+        color: var(--white);
+      }
+
+      .faq-cta-copy {
+        max-width: 760px;
+      }
+
+      .faq-cta-copy h2 {
+        margin: 0;
+        color: var(--white);
+        font-size: clamp(27px, 2.6vw, 42px);
+        font-weight: 600;
+        letter-spacing: -1.2px;
+      }
+
+      .faq-cta-copy h2 span {
+        color: #23d9eb;
+      }
+
+      .faq-cta-copy p {
+        margin: 7px 0 0;
+        color: rgba(255, 255, 255, 0.88);
+        font-size: clamp(14px, 1.1vw, 18px);
+        line-height: 1.45;
+      }
+
+      .faq-cta-link {
+        display: inline-flex;
+        min-height: 62px;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+        border: 1px solid rgba(255, 255, 255, 0.75);
+        border-radius: 999px;
+        padding: 0 29px;
+        background: linear-gradient(110deg, #fff, #eaf6ff);
+        box-shadow: 0 8px 20px rgba(0, 17, 54, 0.16);
+        color: var(--navy);
+        font-size: clamp(15px, 1.15vw, 19px);
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: transform 160ms ease;
+      }
+
+      .faq-cta-link:hover {
+        transform: translateY(-2px);
+      }
+
+      .faq-cta-link:focus-visible {
+        outline: 3px solid #7aeaff;
+        outline-offset: 4px;
+      }
+
+      .faq-cta-link svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      @media (max-width: 1100px) {
+        .accuracy-layout,
+        .connected-layout,
+        .faq-layout,
+        .faq-cta-wrap {
+          width: calc(100% - 64px);
+        }
+
+        .accuracy-layout {
+          min-height: 0;
+          grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.25fr);
+          gap: 20px;
+          padding: 60px 0;
+        }
+
+        .accuracy-card {
+          min-height: 185px;
+          grid-template-columns: 58px minmax(0, 1fr);
+          gap: 12px;
+          padding: 17px;
+        }
+
+        .accuracy-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .accuracy-card:nth-child(n) {
+          grid-column: auto;
+        }
+
+        .accuracy-card:nth-child(n + 3) {
+          min-height: 240px;
+          grid-template-columns: 62px minmax(0, 1fr);
+          gap: 12px;
+          padding: 18px;
+        }
+
+        .accuracy-card:nth-child(n + 3) .accuracy-icon {
+          width: 62px;
+          height: 62px;
+        }
+
+        .accuracy-card:nth-child(n + 3) h3 {
+          font-size: 19px;
+        }
+
+        .accuracy-card:nth-child(n + 3) p {
+          font-size: 14px;
+        }
+
+        .accuracy-card:nth-child(5) {
+          width: min(100%, 360px);
+          grid-column: 1 / -1;
+          justify-self: center;
+        }
+
+        .accuracy-icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 17px;
+        }
+
+        .accuracy-card h3 {
+          font-size: clamp(17px, 1.8vw, 21px);
+        }
+
+        .accuracy-card p {
+          font-size: 14px;
+        }
+
+        .connected-layout {
+          min-height: 0;
+          gap: 30px;
+          padding: 64px 0;
+        }
+
+        .connected-card {
+          min-height: 205px;
+        }
+
+        .faq-layout {
+          grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+          gap: 25px;
+        }
+
+        .faq-content {
+          grid-column: 1;
+          grid-row: 1;
+        }
+
+        .faq-report-art {
+          width: min(100%, 720px);
+          grid-column: 1 / -1;
+          grid-row: 2;
+          margin: 0 auto;
+        }
+
+        .category-panel {
+          grid-column: 2;
+          grid-row: 1;
+        }
+      }
+
+      @media (max-width: 820px) {
+        .accuracy-layout {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+
+        .accuracy-intro {
+          display: grid;
+          grid-template-columns: minmax(0, 0.9fr) minmax(220px, 0.8fr);
+          align-items: center;
+          column-gap: 24px;
+        }
+
+        .accuracy-eyebrow,
+        .accuracy-intro h2,
+        .accuracy-intro > p:last-of-type {
+          grid-column: 1;
+        }
+
+        .accuracy-eyebrow {
+          margin-bottom: 14px;
+        }
+
+        .accuracy-intro > p:last-of-type {
+          margin-top: 12px;
+        }
+
+        .accuracy-art {
+          width: 100%;
+          grid-column: 2;
+          grid-row: 1 / span 3;
+          margin: 0;
+        }
+
+        .connected-layout {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+
+        .connected-intro {
+          max-width: 720px;
+        }
+
+        .connected-intro > p {
+          max-width: 700px;
+        }
+
+        .connected-note {
+          max-width: 650px;
+          margin-top: 24px;
+        }
+
+        .faq-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .faq-content,
+        .faq-report-art,
+        .category-panel {
+          grid-column: auto;
+          grid-row: auto;
+        }
+
+        .category-panel {
+          max-width: 680px;
+        }
+      }
+
+      @media (max-width: 1100px) {
+        .sample-report-layout {
+          width: calc(100% - 64px);
+          min-height: 0;
+          grid-template-columns: minmax(230px, 0.72fr) minmax(0, 1.4fr);
+          gap: 18px;
+          padding: 54px 0;
+        }
+
+        .sample-report-copy h2 {
+          font-size: clamp(34px, 4vw, 46px);
+        }
+
+        .sample-report-benefit {
+          gap: 12px;
+          font-size: 15px;
+        }
+
+        .sample-report-benefit-icon {
+          width: 46px;
+          height: 46px;
+          border-radius: 14px;
+        }
+      }
+
+      @media (max-width: 820px) {
+        .sample-report-layout {
+          width: calc(100% - 48px);
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .sample-report-copy {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(230px, 0.8fr);
+          align-items: center;
+          column-gap: 30px;
+        }
+
+        .sample-report-eyebrow,
+        .sample-report-copy h2,
+        .sample-report-copy > p:last-of-type {
+          grid-column: 1;
+        }
+
+        .sample-report-eyebrow {
+          margin-bottom: 16px;
+        }
+
+        .sample-report-copy > p:last-of-type {
+          margin-top: 12px;
+        }
+
+        .sample-report-benefits {
+          grid-column: 2;
+          grid-row: 1 / span 3;
+          gap: 12px;
+          margin: 0;
+        }
+
+        .sample-report-benefit {
+          font-size: 14px;
+        }
+
+        .sample-report-art {
+          width: min(100%, 980px);
+          margin: 0 auto;
+        }
+      }
+
+      @media (max-width: 1100px) {
+        .hero {
+          min-height: 620px;
+        }
+
+        .hero-content {
+          width: min(700px, calc(100% - 64px));
+          margin-left: 5.4vw;
+          padding-top: 72px;
+        }
+
+        h1 {
+          font-size: clamp(46px, 5.2vw, 60px);
+        }
+
+        .intro {
+          max-width: 570px;
+          font-size: 19px;
+        }
+
+        .benefits {
+          flex-wrap: wrap;
+          gap: 14px;
+          margin-top: 35px;
+        }
+
+        .benefits li,
+        .benefits li + li {
+          border: 0;
+          padding-left: 0;
+        }
+
+        .why-layout {
+          width: calc(100% - 64px);
+          grid-template-columns: 29% 71%;
+        }
+
+        .why-copy h2 {
+          font-size: clamp(38px, 4.7vw, 48px);
+        }
+
+        .why-visual {
+          height: 660px;
+        }
+
+        .problem-card {
+          width: 205px;
+          min-height: 190px;
+          border-radius: 25px;
+          padding: 16px 18px;
+        }
+
+        .problem-card--expenses,
+        .problem-card--records {
+          left: 0;
+        }
+
+        .problem-card--subscriptions,
+        .problem-card--spending {
+          right: 0;
+        }
+
+        .meaning-cards {
+          gap: 28px;
+        }
+
+        .meaning-card {
+          min-height: 330px;
+          padding: 28px 20px 24px;
+        }
+
+        .meaning-card h3 {
+          font-size: 24px;
+        }
+
+        .meaning-card p {
+          font-size: 16px;
+        }
+
+        .meaning-vs {
+          width: 38px;
+          height: 38px;
+        }
+
+        .capabilities-layout {
+          width: calc(100% - 64px);
+          min-height: 0;
+          grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+          gap: 22px;
+          padding: 56px 0;
+        }
+
+        .capabilities-intro h2 {
+          font-size: clamp(34px, 4.1vw, 43px);
+        }
+
+        .capabilities-intro > p {
+          font-size: 16px;
+        }
+
+        .capabilities-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 14px 12px;
+        }
+
+        .capability-card {
+          grid-column: auto;
+          min-height: 215px;
+          border-radius: 23px;
+          padding: 12px 10px 17px;
+        }
+
+        .capability-card:nth-child(4),
+        .capability-card:nth-child(5) {
+          grid-column: auto;
+          grid-row: auto;
+        }
+
+        .capability-icon {
+          width: 88px;
+          height: 88px;
+        }
+
+        .capability-card h3 {
+          font-size: 17px;
+        }
+
+        .capability-card p {
+          font-size: 14px;
+        }
+
+        .process-inner,
+        .reports-inner {
+          width: calc(100% - 64px);
+        }
+
+        .process-steps {
+          gap: 21px;
+        }
+
+        .process-card {
+          min-height: 170px;
+          padding-right: 9px;
+          padding-left: 9px;
+        }
+
+        .process-card h3 {
+          font-size: 14px;
+        }
+
+        .process-card p {
+          font-size: 10px;
+        }
+
+        .process-arrow {
+          right: -25px;
+          width: 27px;
+          height: 27px;
+        }
+
+        .reports-inner {
+          min-height: 540px;
+          grid-template-columns: minmax(160px, 0.8fr) minmax(190px, 1fr) minmax(205px, 0.9fr);
+          gap: 12px;
+        }
+
+        .reports-copy h2 {
+          font-size: clamp(38px, 4vw, 48px);
+        }
+
+        .report-highlight {
+          gap: 10px;
+          padding-right: 10px;
+          padding-left: 10px;
+        }
+
+        .report-icon {
+          width: 40px;
+          height: 40px;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .hero {
+          min-height: 760px;
+          aspect-ratio: auto;
+        }
+
+        .hero-art {
+          object-position: 64% bottom;
+          opacity: 0.42;
+        }
+
+        .hero-content {
+          width: calc(100% - 40px);
+          margin: 0 auto;
+          padding-top: 54px;
+        }
+
+        .eyebrow {
+          gap: 10px;
+          margin-bottom: 20px;
+          font-size: 13px;
+          letter-spacing: 2px;
+        }
+
+        .eyebrow::before {
+          width: 34px;
+          height: 3px;
+        }
+
+        h1 {
+          font-size: clamp(40px, 11vw, 54px);
+          letter-spacing: -2px;
+          line-height: 1.04;
+        }
+
+        .intro {
+          margin-top: 16px;
+          font-size: 17px;
+        }
+
+        .hero-actions {
+          gap: 12px;
+          margin-top: 23px;
+        }
+
+        .button {
+          min-height: 56px;
+          border-radius: 16px;
+          padding: 0 20px;
+          font-size: 16px;
+        }
+
+        .button-primary,
+        .button-secondary {
+          min-width: 0;
+        }
+
+        .benefits {
+          display: grid;
+          gap: 12px;
+          margin-top: 30px;
+        }
+
+        .benefits li {
+          font-size: 15px;
+        }
+
+        .benefit-icon {
+          width: 40px;
+          height: 40px;
+        }
+
+        .why-section {
+          min-height: 0;
+          padding: 68px 0 50px;
+        }
+
+        .why-layout {
+          display: block;
+          width: calc(100% - 40px);
+          min-height: 0;
+        }
+
+        .why-copy {
+          max-width: 480px;
+          padding: 0;
+        }
+
+        .why-copy .eyebrow {
+          margin-bottom: 18px;
+          font-size: 12px;
+        }
+
+        .why-copy h2 {
+          font-size: clamp(40px, 10.5vw, 50px);
+          letter-spacing: -1.7px;
+        }
+
+        .why-copy > p:last-child {
+          margin-top: 14px;
+          font-size: 16px;
+        }
+
+        .why-visual {
+          display: grid;
+          min-height: 0;
+          height: auto;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 14px;
+          margin-top: 30px;
+          padding-top: 180px;
+        }
+
+        .orbit {
+          top: 145px;
+          width: 90%;
+          height: 310px;
+        }
+
+        .why-art {
+          top: 145px;
+          width: min(78%, 390px);
+          transform: translate(-50%, -50%);
+        }
+
+        .problem-card,
+        .problem-card--expenses,
+        .problem-card--subscriptions,
+        .problem-card--records,
+        .problem-card--spending {
+          position: relative;
+          inset: auto;
+          width: auto;
+          min-height: 175px;
+          border-radius: 22px;
+          padding: 14px;
+        }
+
+        .problem-icon {
+          width: 48px;
+          height: 48px;
+          margin-bottom: 9px;
+          border-radius: 15px;
+        }
+
+        .problem-card h3 {
+          font-size: 17px;
+        }
+
+        .problem-card p {
+          font-size: 13px;
+        }
+
+        .meaning-section {
+          padding: 58px 0 62px;
+        }
+
+        .meaning-inner {
+          width: calc(100% - 40px);
+        }
+
+        .meaning-kicker {
+          gap: 10px;
+          padding: 8px 16px;
+          font-size: 11px;
+        }
+
+        .meaning-heading h2 {
+          margin-top: 20px;
+          font-size: clamp(34px, 9.3vw, 44px);
+          letter-spacing: -1.5px;
+        }
+
+        .meaning-heading > p {
+          font-size: 16px;
+        }
+
+        .meaning-cards {
+          grid-template-columns: 1fr;
+          gap: 30px;
+          margin-top: 62px;
+        }
+
+        .meaning-card,
+        .meaning-card--featured {
+          min-height: 0;
+          border-radius: 25px;
+          padding: 26px 22px 25px;
+        }
+
+        .meaning-icon {
+          width: 130px;
+          height: 125px;
+        }
+
+        .meaning-card h3 {
+          font-size: 24px;
+        }
+
+        .meaning-card p {
+          font-size: 16px;
+        }
+
+        .meaning-vs,
+        .meaning-vs--second {
+          display: none;
+        }
+
+        .capabilities-layout {
+          display: flex;
+          width: calc(100% - 40px);
+          min-height: 0;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 25px;
+          padding: 58px 0;
+        }
+
+        .capabilities-intro {
+          align-items: center;
+          padding: 0;
+          text-align: center;
+        }
+
+        .capabilities-eyebrow {
+          gap: 10px;
+          margin-bottom: 16px;
+          font-size: 12px;
+          letter-spacing: 1.4px;
+        }
+
+        .capabilities-eyebrow::before {
+          width: 30px;
+        }
+
+        .capabilities-intro h2 {
+          font-size: clamp(34px, 9.1vw, 44px);
+          letter-spacing: -1.4px;
+        }
+
+        .capabilities-break {
+          display: none;
+        }
+
+        .capabilities-intro > p {
+          margin-top: 12px;
+          font-size: 16px;
+        }
+
+        .capabilities-art {
+          width: 100%;
+          margin: 0;
+          mix-blend-mode: screen;
+        }
+
+        .capabilities-illustration {
+          width: min(100%, 430px);
+          margin: 6px auto -12px;
+        }
+
+        .capabilities-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 13px;
+        }
+
+        .capability-card,
+        .capability-card:nth-child(4),
+        .capability-card:nth-child(5) {
+          min-height: 200px;
+          grid-column: auto;
+          border-radius: 21px;
+          padding: 12px 10px 16px;
+        }
+
+        .capability-card:nth-child(5) {
+          grid-column: 1 / -1;
+        }
+
+        .capability-icon {
+          width: 78px;
+          height: 78px;
+        }
+
+        .capability-card h3 {
+          font-size: 16px;
+        }
+
+        .capability-card p {
+          font-size: 13px;
+        }
+
+        .process-section {
+          padding: 46px 0 52px;
+        }
+
+        .process-inner,
+        .reports-inner {
+          width: calc(100% - 40px);
+        }
+
+        .process-heading {
+          margin-bottom: 27px;
+        }
+
+        .process-heading h2 {
+          font-size: clamp(26px, 7.3vw, 34px);
+        }
+
+        .process-heading > p {
+          margin-top: 9px;
+          font-size: 14px;
+        }
+
+        .process-steps {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 16px;
+        }
+
+        .process-card {
+          min-height: 185px;
+          border-radius: 21px;
+          padding: 12px 12px 16px;
+        }
+
+        .process-card:nth-child(5) {
+          grid-column: 1 / -1;
+        }
+
+        .process-icon {
+          width: 67px;
+          height: 62px;
+        }
+
+        .process-card h3 {
+          font-size: 15px;
+        }
+
+        .process-card p {
+          font-size: 12px;
+        }
+
+        .process-arrow {
+          display: none;
+        }
+
+        .reports-section {
+          min-height: 0;
+          background-position: center top;
+          background-size: auto 250px;
+        }
+
+        .reports-inner {
+          min-height: 0;
+          grid-template-columns: 1fr;
+          gap: 24px;
+          padding: 40px 0 44px;
+        }
+
+        .reports-copy {
+          max-width: 430px;
+          padding-top: 195px;
+          text-align: center;
+        }
+
+        .reports-eyebrow {
+          justify-content: center;
+          margin-bottom: 13px;
+        }
+
+        .reports-copy h2 {
+          max-width: none;
+          font-size: clamp(38px, 10vw, 46px);
+        }
+
+        .reports-copy > p:last-child {
+          margin: 12px auto 0;
+          font-size: 14px;
+        }
+
+        .report-highlights {
+          width: min(100%, 430px);
+          margin: 0 auto;
+          gap: 11px;
+        }
+
+        .report-highlight {
+          min-height: 64px;
+          border-radius: 16px;
+          padding: 8px 12px;
+        }
+
+        .report-icon {
+          width: 40px;
+          height: 40px;
+        }
+
+        .report-highlight h3 {
+          font-size: 13px;
+        }
+
+        .report-highlight p {
+          font-size: 11px;
+        }
+
+        .sample-report-layout {
+          width: calc(100% - 40px);
+          gap: 25px;
+          padding: 54px 0 42px;
+        }
+
+        .sample-report-copy {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+
+        .sample-report-eyebrow,
+        .sample-report-copy h2,
+        .sample-report-copy > p:last-of-type,
+        .sample-report-benefits {
+          grid-column: auto;
+          grid-row: auto;
+        }
+
+        .sample-report-eyebrow {
+          margin-bottom: 18px;
+          font-size: 12px;
+        }
+
+        .sample-report-eyebrow::before {
+          width: 30px;
+          height: 3px;
+        }
+
+        .sample-report-copy h2 {
+          font-size: clamp(36px, 9.5vw, 46px);
+          letter-spacing: -1.5px;
+        }
+
+        .sample-report-copy > p:last-of-type {
+          margin-top: 13px;
+          font-size: 16px;
+        }
+
+        .sample-report-benefits {
+          width: 100%;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+          margin-top: 3px;
+        }
+
+        .sample-report-benefit {
+          gap: 9px;
+          font-size: 13px;
+        }
+
+        .sample-report-benefit-icon {
+          width: 42px;
+          height: 42px;
+          border-radius: 13px;
+        }
+
+        .sample-report-art {
+          width: min(112%, 700px);
+          margin-left: 50%;
+          transform: translateX(-50%);
+        }
+
+        .accuracy-layout,
+        .connected-layout,
+        .faq-layout,
+        .faq-cta-wrap {
+          width: calc(100% - 40px);
+        }
+
+        .accuracy-layout {
+          padding: 48px 0;
+        }
+
+        .accuracy-intro {
+          display: flex;
+          align-items: flex-start;
+        }
+
+        .accuracy-eyebrow,
+        .accuracy-intro h2,
+        .accuracy-intro > p:last-of-type {
+          grid-column: auto;
+        }
+
+        .accuracy-intro h2,
+        .connected-intro h2 {
+          font-size: clamp(36px, 9.5vw, 46px);
+          letter-spacing: -1.5px;
+        }
+
+        .accuracy-art {
+          width: min(100%, 430px);
+          margin: 0 auto -12px;
+        }
+
+        .accuracy-grid {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+
+        .accuracy-card {
+          min-height: 0;
+          grid-column: auto;
+          grid-template-columns: 58px minmax(0, 1fr);
+          gap: 12px;
+          border-radius: 22px;
+          padding: 17px;
+        }
+
+        .accuracy-card:nth-child(5) {
+          width: auto;
+          justify-self: stretch;
+        }
+
+        .accuracy-card h3 {
+          font-size: 19px;
+        }
+
+        .accuracy-card p {
+          font-size: 14px;
+        }
+
+        .connected-layout {
+          gap: 27px;
+          padding: 52px 0;
+        }
+
+        .connected-eyebrow {
+          margin-bottom: 17px;
+        }
+
+        .connected-intro > p {
+          margin-top: 15px;
+          font-size: 16px;
+        }
+
+        .connected-grid {
+          gap: 12px;
+        }
+
+        .connected-card {
+          min-height: 0;
+          border-radius: 20px;
+          padding: 17px 14px;
+        }
+
+        .connected-icon {
+          width: 48px;
+          height: 48px;
+          margin-bottom: 12px;
+          border-radius: 14px;
+        }
+
+        .connected-icon svg {
+          width: 27px;
+          height: 27px;
+        }
+
+        .connected-card h3 {
+          font-size: 16px;
+        }
+
+        .connected-card p {
+          font-size: 13px;
+        }
+
+        .connected-note {
+          gap: 12px;
+          margin-top: 19px;
+          padding: 13px 15px;
+          font-size: 14px;
+        }
+
+        .faq-layout {
+          gap: 22px;
+          padding-top: 48px;
+        }
+
+        .faq-heading {
+          margin-bottom: 20px;
+        }
+
+        .faq-heading h2 {
+          font-size: clamp(34px, 9vw, 43px);
+        }
+
+        .faq-item summary {
+          grid-template-columns: 42px minmax(0, 1fr) 18px;
+          gap: 10px;
+          padding: 10px 12px;
+        }
+
+        .faq-icon {
+          width: 40px;
+          height: 40px;
+          border-radius: 12px;
+        }
+
+        .faq-question strong {
+          font-size: 15px;
+        }
+
+        .faq-answer {
+          padding: 0 15px 15px 64px;
+          font-size: 14px;
+        }
+
+        .faq-cta-wrap {
+          margin-bottom: 38px;
+        }
+
+        .faq-cta {
+          grid-template-columns: 1fr;
+          gap: 17px;
+          border-radius: 24px;
+          padding: 24px 21px;
+        }
+
+        .faq-cta-copy h2 {
+          font-size: 29px;
+        }
+
+        .faq-cta-link {
+          min-height: 54px;
+          justify-self: start;
+          padding: 0 23px;
+        }
+      }
+
+      @media (max-width: 420px) {
+        .why-visual {
+          grid-template-columns: 1fr;
+          padding-top: 185px;
+        }
+
+        .problem-card,
+        .problem-card--expenses,
+        .problem-card--subscriptions,
+        .problem-card--records,
+        .problem-card--spending {
+          min-height: 0;
+        }
+
+        .orbit {
+          height: 320px;
+        }
+
+        .why-art {
+          width: min(90%, 340px);
+        }
+
+        .sample-report-benefits {
+          grid-template-columns: 1fr;
+          gap: 10px;
+        }
+
+        .sample-report-benefit {
+          font-size: 15px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-art"
+          src="/public/assets/Personal-Bookkeeping.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="hero-content">
+          <p class="eyebrow">Personal Bookkeeping</p>
+          <h1 id="hero-title">
+            Take Control of Your<br />
+            Money with Organized<br />
+            <span class="grad">Personal Bookkeeping.</span>
+          </h1>
+          <p class="intro">
+            Keep your income, expenses, and financial records in one place with
+            a simple, reliable bookkeeping service.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:hello@yourbusiness.com">
+              Get Started
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M4 12h15m-6-6 6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a class="button button-secondary" href="#overview">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="12" height="14" viewBox="0 0 12 14" fill="none">
+                  <path d="M11 7 1 13V1l10 6Z" fill="currentColor" />
+                </svg>
+              </span>
+              Watch 2-Min Overview
+            </a>
+          </div>
+          <ul class="benefits" aria-label="Service benefits">
+            <li>
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="m4 12 5 5L20 6"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              Organized Records
+            </li>
+            <li>
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M3 20h18M6 17v-6h3v6m3 0V7h3v10m3 0V3h3v14"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              Clear Insights
+            </li>
+            <li>
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              Better Money Decisions
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="why-section" aria-labelledby="why-title">
+        <div class="why-layout">
+          <div class="why-copy">
+            <p class="eyebrow">Personal Bookkeeping</p>
+            <h2 id="why-title">
+              <span>Why personal</span>
+              <span>bookkeeping</span>
+              <span class="grad">matters</span>
+            </h2>
+            <p>
+              Without organized records, it’s easy to lose visibility into
+              where money goes.
+            </p>
+          </div>
+          <div class="why-visual">
+            <div class="orbit" aria-hidden="true"></div>
+            <svg
+              class="why-art"
+              viewBox="0 0 520 430"
+              role="img"
+              aria-label="Receipts, a payment card, calendar, and folder representing common bookkeeping records"
+            >
+              <defs>
+                <linearGradient id="platform" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff" />
+                  <stop offset="1" stop-color="#c9efff" />
+                </linearGradient>
+                <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1">
+                  <stop offset="0" stop-color="#fff" />
+                  <stop offset="1" stop-color="#eaf4ff" />
+                </linearGradient>
+                <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#31c5f4" />
+                  <stop offset="1" stop-color="#1767d7" />
+                </linearGradient>
+              </defs>
+              <ellipse
+                cx="266"
+                cy="350"
+                rx="207"
+                ry="44"
+                fill="url(#platform)"
+                stroke="#d7f3ff"
+                stroke-width="4"
+              />
+              <path
+                d="M66 344c25 23 99 39 199 39 101 0 174-16 200-39v18c-24 26-99 41-200 41S91 388 66 362Z"
+                fill="#75ddf0"
+              />
+              <g transform="rotate(-13 192 208)">
+                <rect
+                  x="118"
+                  y="75"
+                  width="179"
+                  height="237"
+                  rx="20"
+                  fill="url(#paper)"
+                  stroke="#e1eeff"
+                  stroke-width="3"
+                />
+                <path
+                  d="M151 127h110M151 153h90M151 179h103M151 205h78"
+                  stroke="#b8d2f3"
+                  stroke-linecap="round"
+                  stroke-width="10"
+                />
+                <rect
+                  x="151"
+                  y="232"
+                  width="103"
+                  height="13"
+                  rx="6"
+                  fill="#d3e4fa"
+                />
+                <path d="m118 295 14 17 14-17 14 17 14-17 14 17 14-17 14 17 14-17 14 17 14-17 14 17 14-17" fill="#eaf4ff" />
+              </g>
+              <g transform="rotate(4 346 152)">
+                <rect
+                  x="302"
+                  y="74"
+                  width="139"
+                  height="166"
+                  rx="20"
+                  fill="#fff"
+                  stroke="#dcecff"
+                  stroke-width="3"
+                />
+                <path
+                  d="M302 112h139"
+                  stroke="#2389ec"
+                  stroke-width="27"
+                />
+                <path
+                  d="M328 141v22m36-22v22m36-22v22M328 185h18m18 0h18m18 0h18"
+                  stroke="#a9d8fa"
+                  stroke-linecap="round"
+                  stroke-width="11"
+                />
+              </g>
+              <g transform="rotate(-8 105 250)">
+                <rect
+                  x="30"
+                  y="211"
+                  width="164"
+                  height="90"
+                  rx="18"
+                  fill="url(#card)"
+                  stroke="#73d9ff"
+                  stroke-width="3"
+                />
+                <rect
+                  x="48"
+                  y="238"
+                  width="26"
+                  height="21"
+                  rx="5"
+                  fill="#ffd46f"
+                />
+                <path d="M49 276h69" stroke="#a2e8ff" stroke-width="7" stroke-linecap="round" />
+                <path d="M146 238q17 12 0 24m7-30q26 18 0 36" fill="none" stroke="#b5f2ff" stroke-width="3" stroke-linecap="round" />
+              </g>
+              <g transform="rotate(8 395 269)">
+                <path
+                  d="M322 235h52l17 16h74a15 15 0 0 1 15 15v66a15 15 0 0 1-15 15H322a15 15 0 0 1-15-15v-82a15 15 0 0 1 15-15Z"
+                  fill="#1682e8"
+                />
+                <path
+                  d="M322 256h158a15 15 0 0 1 15 15v61a15 15 0 0 1-15 15H322a15 15 0 0 1-15-15v-61a15 15 0 0 1 15-15Z"
+                  fill="url(#card)"
+                  stroke="#90ddff"
+                  stroke-width="3"
+                />
+              </g>
+              <path
+                d="m263 251 31 53h-62l31-53Z"
+                fill="#ff716c"
+                stroke="#ffaaa1"
+                stroke-width="4"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M263 269v15m0 9v1"
+                stroke="#fff"
+                stroke-linecap="round"
+                stroke-width="5"
+              />
+            </svg>
+            <article class="problem-card problem-card--expenses">
+              <span class="problem-icon" aria-hidden="true">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="5" rx="8" ry="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M4 5v5c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 10v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5M4 15v4c0 1.7 3.6 3 8 3s8-1.3 8-3v-4" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3>Untracked<br />expenses</h3>
+              <p>Small purchases add up fast and go unnoticed.</p>
+            </article>
+            <article class="problem-card problem-card--subscriptions">
+              <span class="problem-icon" aria-hidden="true">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                  <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 1v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Forgotten<br />subscriptions</h3>
+              <p>Recurring charges can drain your budget.</p>
+            </article>
+            <article class="problem-card problem-card--records">
+              <span class="problem-icon" aria-hidden="true">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Missing<br />records</h3>
+              <p>Harder to review, plan, or prepare for taxes.</p>
+            </article>
+            <article class="problem-card problem-card--spending">
+              <span class="problem-icon" aria-hidden="true">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 20h18M5 17v-6h3v6m4 0V7h3v10m4 0V3h3v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Unclear spending habits</h3>
+              <p>It's difficult to know where you can save.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="meaning-section" aria-labelledby="meaning-title">
+        <div class="meaning-inner">
+          <header class="meaning-heading">
+            <div class="meaning-kicker">
+              <span>03</span>
+              What personal bookkeeping means
+            </div>
+            <h2 id="meaning-title">
+              What personal bookkeeping <span class="grad">means.</span>
+            </h2>
+            <p>
+              Personal bookkeeping is about recording, organizing, and
+              reviewing financial activity so people can clearly understand
+              their money.
+            </p>
+          </header>
+          <div class="meaning-cards">
+            <span class="meaning-vs" aria-hidden="true">VS</span>
+            <span class="meaning-vs meaning-vs--second" aria-hidden="true">
+              VS
+            </span>
+            <article class="meaning-card meaning-card--featured">
+              <div class="meaning-feature">
+                <svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="m12 2.5 2.9 5.86 6.46.94-4.68 4.56 1.1 6.44L12 17.26l-5.78 3.04 1.1-6.44L2.64 9.3l6.46-.94L12 2.5Z"
+                  />
+                </svg>
+                The core foundation
+              </div>
+              <div class="meaning-icon" aria-hidden="true">
+                <svg width="142" height="140" viewBox="0 0 142 140" fill="none">
+                  <rect x="17" y="23" width="103" height="106" rx="14" fill="#fff" stroke="#278be8" stroke-width="8" />
+                  <path d="M47 25v-8a8 8 0 0 1 16 0v8" stroke="#278be8" stroke-width="8" stroke-linecap="round" />
+                  <path d="M40 51h42m-42 21h34" stroke="#a9c9ed" stroke-width="8" stroke-linecap="round" />
+                  <rect x="35" y="47" width="13" height="13" rx="3" fill="#d9faff" stroke="#12bcd5" stroke-width="3" />
+                  <path d="m37.5 53 3 3 6-7" stroke="#10bad5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="35" y="68" width="13" height="13" rx="3" fill="#d9faff" stroke="#12bcd5" stroke-width="3" />
+                  <path d="m37.5 74 3 3 6-7" stroke="#10bad5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="38" y="99" width="16" height="17" rx="4" fill="#91bdf1" />
+                  <rect x="62" y="91" width="17" height="25" rx="4" fill="#36c8ed" />
+                  <rect x="87" y="79" width="17" height="37" rx="4" fill="#00b6cf" />
+                  <path d="m109 31 12-17m-3 31 17-5m-23-8 9-11" stroke="#00bde0" stroke-width="6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Personal Bookkeeping</h3>
+              <p>
+                Records and organizes your income, expenses, and financial
+                activity to give you a clear picture of your money.
+              </p>
+            </article>
+            <article class="meaning-card">
+              <div class="meaning-icon" aria-hidden="true">
+                <svg width="145" height="140" viewBox="0 0 145 140" fill="none">
+                  <rect x="15" y="37" width="97" height="78" rx="14" fill="#fff" stroke="#d7e9fb" stroke-width="4" />
+                  <path d="M15 54a14 14 0 0 1 14-14h69a14 14 0 0 1 14 14v9H15v-9Z" fill="#228de9" />
+                  <path d="M43 32v16m43-16v16" stroke="#2487df" stroke-width="8" stroke-linecap="round" />
+                  <rect x="32" y="73" width="15" height="14" rx="3" fill="#9dcaf3" />
+                  <rect x="56" y="73" width="15" height="14" rx="3" fill="#9dcaf3" />
+                  <rect x="80" y="73" width="15" height="14" rx="3" fill="#9dcaf3" />
+                  <rect x="32" y="94" width="15" height="12" rx="3" fill="#c6e2fc" />
+                  <rect x="56" y="94" width="15" height="12" rx="3" fill="#c6e2fc" />
+                  <ellipse cx="113" cy="96" rx="22" ry="9" fill="#55d5f3" stroke="#1189da" stroke-width="3" />
+                  <path d="M91 96v16c0 5 10 9 22 9s22-4 22-9V96" fill="#1d9fe4" stroke="#1189da" stroke-width="3" />
+                  <ellipse cx="113" cy="112" rx="22" ry="9" fill="#168fdb" stroke="#117bc9" stroke-width="3" />
+                  <ellipse cx="113" cy="91" rx="22" ry="9" fill="#69ddf4" stroke="#1189da" stroke-width="3" />
+                </svg>
+              </div>
+              <h3>Budgeting</h3>
+              <p>
+                Helps you plan how much to spend and save based on your goals
+                and priorities.
+              </p>
+            </article>
+            <article class="meaning-card">
+              <div class="meaning-icon" aria-hidden="true">
+                <svg width="145" height="140" viewBox="0 0 145 140" fill="none">
+                  <path d="M34 22h54l25 25v66a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10Z" fill="#f3f8ff" stroke="#dcecff" stroke-width="4" />
+                  <path d="M88 22v20a6 6 0 0 0 6 6h19" fill="#d8eaff" />
+                  <path d="M88 22v20a6 6 0 0 0 6 6h19" stroke="#d3e6fb" stroke-width="4" stroke-linejoin="round" />
+                  <text x="39" y="65" fill="#15365e" font-family="Arial, sans-serif" font-size="24" font-weight="700">TAX</text>
+                  <path d="M41 78h57m-57 14h49m-49 14h39" stroke="#9bbfec" stroke-width="7" stroke-linecap="round" />
+                  <circle cx="106" cy="103" r="25" fill="#14bfd2" />
+                  <path d="m94 103 8 8 16-18" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Tax Preparation</h3>
+              <p>
+                Uses organized financial information to help prepare tax
+                filings accurately.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="capabilities-section"
+        aria-labelledby="capabilities-title"
+      >
+        <div class="capabilities-layout">
+          <div class="capabilities-intro">
+            <p class="capabilities-eyebrow">Main Capabilities</p>
+            <h2 id="capabilities-title">
+              Everything You Need to
+              <br class="capabilities-break" />
+              Manage Your
+              <span class="grad">Personal Finances.</span>
+            </h2>
+            <p>
+              Our bookkeeping service keeps your financial life organized, up
+              to date, and easy to understand.
+            </p>
+            <div class="capabilities-illustration">
+              <img
+                class="capabilities-art"
+                src="assets/img-3.png"
+                alt="A calendar, calculator, plant, and coins representing personal bookkeeping"
+              />
+            </div>
+          </div>
+          <div class="capabilities-grid" aria-label="Bookkeeping capabilities">
+            <article class="capability-card">
+              <div class="capability-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none">
+                  <ellipse cx="53" cy="76" rx="26" ry="10" fill="#f4b51c" />
+                  <path d="M27 76v12c0 6 12 10 26 10s26-4 26-10V76" fill="#ffd447" stroke="#e7a713" stroke-width="3" />
+                  <ellipse cx="53" cy="76" rx="26" ry="10" fill="#ffe071" stroke="#e7a713" stroke-width="3" />
+                  <ellipse cx="69" cy="51" rx="25" ry="10" fill="#f4b51c" />
+                  <path d="M44 51V32c0-6 11-10 25-10s25 4 25 10v19" fill="#ffcd3f" stroke="#e7a713" stroke-width="3" />
+                  <ellipse cx="69" cy="32" rx="25" ry="10" fill="#ffe071" stroke="#e7a713" stroke-width="3" />
+                  <path d="M44 41c0 6 11 10 25 10s25-4 25-10" stroke="#e7a713" stroke-width="3" />
+                  <circle cx="94" cy="78" r="23" fill="#19bf91" />
+                  <path d="M94 90V65m-10 10 10-10 10 10" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Income Recording</h3>
+              <p>
+                Track all your income, including salary, side income, and other
+                receipts.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="capability-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none">
+                  <g transform="rotate(-38 59 52)">
+                    <rect x="38" y="19" width="49" height="72" rx="10" fill="#8be7df" />
+                    <rect x="30" y="13" width="49" height="72" rx="10" fill="#41c5dc" />
+                    <rect x="22" y="7" width="49" height="72" rx="10" fill="url(#cap-blue)" stroke="#1880e3" stroke-width="3" />
+                    <path d="M44 39h24" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="62" cy="12" r="7" fill="#f5fbff" stroke="#237cd8" stroke-width="3" />
+                  </g>
+                </svg>
+              </div>
+              <h3>Expense Categorization</h3>
+              <p>
+                Organize your spending into clear, meaningful categories (e.g.,
+                housing, food, travel).
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="capability-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none">
+                  <rect x="24" y="37" width="72" height="57" rx="11" fill="url(#cap-blue)" />
+                  <path d="M24 49a12 12 0 0 1 12-12h48a12 12 0 0 1 12 12v8H24v-8Z" fill="#43bcff" />
+                  <path d="M43 32h42l13 13v13H43a10 10 0 0 1-10-10V42a10 10 0 0 1 10-10Z" fill="#69adff" stroke="#3286e9" stroke-width="3" />
+                  <path d="M47 44h36m-36 9h27" stroke="#eaf6ff" stroke-width="4" stroke-linecap="round" />
+                  <path d="M40 68v16m20-16v16m20-16v16" stroke="#bce6ff" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Transaction Organization</h3>
+              <p>
+                Keep all your financial transactions structured, complete, and
+                easy to review.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="capability-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none">
+                  <rect x="24" y="29" width="69" height="65" rx="12" fill="#fff" stroke="#d3e6fb" stroke-width="4" />
+                  <path d="M24 43a14 14 0 0 1 14-14h41a14 14 0 0 1 14 14v7H24v-7Z" fill="#2689e9" />
+                  <path d="M44 22v18m30-18v18" stroke="#318fe7" stroke-width="7" stroke-linecap="round" />
+                  <g fill="#a9d2fa">
+                    <rect x="37" y="59" width="13" height="12" rx="3" />
+                    <rect x="56" y="59" width="13" height="12" rx="3" />
+                    <rect x="75" y="59" width="9" height="12" rx="3" />
+                    <rect x="37" y="77" width="13" height="10" rx="3" />
+                    <rect x="56" y="77" width="13" height="10" rx="3" />
+                  </g>
+                  <circle cx="87" cy="83" r="22" fill="#19bf91" />
+                  <path d="M79 77a10 10 0 0 1 16-2l3 3m0-7v7h-7m8 7a10 10 0 0 1-16 2l-3-3m0 7v-7h7" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Recurring Expense Tracking</h3>
+              <p>
+                Monitor subscriptions, bills, and other repeating payments so
+                nothing is missed.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="capability-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none">
+                  <path d="m27 54 17-17m0 0v14m0-14H30" stroke="#15bb90" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="25" y="67" width="23" height="31" rx="5" fill="#2590ed" />
+                  <rect x="54" y="52" width="23" height="46" rx="5" fill="#2485e8" />
+                  <rect x="83" y="35" width="23" height="63" rx="5" fill="#176fdb" />
+                  <path d="M26 50c19 9 39-4 54-13 9-5 15-10 22-18m-15 1 15-1-2 15" stroke="#16c396" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Monthly Summaries</h3>
+              <p>
+                Get a clear, easy-to-read summary of your income, spending, and
+                overall financial progress each month.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="process-section" aria-labelledby="process-title">
+        <div class="process-inner">
+          <header class="process-heading">
+            <p class="process-eyebrow">How the process works</p>
+            <h2 id="process-title">
+              A Simple, Step-by-Step Process to
+              <span class="grad">Keep You Organized.</span>
+            </h2>
+            <p>
+              From adding your financial records to getting clear summaries,
+              we make personal bookkeeping easy and hassle-free.
+            </p>
+          </header>
+          <div class="process-steps">
+            <article class="process-card">
+              <span class="process-number">01</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 60" fill="none">
+                  <path d="M12 9a5 5 0 0 1 5-5h22l12 12v35a5 5 0 0 1-5 5H17a5 5 0 0 1-5-5V9Z" fill="#f7fbff" stroke="#2689e9" stroke-width="3" />
+                  <path d="M39 4v11a2 2 0 0 0 2 2h10M21 25h19M21 32h19M21 39h13" stroke="#8eb8e8" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="51" cy="43" r="11" fill="#18c89e" />
+                  <path d="M51 48V38m-4 4 4-4 4 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Add Financial<br />Records</h3>
+              <p>Provide your income and expense information (receipts, statements, or uploads).</p>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </article>
+            <article class="process-card">
+              <span class="process-number">02</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 60" fill="none">
+                  <g transform="rotate(-39 32 30)">
+                    <rect x="17" y="6" width="31" height="44" rx="7" fill="#7ae5dc" />
+                    <rect x="12" y="3" width="31" height="44" rx="7" fill="#34badc" />
+                    <rect x="7" y="1" width="31" height="44" rx="7" fill="#358ff1" stroke="#1677d9" stroke-width="2" />
+                    <path d="M17 20h12" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+                    <circle cx="31" cy="5" r="4" fill="#effaff" stroke="#247bd8" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
+              <h3>Categorize<br />Transactions</h3>
+              <p>We organize each transaction into the right category (e.g. housing, food, travel).</p>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </article>
+            <article class="process-card">
+              <span class="process-number">03</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 60" fill="none">
+                  <rect x="10" y="12" width="37" height="41" rx="7" fill="#fff" stroke="#338fe8" stroke-width="3" />
+                  <path d="M10 20a8 8 0 0 1 8-8h21a8 8 0 0 1 8 8v5H10v-5Z" fill="#2788e9" />
+                  <path d="M20 7v12m16-12v12" stroke="#2585df" stroke-width="5" stroke-linecap="round" />
+                  <path d="m18 32 3 3 5-6m-8 14 3 3 5-6" stroke="#1bc79f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M30 33h9m-9 10h6" stroke="#a3c8ed" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="47" cy="41" r="10" fill="#fff" stroke="#278be8" stroke-width="3" />
+                  <path d="m54 48 6 6" stroke="#278be8" stroke-width="4" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Review<br />Entries</h3>
+              <p>We review and validate your records for accuracy and completeness.</p>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </article>
+            <article class="process-card">
+              <span class="process-number">04</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 60" fill="none">
+                  <path d="M48 20a19 19 0 0 0-33-7l-4 5m0-10v10h10M16 40a19 19 0 0 0 33 7l4-5m0 10V42H43" stroke="#16c794" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M46 20a15 15 0 0 0-25-5m-3 25a15 15 0 0 0 25 5" stroke="#56dfb7" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Reconcile<br />Records</h3>
+              <p>Match and reconcile your records (e.g. with bank or card statements) to ensure everything is in order.</p>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </article>
+            <article class="process-card">
+              <span class="process-number">05</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 60" fill="none">
+                  <rect x="8" y="36" width="10" height="18" rx="2" fill="#318ce9" />
+                  <rect x="23" y="27" width="10" height="27" rx="2" fill="#2685e7" />
+                  <rect x="38" y="17" width="10" height="37" rx="2" fill="#1b79e0" />
+                  <rect x="53" y="6" width="8" height="48" rx="2" fill="#176bd6" />
+                  <path d="M7 29c13 2 20-8 28-14 8-6 14-7 24-8m-10-4 10 4-4 10" stroke="#13c694" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Generate<br />Summaries</h3>
+              <p>Receive a clear monthly summary of your income, expenses, and overall financial health.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="reports-section" aria-labelledby="reports-title">
+        <div class="reports-inner">
+          <div class="reports-copy">
+            <p class="reports-eyebrow">Reports &amp; Insights</p>
+            <h2 id="reports-title">
+              What Your
+              <span>Reports Show.</span>
+            </h2>
+            <p>
+              Clear, easy-to-read reports that give you a complete view of
+              your money, spending, savings, and financial goals.
+            </p>
+          </div>
+          <div aria-hidden="true"></div>
+          <ul class="report-highlights" aria-label="Report insights">
+            <li class="report-highlight">
+              <span class="report-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="5" rx="8" ry="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M4 5v5c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 10v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5M4 15v4c0 1.7 3.6 3 8 3s8-1.3 8-3v-4" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <div><h3>Monthly Income</h3><p>See all your income in one place.</p></div>
+            </li>
+            <li class="report-highlight">
+              <span class="report-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3a9 9 0 1 0 9 9h-9V3Z" fill="currentColor" opacity=".8" />
+                  <path d="M14 3.2A9 9 0 0 1 20.8 10H14V3.2Z" fill="currentColor" />
+                </svg>
+              </span>
+              <div><h3>Expenses by Category</h3><p>Understand where your money goes.</p></div>
+            </li>
+            <li class="report-highlight">
+              <span class="report-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3c-4.5 0-8 2-8 4.5v9C4 19 7.5 21 12 21s8-2 8-4.5v-9C20 5 16.5 3 12 3Z" fill="currentColor" opacity=".85" />
+                  <path d="M4 8c0 2.5 3.5 4.5 8 4.5s8-2 8-4.5M4 12.5c0 2.5 3.5 4.5 8 4.5s8-2 8-4.5" stroke="#fff" stroke-width="1.5" />
+                </svg>
+              </span>
+              <div><h3>Savings</h3><p>Track how much you're saving each month.</p></div>
+            </li>
+            <li class="report-highlight">
+              <span class="report-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="6" width="16" height="15" rx="2" stroke="currentColor" stroke-width="2" />
+                  <path d="M8 3v6m8-6v6M4 11h16m-11 5 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div><h3>Recurring Payments</h3><p>Keep track of subscriptions, bills, and regular payments.</p></div>
+            </li>
+            <li class="report-highlight">
+              <span class="report-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 20h18M5 17v-6h3v6m4 0V7h3v10m4 0V3h3v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div><h3>Budget vs. Actual</h3><p>Compare your planned budget with your actual spending.</p></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        class="sample-report-section"
+        aria-labelledby="sample-report-title"
+      >
+        <div class="sample-report-layout">
+          <div class="sample-report-copy">
+            <p class="sample-report-eyebrow">Sample Report</p>
+            <h2 id="sample-report-title">
+              A sample monthly
+              <span>financial report.</span>
+            </h2>
+            <p>
+              This is a realistic illustrative example showing income,
+              spending, savings, and monthly patterns in a simple format.
+            </p>
+            <ul class="sample-report-benefits" aria-label="Report qualities">
+              <li class="sample-report-benefit">
+                <span class="sample-report-benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 20h17M6 17v-6h3v6m3 0V7h3v10m3 0V3h3v14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                Clearly labeled figures
+              </li>
+              <li class="sample-report-benefit">
+                <span class="sample-report-benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="m12 3 9 5-9 5-9-5 9-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    <path d="m3 12 9 5 9-5m-18 5 9 5 9-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                Illustrative example
+              </li>
+              <li class="sample-report-benefit">
+                <span class="sample-report-benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M20 11.5A8.5 8.5 0 1 1 17.5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M20 4v6h-6m-6 2 2.5 2.5L20 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                Easy to review
+              </li>
+              <li class="sample-report-benefit">
+                <span class="sample-report-benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Zm7 12 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15ZM5 3l.7 1.8L7.5 5.5l-1.8.7L5 8l-.7-1.8L2.5 5.5l1.8-.7L5 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                Built for clarity
+              </li>
+            </ul>
+          </div>
+          <img
+            class="sample-report-art"
+            src="assets/img-5.png"
+            alt="Sample personal finance report showing income, expenses, savings, category details, and monthly trends"
+          />
+        </div>
+      </section>
+      <section
+        class="accuracy-section"
+        aria-labelledby="accuracy-title"
+      >
+        <div class="accuracy-layout">
+          <div class="accuracy-intro">
+            <p class="accuracy-eyebrow">Accuracy &amp; Data Handling</p>
+            <h2 id="accuracy-title">
+              Reliable Records.
+              <span>Handled with Care.</span>
+            </h2>
+            <p>
+              Every detail is reviewed, organized, and protected with care —
+              so you can feel confident about your financial records.
+            </p>
+            <img
+              class="accuracy-art"
+              src="assets/img-6.png"
+              alt="Laptop dashboard protected by a security shield and lock"
+            />
+          </div>
+          <div class="accuracy-grid">
+            <article class="accuracy-card">
+              <span class="accuracy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="m24 7 17 10-17 10L7 17 24 7Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+                  <path d="m7 24 17 10 17-10M7 31l17 10 17-10" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div class="accuracy-card-copy">
+                <h3>Categorization Review</h3>
+                <p>We review and accurately categorize your transactions (e.g., housing, food, travel, etc.).</p>
+              </div>
+            </article>
+            <article class="accuracy-card">
+              <span class="accuracy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="m10 33 2-8L32 5a4 4 0 0 1 6 0l2 2a4 4 0 0 1 0 6L20 33l-8 2-2-2Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+                  <path d="m25 12 9 9M9 39h30" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div class="accuracy-card-copy">
+                <h3>Easy Corrections</h3>
+                <p>Need a change? We promptly update or recategorize entries anytime.</p>
+              </div>
+            </article>
+            <article class="accuracy-card">
+              <span class="accuracy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <ellipse cx="24" cy="12" rx="15" ry="6" stroke="currentColor" stroke-width="3" />
+                  <path d="M9 12v20c0 3.3 6.7 6 15 6s15-2.7 15-6V12M9 22c0 3.3 6.7 6 15 6s15-2.7 15-6M9 32c0 3.3 6.7 6 15 6s15-2.7 15-6" stroke="currentColor" stroke-width="3" />
+                </svg>
+              </span>
+              <h3>Record Retention</h3>
+              <p>Your financial records are securely stored for future reference.</p>
+            </article>
+            <article class="accuracy-card">
+              <span class="accuracy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="18" cy="15" r="7" stroke="currentColor" stroke-width="3" />
+                  <circle cx="34" cy="18" r="5" stroke="currentColor" stroke-width="3" />
+                  <path d="M5 39c0-7.2 5.7-12 13-12s13 4.8 13 12M31 29c6.3-.2 11 3.5 12 9" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Data Access</h3>
+              <p>Secure and controlled access for you, with sharing options when needed.</p>
+            </article>
+            <article class="accuracy-card">
+              <span class="accuracy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M24 5 40 11v11c0 10-6.5 17-16 21C14.5 39 8 32 8 22V11l16-6Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+                  <path d="m16 23 6 6 11-12" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Privacy &amp; Security</h3>
+              <p>Your data is encrypted, kept confidential, and never shared without your permission.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="connected-section"
+        aria-labelledby="connected-title"
+      >
+        <div class="connected-layout">
+          <div class="connected-intro">
+            <p class="connected-eyebrow">Connected Services</p>
+            <h2 id="connected-title">
+              Your finances work better
+              <span>when your services stay connected.</span>
+            </h2>
+            <p>
+              Bring your everyday financial tools together for a clearer,
+              more complete view of your money.
+            </p>
+            <div class="connected-note">
+              <span class="connected-note-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3 14.8 9.2 21 12l-6.2 2.8L12 21l-2.8-6.2L3 12l6.2-2.8L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>Simple, secure connections help keep the numbers organized and up to date.</span>
+            </div>
+          </div>
+          <div class="connected-grid">
+            <article class="connected-card">
+              <span class="connected-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                  <rect x="4" y="7" width="24" height="19" rx="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M4 13h24m-18 7h6m-6 3h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Bank Accounts</h3>
+              <p>Keep deposits, payments, and balances together in one view.</p>
+            </article>
+            <article class="connected-card">
+              <span class="connected-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                  <rect x="5" y="8" width="22" height="16" rx="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M5 13h22m-17 6h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Credit Cards</h3>
+              <p>Review card activity and purchases alongside your other spending.</p>
+            </article>
+            <article class="connected-card">
+              <span class="connected-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                  <path d="M6 7h20v19H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M11 4v6m10-6v6M6 13h20m-14 5h4m-4 4h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Recurring Bills</h3>
+              <p>See regular bills and subscriptions in your monthly picture.</p>
+            </article>
+            <article class="connected-card">
+              <span class="connected-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                  <path d="M5 25h22M8 21V12h5v9m3 0V6h5v15m3 0v-6h4v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Financial Reports</h3>
+              <p>Use organized records to build a useful view of monthly activity.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="faq-section"
+        aria-labelledby="faq-title"
+      >
+        <div class="faq-layout">
+          <div class="faq-content">
+            <div class="faq-heading">
+              <p class="faq-eyebrow">FAQ &amp; Next Steps</p>
+              <h2 id="faq-title">Questions? <span>We’re here to help.</span></h2>
+              <p>Helpful answers to get you started with personal bookkeeping.</p>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z" stroke="currentColor" stroke-width="2" /><path d="M9.5 9a2.6 2.6 0 1 1 4.7 1.5c-1.1 1.3-2.2 1.5-2.2 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" /><path d="M12 17h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /></svg>
+                  </span>
+                  <span class="faq-question"><strong>What does a personal bookkeeper do?</strong><span>Get a clear picture of the day-to-day support.</span></span>
+                  <svg class="faq-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </summary>
+                <p class="faq-answer">A personal bookkeeper organizes your income and expenses, reviews transactions, and prepares clear records and reports to help you understand your finances.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 7a2 2 0 0 1 2-2h5l2 2h5a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /><path d="M8 12h8m-8 4h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+                  </span>
+                  <span class="faq-question"><strong>What records should I provide?</strong><span>See what helps keep your books complete.</span></span>
+                  <svg class="faq-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </summary>
+                <p class="faq-answer">Bank and credit-card statements, receipts, and details of regular income or bills are a good starting point. We can confirm what is useful for your particular needs.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 20 6v5.5c0 5-3.3 8-8 10-4.7-2-8-5-8-10V6l8-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </span>
+                  <span class="faq-question"><strong>How is my financial information protected?</strong><span>Your privacy and data deserve careful handling.</span></span>
+                  <svg class="faq-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </summary>
+                <p class="faq-answer">Your records are treated as confidential and handled through secure, agreed-upon processes. Access is limited to the people working on your bookkeeping.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 16V9h4v7m4 0V5h4v11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </span>
+                  <span class="faq-question"><strong>Will bookkeeping replace tax advice?</strong><span>Understand how bookkeeping and tax services differ.</span></span>
+                  <svg class="faq-chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </summary>
+                <p class="faq-answer">Bookkeeping organizes your financial records but does not replace tax preparation or professional tax advice. Organized books can make conversations with your tax professional easier.</p>
+              </details>
+            </div>
+          </div>
+          <img
+            class="faq-report-art"
+            src="assets/img-5.png"
+            alt="Illustrative monthly report with income, expense categories, and financial trends"
+          />
+          <aside class="category-panel" aria-labelledby="category-title">
+            <h3 id="category-title">What your report can include</h3>
+            <ul class="category-list">
+              <li>
+                <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16v13H4zM8 4v6m8-6v6M4 11h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+                <div><strong>Monthly income</strong><p>A clear summary of money coming in.</p></div>
+              </li>
+              <li>
+                <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /><path d="M14 3.3V10h6.7A9 9 0 0 0 14 3.3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></svg></span>
+                <div><strong>Expense categories</strong><p>Understand where your money goes.</p></div>
+              </li>
+              <li>
+                <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-4.5 0-8 2-8 4.5v9C4 19 7.5 21 12 21s8-2 8-4.5v-9C20 5 16.5 3 12 3Z" stroke="currentColor" stroke-width="2" /><path d="M4 8c0 2.5 3.5 4.5 8 4.5s8-2 8-4.5" stroke="currentColor" stroke-width="2" /></svg></span>
+                <div><strong>Savings</strong><p>Track progress month over month.</p></div>
+              </li>
+              <li>
+                <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v15H4zM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+                <div><strong>Recurring payments</strong><p>Keep bills and subscriptions in view.</p></div>
+              </li>
+              <li>
+                <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 20h18M5 17v-6h3v6m4 0V7h3v10m4 0V3h3v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+                <div><strong>Budget vs. actual</strong><p>Compare plans with real spending.</p></div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+        <div class="faq-cta-wrap">
+          <div class="faq-cta">
+            <div class="faq-cta-copy">
+              <h2>Ready for a <span>clearer picture?</span></h2>
+              <p>Let’s talk about simple, reliable bookkeeping for your personal finances.</p>
+            </div>
+            <a class="faq-cta-link" href="mailto:hello@yourbusiness.com">
+              Get Started
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
