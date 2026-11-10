@@ -90,7 +90,7 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link
-          href="/#top"
+          href="/"
           className="brand"
           aria-label="AI Finora home"
           onClick={closeMobileMenu}
