@@ -1,0 +1,1915 @@
+
+      .monthEndPage {
+        --navy: #0c234c;
+        --deep: #061b3f;
+        --blue: #1e69e6;
+        --cyan: #04c6df;
+        --aqua: #dff9fc;
+        --muted: #657d9d;
+        --line: #dae8f3;
+        --soft: #f4fafc;
+        --white: #fff;
+        --shadow: 0 20px 65px rgba(16, 60, 101, 0.09);
+      }
+      .monthEndPage * {
+        box-sizing: border-box;
+      }
+      .monthEndPage {
+        scroll-behavior: smooth;
+      }
+      .monthEndPage {
+        margin: 0;
+        background: #fff;
+        color: var(--navy);
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        letter-spacing: -0.012em;
+      }
+      .monthEndPage a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .monthEndPage button {
+        font: inherit;
+        cursor: pointer;
+      }
+      .monthEndPage button:focus-visible, .monthEndPage a:focus-visible {
+        outline: 3px solid #07bedc;
+        outline-offset: 4px;
+      }
+      .monthEndPage svg {
+        display: block;
+      }
+      .monthEndPage p {
+        line-height: 1.7;
+      }
+      .monthEndPage h1, .monthEndPage h2, .monthEndPage h3, .monthEndPage h4, .monthEndPage p {
+        margin-top: 0;
+      }
+      .monthEndPage h1, .monthEndPage h2, .monthEndPage h3 {
+        letter-spacing: -0.05em;
+      }
+      
+      .monthEndPage h2 {
+        font-size: clamp(34px, 3.15vw, 52px);
+        line-height: 1.115;
+        font-weight: 800;
+      }
+      .monthEndPage h3 {
+        line-height: 1.23;
+      }
+      .monthEndPage h4 {
+        line-height: 1.3;
+      }
+      .monthEndPage strong {
+        font-weight: 800;
+      }
+      .monthEndPage .aqua {
+        color: #03b6d2;
+      }
+      .monthEndPage .blue {
+        color: #2589e9;
+      }
+      .monthEndPage .muted {
+        color: var(--muted);
+      }
+      .monthEndPage .wrap {
+        max-width: 1350px;
+        width: 100%;
+        margin: auto;
+      }
+      .monthEndPage .tag {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        color: #0872b5;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        font-size: 12px;
+        line-height: 1.8;
+      }
+      .monthEndPage .tag::before {
+        content: "";
+        display: inline-block;
+        width: 27px;
+        height: 2px;
+        border-radius: 5px;
+        background: #07bfd9;
+        flex-shrink: 0;
+      }
+      .monthEndPage .tag.white {
+        color: #a8eefa;
+      }
+      .monthEndPage .head-copy {
+        color: var(--muted);
+        font-size: 16px;
+        max-width: 520px;
+      }
+      .monthEndPage .section {
+        padding: 128px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      .monthEndPage .section.compact {
+        padding: 100px 0;
+      }
+      .monthEndPage .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        border-radius: 12px;
+        padding: 17px 23px;
+        border: 1px solid transparent;
+        font-size: 14px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .monthEndPage .btn:hover {
+        transform: translateY(-2px);
+      }
+      .monthEndPage .btn-primary {
+        background: linear-gradient(115deg, #06c7d6 0%, #1d6bf0 100%);
+        color: white;
+        box-shadow: 0 13px 28px rgba(0, 133, 218, 0.2);
+      }
+      .monthEndPage .btn-outline {
+        border-color: #c9dcec;
+        background: white;
+        color: var(--navy);
+      }
+      .monthEndPage .btn-dark {
+        background: #0e2857;
+        color: white;
+      }
+      .monthEndPage .btn-ghost {
+        border-color: #6c9bb7;
+        color: white;
+        background: transparent;
+      }
+      .monthEndPage .arrow {
+        font-size: 17px;
+        line-height: 1;
+      }
+      .monthEndPage .nav {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid #e7eff5;
+      }
+      .monthEndPage .navin {
+        height: 78px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+      }
+      .monthEndPage .logo {
+        width: 182px;
+        height: auto;
+        object-fit: contain;
+      }
+      .monthEndPage .navlinks {
+        display: flex;
+        gap: 31px;
+        align-items: center;
+      }
+      .monthEndPage .navlinks a {
+        font-size: 12px;
+        font-weight: 700;
+        color: #28476b;
+      }
+      .monthEndPage .navlinks a:hover {
+        color: #03aed0;
+      }
+      .monthEndPage .navbtn {
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-size: 12px;
+      }
+      .monthEndPage .hamburger {
+        display: none;
+        border: 0;
+        background: none;
+        color: var(--navy);
+        font-size: 25px;
+      }
+      /* Hero */
+      .monthEndPage .hero {
+        padding: 90px 0 112px;
+        min-height: 690px;
+        background:
+          radial-gradient(
+            ellipse at 85% 10%,
+            #cdeefe 0,
+            rgba(224, 248, 253, 0.35) 26%,
+            transparent 49%
+          ),
+          radial-gradient(ellipse at 45% 100%, #effbfe 0, transparent 56%),
+          white;
+      }
+      .monthEndPage .hero-grid {
+        display: grid;
+        grid-template-columns: 0.93fr 1.07fr;
+        align-items: center;
+        gap: 48px;
+      }
+      .monthEndPage .hero h1 {
+        margin: 23px 0;
+        font-size: clamp(38px, 4.7vw, 65px);
+    line-height: 1.045;
+    font-weight: 800;
+      }
+      .monthEndPage .hero p {
+        max-width: 535px;
+        color: #526f91;
+        font-size: 16px;
+      }
+      .monthEndPage .herobtns {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 27px 0 30px;
+      }
+      .monthEndPage .microproof {
+        display: flex;
+        gap: 22px;
+        flex-wrap: wrap;
+        font-weight: 700;
+        color: #607c9c;
+        font-size: 12px;
+      }
+      .monthEndPage .microproof span:before {
+        content: "✓";
+        color: #03b8d4;
+        margin-right: 7px;
+      }
+      .monthEndPage .workstage {
+        position: relative;
+        min-height: 480px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .monthEndPage .halo {
+        position: absolute;
+        border-radius: 50%;
+        width: 480px;
+        height: 480px;
+        right: -36px;
+        background: linear-gradient(135deg, #c7f5fc99, #4ea5ef14);
+        filter: blur(2px);
+      }
+      .monthEndPage .orbit {
+        position: absolute;
+        width: 530px;
+        height: 390px;
+        border: 1px solid #48cdec6c;
+        border-radius: 50%;
+        transform: rotate(-18deg);
+        right: 0;
+      }
+      .monthEndPage .workspace {
+        position: relative;
+        width: 100%;
+        max-width: 585px;
+        background: #fff;
+        box-shadow: 0 35px 77px #204f7935;
+        border: 1px solid #dceaf6;
+        border-radius: 19px;
+        transform: rotate(-2deg);
+        overflow: hidden;
+      }
+      .monthEndPage .browserbar {
+        height: 44px;
+        border-bottom: 1px solid #e4edf5;
+        background: #f9fcff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+        font-size: 10px;
+        color: #6b89a5;
+      }
+      .monthEndPage .browserbar b {
+        color: #17375c;
+      }
+      .monthEndPage .lights {
+        display: flex;
+        gap: 5px;
+      }
+      .monthEndPage .lights i {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #ff9f9b;
+      }
+      .monthEndPage .lights i:nth-child(2) {
+        background: #ffd66b;
+      }
+      .monthEndPage .lights i:nth-child(3) {
+        background: #68dccc;
+      }
+      .monthEndPage .ws-body {
+        display: grid;
+        grid-template-columns: 82px 1fr;
+        min-height: 361px;
+      }
+      .monthEndPage .sidebar {
+        background: #0b2a58;
+        padding: 26px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 19px;
+      }
+      .monthEndPage .sideicon {
+        width: 27px;
+        height: 27px;
+        border-radius: 8px;
+        background: #23466e;
+        display: grid;
+        place-items: center;
+        color: #9cdfea;
+        font-size: 17px;
+      }
+      .monthEndPage .sideicon.active {
+        background: linear-gradient(140deg, #04d2e5, #1a69e7);
+        color: white;
+      }
+      .monthEndPage .ws-main {
+        padding: 22px 23px;
+      }
+      .monthEndPage .ws-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .monthEndPage .ws-top strong {
+        font-size: 17px;
+      }
+      .monthEndPage .pill {
+        border-radius: 30px;
+        background: #e8f9fb;
+        color: #0a88a5;
+        padding: 6px 10px;
+        font-weight: 800;
+        font-size: 9px;
+      }
+      .monthEndPage .ws-kpis {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+        margin: 18px 0 19px;
+      }
+      .monthEndPage .ws-kpi {
+        border: 1px solid #e2edf6;
+        padding: 12px;
+        border-radius: 10px;
+      }
+      .monthEndPage .ws-kpi label {
+        display: block;
+        color: #7389a2;
+        font-size: 9px;
+        margin-bottom: 8px;
+      }
+      .monthEndPage .ws-kpi b {
+        font-size: 21px;
+        letter-spacing: -0.04em;
+      }
+      .monthEndPage .ws-kpi em {
+        display: block;
+        margin-top: 4px;
+        font-size: 9px;
+        font-style: normal;
+        color: #0ca4ba;
+      }
+      .monthEndPage .ws-kpi:nth-child(2) {
+        background: #edfdfc;
+      }
+      .monthEndPage .ws-bottom {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 12px;
+      }
+      .monthEndPage .progress-card, .monthEndPage .upcoming-card {
+        border: 1px solid #e2edf5;
+        padding: 16px 14px;
+        border-radius: 11px;
+        min-width: 0;
+      }
+      .monthEndPage .progress-card header, .monthEndPage .upcoming-card header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 4px;
+        font-size: 11px;
+        font-weight: 800;
+      }
+      .monthEndPage .ring {
+        width: 107px;
+        height: 107px;
+        border-radius: 50%;
+        margin: 19px auto 9px;
+        display: grid;
+        place-items: center;
+        background: conic-gradient(#05bdd4 0 79%, #e8f2f8 79% 100%);
+      }
+      .monthEndPage .ring div {
+        display: grid;
+        place-content: center;
+        background: #fff;
+        border-radius: 50%;
+        width: 77px;
+        height: 77px;
+        text-align: center;
+      }
+      .monthEndPage .ring b {
+        font-size: 23px;
+      }
+      .monthEndPage .ring small {
+        font-size: 9px;
+        color: #6987a1;
+      }
+      .monthEndPage .minirow {
+        border-bottom: 1px solid #edf3f7;
+        padding: 10px 0;
+        font-size: 10px;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .monthEndPage .minirow span:last-child {
+        color: #0bb3a6;
+      }
+      .monthEndPage .float-pill {
+        position: absolute;
+        z-index: 2;
+        background: #fff;
+        box-shadow: 0 15px 30px #346c9227;
+        border: 1px solid #deedf6;
+        border-radius: 12px;
+        padding: 13px 17px;
+        transform: rotate(4deg);
+        font-size: 11px;
+        font-weight: 800;
+      }
+      .monthEndPage .float-pill small {
+        display: block;
+        color: #7295a9;
+        font-size: 9px;
+        font-weight: 500;
+        margin-top: 5px;
+      }
+      .monthEndPage .float-pill.top {
+        top: 19px;
+        right: 3px;
+      }
+      .monthEndPage .float-pill.low {
+        bottom: 26px;
+        left: -19px;
+      }
+      .monthEndPage .float-pill .green {
+        color: #05afa7;
+      }
+      .monthEndPage .illustrative {
+        font-size: 11px;
+        color: #7d98ae;
+      }
+      /* Section 02 */
+      .monthEndPage .pains {
+        background: #f4fafc;
+      }
+      .monthEndPage .intro-split {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 45px;
+        margin-bottom: 54px;
+      }
+      .monthEndPage .intro-split h2 {
+        max-width: 690px;
+        margin: 15px 0 0;
+      }
+      .monthEndPage .intro-split p {
+        max-width: 385px;
+        margin: 0;
+        color: #617e9c;
+        font-size: 15px;
+      }
+      .monthEndPage .problem-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 15px;
+        align-items: stretch;
+      }
+      .monthEndPage .problem {
+        border: 1px solid #e0ebf3;
+        background: white;
+        border-radius: 18px;
+        padding: 29px 20px;
+        min-height: 238px;
+        box-shadow: 0 10px 35px #12355a08;
+      }
+      .monthEndPage .problem:nth-child(even) {
+        transform: translateY(26px);
+      }
+      .monthEndPage .iconpad {
+        display: grid;
+        place-items: center;
+        height: 47px;
+        width: 47px;
+        border-radius: 14px;
+        background: #e5f9fc;
+        color: #05a8cf;
+        font-size: 25px;
+        margin-bottom: 28px;
+      }
+      .monthEndPage .problem h3 {
+        font-size: 19px;
+        margin-bottom: 10px;
+      }
+      .monthEndPage .problem p {
+        font-size: 14.5px;
+        color: #637f9a;
+        line-height: 1.6;
+      }
+      .monthEndPage .problem small {
+        color: #0db3ce;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+      }
+      .monthEndPage .note-strip {
+        margin-top: 73px;
+        border-left: 3px solid #05bad3;
+        padding: 3px 0 3px 19px;
+        color: #56738e;
+        font-size: 16px;
+      }
+      /* 03 */
+      .monthEndPage .anatomy {
+        display: grid;
+        grid-template-columns: 1fr 1.04fr;
+        gap: 100px;
+        align-items: center;
+      }
+      .monthEndPage .anatomy-text h2 {
+        margin: 20px 0 18px;
+      }
+      .monthEndPage .anatomy-text p {
+        color: #657f9d;
+      }
+      .monthEndPage .anatomy-points {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 28px;
+      }
+      .monthEndPage .anatomy-points span {
+        border: 1px solid #e2e9f1;
+        border-radius: 100px;
+        padding: 9px 14px;
+        color: #2f567c;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .monthEndPage .cycle {
+        background: radial-gradient(
+          circle at 50% 50%,
+          #e8fafe 0,
+          #f4fbfe 47%,
+          #fff 71%
+        );
+        border: 1px solid #e3f1f8;
+        min-height: 430px;
+        position: relative;
+        border-radius: 35px;
+        padding: 33px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .monthEndPage .cycle-ring {
+        border: 2px dashed #a9d8e9;
+        width: 308px;
+        height: 308px;
+        border-radius: 50%;
+        position: absolute;
+      }
+      .monthEndPage .cycle-core {
+        background: linear-gradient(145deg, #093265, #08224b);
+        box-shadow: 0 20px 44px #0f4b7780;
+        color: white;
+        border-radius: 50%;
+        width: 182px;
+        height: 182px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+        z-index: 2;
+      }
+      .monthEndPage .cycle-core b {
+        font-size: 23px;
+        line-height: 1;
+      }
+      .monthEndPage .cycle-core small {
+        font-size: 10px;
+        color: #a1e8f2;
+        line-height: 1.4;
+      }
+      .monthEndPage .cycle-bubble {
+        position: absolute;
+        background: white;
+        border: 1px solid #dceaf4;
+        padding: 14px 18px;
+        border-radius: 14px;
+        font-weight: 800;
+        font-size: 12px;
+        box-shadow: var(--shadow);
+        z-index: 3;
+      }
+      .monthEndPage .cycle-bubble span {
+        color: #06adc5;
+        display: block;
+        font-size: 10px;
+        letter-spacing: 0.11em;
+        margin-bottom: 4px;
+      }
+      .monthEndPage .cy1 {
+        top: 25px;
+        left: 34px;
+      }
+      .monthEndPage .cy2 {
+        right: 22px;
+        top: 46%;
+      }
+      .monthEndPage .cy3 {
+        bottom: 24px;
+        left: 42px;
+      }
+      /* capabilities */
+      .monthEndPage .capabilities {
+        background: linear-gradient(180deg, #f8fcfe, #eff9fd);
+      }
+      .monthEndPage .center {
+        text-align: center;
+      }
+      .monthEndPage .center .tag {
+        justify-content: center;
+      }
+      .monthEndPage .center h2 {
+        margin: 17px 0;
+      }
+      .monthEndPage .center .head-copy {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .monthEndPage .bento {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr 0.9fr;
+        grid-auto-rows: 230px;
+        gap: 17px;
+        margin-top: 57px;
+      }
+      .monthEndPage .bentocard {
+        position: relative;
+        overflow: hidden;
+        background: #fff;
+        border-radius: 22px;
+        border: 1px solid #dcebf5;
+        padding: 30px 30px;
+        box-shadow: 0 12px 40px #174c7309;
+      }
+      .monthEndPage .bentocard h3 {
+        font-size: 22px;
+        margin: 12px 0;
+      }
+      .monthEndPage .bentocard p {
+        font-size: 12px;
+        color: #607e98;
+        max-width: 315px;
+      }
+      .monthEndPage .bentocard .cap-num {
+        position: absolute;
+        bottom: 18px;
+        right: 23px;
+        font-size: 62px;
+        font-weight: 800;
+        color: #ecf4fa;
+        z-index: 0;
+      }
+      .monthEndPage .bentocard > *:not(.cap-num) {
+        position: relative;
+        z-index: 1;
+      }
+      .monthEndPage .bentocard.feature {
+        grid-row: span 2;
+        background: linear-gradient(155deg, #0c2855, #104b77);
+        color: white;
+        border-color: #15518e;
+      }
+      .monthEndPage .bentocard.feature p {
+        color: #c1dceb;
+      }
+      .monthEndPage .bentocard.feature .cap-num {
+        color: #ffffff0d;
+        font-size: 138px;
+      }
+      .monthEndPage .bentocard.feature .iconpad {
+        background: #164c77;
+        color: #0ee3ea;
+      }
+      .monthEndPage .bentocard.feature .fake-cal {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 8px;
+        margin-top: 31px;
+      }
+      .monthEndPage .fake-cal i {
+        height: 27px;
+        background: #ffffff12;
+        border: 1px solid #ffffff20;
+        border-radius: 6px;
+      }
+      .monthEndPage .fake-cal i.active {
+        background: #17cfdb;
+      }
+      .monthEndPage .bentocard.tinted {
+        background: #e0f8fd;
+      }
+      /* 05 stepper */
+      .monthEndPage .workflow .center {
+        max-width: 660px;
+        margin: auto;
+      }
+      .monthEndPage .step-tabs {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 10px;
+        margin-top: 55px;
+      }
+      .monthEndPage .step-tab {
+        border: 1px solid #d9e9f4;
+        background: #fff;
+        border-radius: 15px;
+        min-height: 91px;
+        color: #6382a0;
+        font-size: 11px;
+        font-weight: 800;
+        padding: 12px 8px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        transition: 0.2s;
+      }
+      .monthEndPage .step-tab .num {
+        border: 1px solid #d9e9f4;
+        border-radius: 9px;
+        min-width: 34px;
+        padding: 8px;
+        color: #0aafd1;
+      }
+      .monthEndPage .step-tab.active {
+        background: #e6f9fb;
+        color: #0b244c;
+        border-color: #07b8d7;
+        box-shadow: 0 7px 30px #00bddd19;
+      }
+      .monthEndPage .step-tab.active .num {
+        background: linear-gradient(115deg, #00cbd7, #247cf3);
+        color: white;
+        border-color: transparent;
+      }
+      .monthEndPage .step-panel {
+        margin-top: 25px;
+        display: grid;
+        grid-template-columns: 1fr 0.83fr;
+        gap: 0;
+        min-height: 340px;
+        border-radius: 26px;
+        overflow: hidden;
+        border: 1px solid #dbedf5;
+        box-shadow: var(--shadow);
+      }
+      .monthEndPage .step-info {
+        padding: 46px 54px;
+        background: #f7fcfe;
+      }
+      .monthEndPage .step-info small {
+        letter-spacing: 0.17em;
+        font-weight: 600;
+        color: #04aac8;
+      }
+      .monthEndPage .step-info h3 {
+        font-size: 37px;
+        margin: 18px 0;
+      }
+      .monthEndPage .step-info p {
+        color: #67809b;
+        max-width: 490px;
+      }
+      .monthEndPage .step-actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+      }
+      .monthEndPage .step-view {
+        background: #0b2a54;
+        color: white;
+        padding: 40px 39px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .monthEndPage .step-view label {
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: #9ee6ed;
+        font-weight: 800;
+      }
+      .monthEndPage .flow-mini {
+        border: 1px solid #325e86;
+        border-radius: 13px;
+        background: #17385f;
+        margin: 15px 0 0;
+        padding: 18px 19px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 13px;
+        font-size: 14px;
+      }
+      .monthEndPage .flow-mini .check {
+        color: #00d4d6;
+        font-size: 22px;
+      }
+      .monthEndPage .step-counter {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        color: #86bad2;
+        font-size: 12px;
+        margin-top: 23px;
+      }
+      .monthEndPage .step-counter .line {
+        height: 4px;
+        width: 180px;
+        background: #32668a;
+        border-radius: 5px;
+        overflow: hidden;
+      }
+      .monthEndPage .step-counter .line i {
+        display: block;
+        height: 100%;
+        background: #08d4e0;
+        border-radius: 5px;
+        transition: width 0.25s;
+      }
+      /* controls */
+      .monthEndPage .controls {
+        background: linear-gradient(165deg, #f3fbfe, #fff 82%);
+      }
+      .monthEndPage .controls-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 92px;
+      }
+      .monthEndPage .evidence {
+        background: white;
+        border: 1px solid #dae8f3;
+        border-radius: 21px;
+        overflow: hidden;
+        box-shadow: 0 26px 70px #13436418;
+        transform: rotate(-1deg);
+      }
+      .monthEndPage .ev-head {
+        background: #0e2e5d;
+        color: white;
+        padding: 18px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 12px;
+      }
+      .monthEndPage .ev-head small {
+        color: #69e1ec;
+      }
+      .monthEndPage .ev-body {
+        padding: 22px;
+      }
+      .monthEndPage .ev-item {
+        display: flex;
+        gap: 17px;
+        align-items: center;
+        padding: 17px 0;
+        border-bottom: 1px solid #e6eff6;
+      }
+      .monthEndPage .ev-icon {
+        width: 42px;
+        height: 42px;
+        display: grid;
+        place-items: center;
+        background: #e6f9fd;
+        border-radius: 12px;
+        color: #059ebd;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+      .monthEndPage .ev-item strong {
+        font-size: 13px;
+      }
+      .monthEndPage .ev-item p {
+        font-size: 11px;
+        color: #7790a7;
+        margin: 3px 0 0;
+      }
+      .monthEndPage .ev-item b {
+        margin-left: auto;
+        font-size: 10px;
+        color: #16a78e;
+        white-space: nowrap;
+      }
+      .monthEndPage .ev-item b.pending {
+        color: #ef9d2b;
+      }
+      .monthEndPage .ev-footer {
+        background: #eaf9fc;
+        padding: 13px 23px;
+        color: #168aab;
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .monthEndPage .control-list h2 {
+        margin: 16px 0 20px;
+      }
+      .monthEndPage .control-list p {
+        color: #66809b;
+        max-width: 480px;
+      }
+      .monthEndPage .control-feats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 19px;
+        margin-top: 34px;
+      }
+      .monthEndPage .control-feats div {
+        border-top: 1px solid #dbe8f2;
+        padding-top: 17px;
+      }
+      .monthEndPage .control-feats b {
+        font-size: 14px;
+      }
+      .monthEndPage .control-feats p {
+        font-size: 11px;
+        line-height: 1.6;
+        margin: 8px 0;
+      }
+      /* dashboard dark */
+      .monthEndPage .dashsection {
+        background: #071f45;
+        color: white;
+      }
+      .monthEndPage .dashsection:before {
+        content: "";
+        position: absolute;
+        right: -13%;
+        bottom: -410px;
+        width: 760px;
+        height: 760px;
+        border-radius: 50%;
+        border: 90px solid #0d47731a;
+      }
+      .monthEndPage .dashsection .center h2 {
+        margin-bottom: 12px;
+      }
+      .monthEndPage .dashsection .center .head-copy {
+        color: #bdd0e5;
+      }
+      .monthEndPage .dash {
+        margin-top: 51px;
+        border: 1px solid #275c8f;
+        background: #fff;
+        border-radius: 22px;
+        overflow: hidden;
+        color: #0b244b;
+        box-shadow: 0 35px 85px #0003;
+      }
+      .monthEndPage .dashbar {
+        height: 57px;
+        background: #f8fcfe;
+        border-bottom: 1px solid #e0edf3;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 24px;
+        font-size: 12px;
+        font-weight: 800;
+      }
+      .monthEndPage .dashbody {
+        display: grid;
+        grid-template-columns: 198px 1fr;
+      }
+      .monthEndPage .dashnav {
+        background: #0d2b55;
+        color: #94b7d3;
+        padding: 29px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+      }
+      .monthEndPage .dashnav span {
+        padding: 13px 15px;
+        border-radius: 9px;
+        font-size: 12px;
+      }
+      .monthEndPage .dashnav .active {
+        background: #1c4670;
+        color: white;
+      }
+      .monthEndPage .dashmain {
+        padding: 27px;
+      }
+      .monthEndPage .dashkpis {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+      }
+      .monthEndPage .dashkpi {
+        padding: 19px 17px;
+        background: #f8fbfd;
+        border: 1px solid #e2edf4;
+        border-radius: 13px;
+      }
+      .monthEndPage .dashkpi small {
+        display: block;
+        color: #7c92a9;
+        font-size: 10px;
+      }
+      .monthEndPage .dashkpi b {
+        display: block;
+        margin-top: 9px;
+        font-size: 25px;
+      }
+      .monthEndPage .dashmain .subhead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 25px 0 15px;
+      }
+      .monthEndPage .dashmain .subhead h3 {
+        margin: 0;
+        font-size: 16px;
+      }
+      .monthEndPage .filters {
+        display: flex;
+        gap: 5px;
+        flex-wrap: wrap;
+      }
+      .monthEndPage .filter {
+        background: #eff7fa;
+        border: 1px solid transparent;
+        color: #547993;
+        padding: 8px 10px;
+        font-size: 10px;
+        font-weight: 800;
+        border-radius: 7px;
+      }
+      .monthEndPage .filter.selected {
+        background: #0e315f;
+        color: white;
+      }
+      .monthEndPage .tasks {
+        border: 1px solid #e2ecf3;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .monthEndPage .tasks-head, .monthEndPage .taskline {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 12px;
+        align-items: center;
+      }
+      .monthEndPage .tasks-head {
+        background: #eff7fa;
+        color: #7b90a4;
+        font-size: 10px;
+        font-weight: 800;
+        padding: 13px 18px;
+      }
+      .monthEndPage .taskline {
+        padding: 14px 18px;
+        border-top: 1px solid #edf2f6;
+        font-size: 11px;
+      }
+      .monthEndPage .taskline strong {
+        font-size: 11px;
+      }
+      .monthEndPage .taskline span {
+        color: #728ba2;
+      }
+      .monthEndPage .status {
+        justify-self: start;
+        border-radius: 7px;
+        padding: 5px 8px;
+        font-size: 10px !important;
+        font-weight: 800;
+      }
+      .monthEndPage .status.completed {
+        background: #dff7f1;
+        color: #008b75;
+      }
+      .monthEndPage .status.pending {
+        background: #fff1dc;
+        color: #a57510;
+      }
+      .monthEndPage .status.late {
+        background: #fff0ef;
+        color: #d45b4c;
+      }
+      .monthEndPage .dash-foot {
+        color: #9fbdce;
+        text-align: center;
+        font-size: 11px;
+        margin-top: 21px;
+      }
+      /* metrics */
+      .monthEndPage .metrics h2 {
+        max-width: 660px;
+      }
+      .monthEndPage .metricrow {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 65px;
+        gap: 20px;
+      }
+      .monthEndPage .metric {
+        padding-top: 22px;
+        border-top: 2px solid #ddedf5;
+      }
+      .monthEndPage .metric big {
+        font-size: 53px;
+        letter-spacing: -0.06em;
+        color: #0a2c57;
+        font-weight: 800;
+        display: block;
+        margin: 10px 0;
+      }
+      .monthEndPage .metric p {
+        font-size: 12px;
+        color: #6985a0;
+      }
+      .monthEndPage .metric b {
+        font-size: 15px;
+      }
+      .monthEndPage .metric-label {
+        font-size: 12px;
+        letter-spacing: 0.1em;
+        font-weight: 800;
+        color: #08a8c3;
+      }
+      .monthEndPage .metrics .context {
+        margin-top: 35px;
+        color: #7086a1;
+        font-size: 13px;
+      }
+      /* Calendar */
+      .monthEndPage .calendar {
+        background: #f4fafc;
+      }
+      .monthEndPage .calendar-header {
+        display: grid;
+        grid-template-columns: 0.82fr 1.18fr;
+        gap: 70px;
+        align-items: end;
+      }
+      .monthEndPage .calendar-header p {
+        color: #657e9b;
+      }
+      .monthEndPage .days {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 15px;
+        margin-top: 53px;
+      }
+      .monthEndPage .day {
+        border: 1px solid #dae8f2;
+        background: #fff;
+        border-radius: 17px;
+        padding: 23px 17px;
+        min-height: 238px;
+        text-align: left;
+        transition: 0.2s;
+      }
+      .monthEndPage .day:hover {
+        border-color: #05b8d1;
+        transform: translateY(-8px);
+        box-shadow: 0 14px 38px #139bc321;
+      }
+      .monthEndPage .day small {
+        display: block;
+        font-weight: 800;
+        color: #7793ad;
+        font-size: 10px;
+        letter-spacing: 0.13em;
+      }
+      .monthEndPage .day strong {
+        display: block;
+        font-size: 29px;
+        margin: 8px 0 28px;
+      }
+      .monthEndPage .day b {
+        display: block;
+        font-size: 15px;
+        min-height: 41px;
+      }
+      .monthEndPage .day p {
+        font-size: 11px;
+        color: #758ca4;
+        margin: 13px 0 0;
+      }
+      .monthEndPage .day-dots {
+        display: flex;
+        gap: 5px;
+        margin-top: 18px;
+      }
+      .monthEndPage .day-dots i {
+        width: 19px;
+        height: 4px;
+        background: #d6e8ef;
+        border-radius: 5px;
+      }
+      .monthEndPage .day.active .day-dots i:nth-child(-n + 3) {
+        background: #07bfd7;
+      }
+      .monthEndPage .day-result {
+        padding: 24px 27px;
+        margin-top: 22px;
+        border: 1px solid #d4e8f5;
+        border-radius: 15px;
+        background: #e4f8fb;
+        display: flex;
+        justify-content: space-between;
+        gap: 26px;
+        align-items: center;
+      }
+      .monthEndPage .day-result b {
+        font-size: 18px;
+      }
+      .monthEndPage .day-result span {
+        font-size: 13px;
+        color: #5b7b97;
+      }
+      .monthEndPage .day-result small {
+        font-weight: 700;
+        color: #038caa;
+        white-space: nowrap;
+      }
+      /* FAQ and CTA */
+      .monthEndPage .faq-grid {
+        display: grid;
+        grid-template-columns: 0.84fr 1.16fr;
+        gap: 105px;
+        align-items: start;
+      }
+      .monthEndPage .faq h2 {
+        margin: 18px 0;
+      }
+      .monthEndPage .faq-left p {
+        color: #64809b;
+      }
+      .monthEndPage .expert-box {
+        background: #eaf8fc;
+        border: 1px solid #d6edf5;
+        border-radius: 16px;
+        padding: 23px 25px;
+        margin-top: 32px;
+      }
+      .monthEndPage .expert-box b {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 7px;
+      }
+      .monthEndPage .expert-box p {
+        font-size: 12px;
+        margin: 0;
+      }
+      .monthEndPage .faqitem {
+        border-bottom: 1px solid #dce7f0;
+      }
+      .monthEndPage .faqitem:first-child {
+        border-top: 1px solid #dce7f0;
+      }
+      .monthEndPage .faq-q {
+        border: 0;
+        width: 100%;
+        background: transparent;
+        color: #12305b;
+        padding: 24px 3px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        font-size: 14px;
+        text-align: left;
+        font-weight: 800;
+      }
+      .monthEndPage .faq-q span {
+        font-size: 20px;
+        color: #029ec4;
+      }
+      .monthEndPage .faq-a {
+        padding: 0 24px 23px 3px;
+        color: #647f9b;
+        font-size: 13px;
+        line-height: 1.75;
+      }
+      .monthEndPage .faq-a[hidden] {
+        display: none;
+      }
+      .monthEndPage .cta {
+        margin: 105px auto 0;
+        background: radial-gradient(ellipse at 90% 20%, #145789, #0a2953 68%);
+        border-radius: 28px;
+        padding: 63px 70px;
+        color: white;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 35px;
+      }
+      .monthEndPage .cta:after {
+        content: "";
+        position: absolute;
+        inset: auto -100px -280px 35%;
+        height: 400px;
+        border-radius: 50%;
+        border: 60px solid #0ce3f519;
+        pointer-events: none;
+      }
+      .monthEndPage .cta h2 {
+        font-size: 42px;
+        max-width: 680px;
+        margin: 18px 0 13px;
+        position: relative;
+        z-index: 1;
+      }
+      .monthEndPage .cta p {
+        color: #bcd8ec;
+        font-size: 14px;
+        position: relative;
+        z-index: 1;
+      }
+      .monthEndPage .cta .btn {
+        position: relative;
+        z-index: 1;
+      }
+      .monthEndPage .footer {
+        background: #061b3e;
+        color: white;
+        padding: 50px 0 28px;
+      }
+      .monthEndPage .footerflex {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+      }
+      .monthEndPage .footerbrand b {
+        font-size: 24px;
+      }
+      .monthEndPage .footerbrand p {
+        color: #96aec9;
+        max-width: 350px;
+        font-size: 12px;
+        margin-top: 13px;
+      }
+      .monthEndPage .footerlinks {
+        display: flex;
+        gap: 60px;
+      }
+      .monthEndPage .footerlinks div {
+        display: grid;
+        gap: 12px;
+        align-content: start;
+      }
+      .monthEndPage .footerlinks b {
+        font-size: 11px;
+      }
+      .monthEndPage .footerlinks a {
+        font-size: 11px;
+        color: #a4b9d0;
+      }
+      .monthEndPage .footerlinks a:hover {
+        color: white;
+      }
+      .monthEndPage .copyright {
+        border-top: 1px solid #254569;
+        margin-top: 32px;
+        padding-top: 20px;
+        font-size: 10px;
+        color: #94b0cb;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .monthEndPage .hidden {
+        display: none !important;
+      }
+      @media (max-width: 1100px) {
+        .monthEndPage .wrap {
+          width: min(100% - 48px, 1220px);
+        }
+        .monthEndPage .navlinks {
+          gap: 17px;
+        }
+        .monthEndPage .problem-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .monthEndPage .problem:nth-child(even) {
+          transform: none;
+        }
+        .monthEndPage .hero-grid {
+          gap: 20px;
+        }
+        .monthEndPage .hero h1 {
+          font-size: 58px;
+        }
+        .monthEndPage .workspace {
+          max-width: 530px;
+        }
+        .monthEndPage .bento {
+          grid-template-columns: 1fr 1fr;
+          grid-auto-rows: 215px;
+        }
+        .monthEndPage .bentocard.feature {
+          grid-row: span 2;
+        }
+        .monthEndPage .days {
+          gap: 9px;
+        }
+        .monthEndPage .day {
+          padding: 18px 12px;
+        }
+        .monthEndPage .step-tab {
+          font-size: 10px;
+        }
+      }
+      @media (max-width: 800px) {
+        .monthEndPage .section {
+          padding: 93px 0;
+        }
+        .monthEndPage .section.compact {
+          padding: 83px 0;
+        }
+        .monthEndPage .navin {
+          height: 68px;
+        }
+        .monthEndPage .logo {
+          width: 153px;
+        }
+        .monthEndPage .navlinks {
+          display: none;
+          position: absolute;
+          top: 68px;
+          left: 0;
+          right: 0;
+          padding: 22px;
+          background: white;
+          flex-direction: column;
+          box-shadow: 0 25px 40px #0d34531b;
+        }
+        .monthEndPage .navlinks.show {
+          display: flex;
+        }
+        .monthEndPage .navlinks a {
+          font-size: 15px;
+        }
+        .monthEndPage .navbtn {
+          display: none;
+        }
+        .monthEndPage .hamburger {
+          display: block;
+        }
+        .monthEndPage .hero {
+          padding: 60px 0 70px;
+        }
+        .monthEndPage .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 38px;
+        }
+        .monthEndPage .hero h1 {
+          font-size: clamp(45px, 9vw, 66px);
+        }
+        .monthEndPage .workstage {
+          min-height: 420px;
+        }
+        .monthEndPage .workspace {
+          max-width: 580px;
+        }
+        .monthEndPage .float-pill.low {
+          left: 2px;
+        }
+        .monthEndPage .intro-split {
+          display: block;
+        }
+        .monthEndPage .intro-split p {
+          margin-top: 20px;
+        }
+        .monthEndPage .problem-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .monthEndPage .anatomy, .monthEndPage .controls-grid, .monthEndPage .faq-grid, .monthEndPage .calendar-header {
+          grid-template-columns: 1fr;
+          gap: 45px;
+        }
+        .monthEndPage .cycle {
+          min-height: 435px;
+        }
+        .monthEndPage .step-tabs {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .monthEndPage .step-panel {
+          grid-template-columns: 1fr;
+        }
+        .monthEndPage .dashbody {
+          grid-template-columns: 1fr;
+        }
+        .monthEndPage .dashnav {
+          display: none;
+        }
+        .monthEndPage .days {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .monthEndPage .metricrow {
+          grid-template-columns: 1fr 1fr;
+        }
+        .monthEndPage .footerflex {
+          flex-direction: column;
+        }
+        .monthEndPage .footerlinks {
+          gap: 30px;
+        }
+        .monthEndPage .cta {
+          padding: 52px 42px;
+          flex-direction: column;
+          align-items: start;
+        }
+        .monthEndPage .cta h2 {
+          font-size: 35px;
+        }
+      }
+      @media (max-width: 520px) {
+        .monthEndPage .wrap {
+          width: calc(100% - 34px);
+        }
+        .monthEndPage .section {
+          padding: 78px 0;
+        }
+        .monthEndPage .hero h1 {
+          font-size: 43px;
+        }
+        .monthEndPage .hero {
+          padding-top: 45px;
+        }
+        .monthEndPage .herobtns .btn {
+          width: 100%;
+        }
+        .monthEndPage .microproof {
+          gap: 8px 17px;
+        }
+        .monthEndPage .workstage {
+          min-height: 345px;
+        }
+        .monthEndPage .workspace {
+          transform: none;
+          max-width: 100%;
+        }
+        .monthEndPage .halo {
+          width: 320px;
+          height: 320px;
+          right: 0;
+        }
+        .monthEndPage .orbit {
+          display: none;
+        }
+        .monthEndPage .ws-body {
+          grid-template-columns: 45px 1fr;
+          min-height: 300px;
+        }
+        .monthEndPage .sidebar {
+          padding: 16px 8px;
+        }
+        .monthEndPage .sideicon {
+          width: 25px;
+          height: 25px;
+        }
+        .monthEndPage .ws-main {
+          padding: 15px 11px;
+        }
+        .monthEndPage .ws-top strong {
+          font-size: 12px;
+        }
+        .monthEndPage .ws-kpis {
+          gap: 5px;
+        }
+        .monthEndPage .ws-kpi {
+          padding: 8px 6px;
+        }
+        .monthEndPage .ws-kpi b {
+          font-size: 15px;
+        }
+        .monthEndPage .ws-kpi label {
+          font-size: 8px;
+        }
+        .monthEndPage .ws-bottom {
+          gap: 6px;
+        }
+        .monthEndPage .progress-card, .monthEndPage .upcoming-card {
+          padding: 9px 8px;
+        }
+        .monthEndPage .ring {
+          width: 76px;
+          height: 76px;
+          margin: 13px auto;
+        }
+        .monthEndPage .ring div {
+          width: 54px;
+          height: 54px;
+        }
+        .monthEndPage .ring b {
+          font-size: 17px;
+        }
+        .monthEndPage .minirow {
+          font-size: 9px;
+        }
+        .monthEndPage .float-pill {
+          display: none;
+        }
+        .monthEndPage h2 {
+          font-size: 34px;
+        }
+        .monthEndPage .problem-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 9px;
+        }
+        .monthEndPage .problem {
+          padding: 18px 12px;
+          min-height: 230px;
+        }
+        .monthEndPage .problem h3 {
+          font-size: 15px;
+        }
+        .monthEndPage .problem p {
+          font-size: 11px;
+        }
+        .monthEndPage .iconpad {
+          margin-bottom: 17px;
+        }
+        .monthEndPage .bento {
+          grid-template-columns: 1fr;
+          grid-auto-rows: auto;
+        }
+        .monthEndPage .bentocard {
+          min-height: 235px;
+        }
+        .monthEndPage .bentocard.feature {
+          min-height: 345px;
+        }
+        .monthEndPage .step-tabs {
+          grid-template-columns: repeat(4, 1fr);
+          gap: 6px;
+        }
+        .monthEndPage .step-tab {
+          min-height: 76px;
+          font-size: 9px;
+        }
+        .monthEndPage .step-tab .num {
+          padding: 7px;
+        }
+        .monthEndPage .step-info {
+          padding: 29px;
+        }
+        .monthEndPage .step-info h3 {
+          font-size: 30px;
+        }
+        .monthEndPage .step-view {
+          padding: 28px;
+        }
+        .monthEndPage .control-feats {
+          gap: 10px;
+        }
+        .monthEndPage .dashmain {
+          padding: 15px 10px;
+        }
+        .monthEndPage .dashbar {
+          padding: 0 13px;
+        }
+        .monthEndPage .dashkpis {
+          grid-template-columns: 1fr 1fr;
+        }
+        .monthEndPage .dashkpi {
+          padding: 12px;
+        }
+        .monthEndPage .tasks-head, .monthEndPage .taskline {
+          grid-template-columns: 1.7fr 0.9fr 0.8fr;
+        }
+        .monthEndPage .tasks-head span:nth-child(3), .monthEndPage .taskline span:nth-child(3) {
+          display: none;
+        }
+        .monthEndPage .taskline {
+          gap: 5px;
+          padding: 12px 7px;
+          font-size: 10px;
+        }
+        .monthEndPage .tasks-head {
+          padding: 12px 7px;
+        }
+        .monthEndPage .filters {
+          gap: 4px;
+        }
+        .monthEndPage .filter {
+          padding: 7px;
+        }
+        .monthEndPage .metricrow {
+          gap: 24px;
+        }
+        .monthEndPage .metric big {
+          font-size: 42px;
+        }
+        .monthEndPage .days {
+          grid-template-columns: 1fr 1fr;
+        }
+        .monthEndPage .day {
+          min-height: 210px;
+        }
+        .monthEndPage .day-result {
+          display: block;
+        }
+        .monthEndPage .day-result small {
+          display: block;
+          margin-top: 10px;
+        }
+        .monthEndPage .footerlinks {
+          flex-wrap: wrap;
+        }
+        .monthEndPage .copyright {
+          flex-direction: column;
+        }
+        .monthEndPage .cta {
+          padding: 40px 27px;
+          margin-top: 70px;
+        }
+        .monthEndPage .cta h2 {
+          font-size: 29px;
+        }
+        .monthEndPage .cta .btn {
+          white-space: normal;
+          text-align: center;
+        }
+      }
+      .monthEndPage .logo, .monthEndPage .navlinks a, .monthEndPage .footerlinks a, .monthEndPage .arrow, .monthEndPage .problem, .monthEndPage .iconpad, .monthEndPage .sideicon, .monthEndPage .anatomy-points span, .monthEndPage .cycle, .monthEndPage .cycle-core, .monthEndPage .cycle-bubble, .monthEndPage .bentocard, .monthEndPage .step-tab .num, .monthEndPage .step-panel, .monthEndPage .flow-mini, .monthEndPage .workspace, .monthEndPage .evidence, .monthEndPage .ev-icon, .monthEndPage .control-feats div, .monthEndPage .dash, .monthEndPage .dashnav span, .monthEndPage .ws-kpi, .monthEndPage .progress-card, .monthEndPage .upcoming-card, .monthEndPage .dashkpi, .monthEndPage .filter, .monthEndPage .taskline, .monthEndPage .minirow, .monthEndPage .metric, .monthEndPage .faq-q, .monthEndPage .faq-q span, .monthEndPage .expert-box, .monthEndPage .cta {
+        transition:
+          color 0.2s ease,
+          background-color 0.2s ease,
+          border-color 0.2s ease,
+          box-shadow 0.22s ease,
+          transform 0.22s ease,
+          translate 0.22s ease;
+      }
+      .monthEndPage .navlinks a {
+        position: relative;
+      }
+      .monthEndPage .navlinks a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -7px;
+        height: 2px;
+        border-radius: 2px;
+        background: linear-gradient(90deg, #05c6d7, #2674ec);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.2s ease;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .monthEndPage .logo:hover {
+          transform: scale(1.035);
+        }
+        .monthEndPage .navlinks a:hover::after {
+          transform: scaleX(1);
+        }
+        .monthEndPage .footerlinks a:hover {
+          transform: translateX(3px);
+        }
+        .monthEndPage .btn:hover .arrow {
+          transform: translateX(4px);
+        }
+        .monthEndPage .problem:hover, .monthEndPage .bentocard:hover, .monthEndPage .cycle:hover, .monthEndPage .cycle-bubble:hover, .monthEndPage .evidence:hover, .monthEndPage .dash:hover, .monthEndPage .expert-box:hover, .monthEndPage .cta:hover {
+          translate: 0 -5px;
+          box-shadow: 0 20px 46px rgba(16, 60, 101, 0.14);
+          border-color: #9bddea;
+        }
+        .monthEndPage .problem:hover .iconpad, .monthEndPage .bentocard:hover .iconpad, .monthEndPage .ev-item:hover .ev-icon {
+          transform: translateY(-2px) rotate(-4deg);
+        }
+        .monthEndPage .anatomy-points span:hover {
+          color: #087caa;
+          background: #e8f9fc;
+          border-color: #9cdeeb;
+          transform: translateY(-2px);
+        }
+        .monthEndPage .sideicon:not(.active):hover {
+          color: white;
+          background: #2e608d;
+          transform: scale(1.08);
+        }
+        .monthEndPage .cycle-core:hover {
+          transform: scale(1.04);
+        }
+        .monthEndPage .step-tab:not(.active):hover {
+          color: #0b315d;
+          background: #f1fbfd;
+          border-color: #8edbe8;
+          transform: translateY(-3px);
+          box-shadow: 0 9px 24px rgba(0, 157, 190, 0.12);
+        }
+        .monthEndPage .step-tab:hover .num {
+          border-color: #69cedf;
+        }
+        .monthEndPage .workspace:hover {
+          translate: 0 -5px;
+          box-shadow: 0 42px 86px rgba(32, 79, 121, 0.28);
+        }
+        .monthEndPage .flow-mini:hover {
+          background: #1b426e;
+          border-color: #4a84aa;
+          transform: translateX(3px);
+        }
+        .monthEndPage .control-feats div:hover {
+          border-color: #08bdd5;
+          transform: translateY(-3px);
+        }
+        .monthEndPage .dashnav span:not(.active):hover {
+          color: white;
+          background: #17416d;
+        }
+        .monthEndPage .ws-kpi:hover, .monthEndPage .progress-card:hover, .monthEndPage .upcoming-card:hover, .monthEndPage .dashkpi:hover {
+          border-color: #9bddea;
+          box-shadow: 0 9px 23px rgba(16, 90, 130, 0.1);
+          transform: translateY(-3px);
+        }
+        .monthEndPage .filter:not(.selected):hover {
+          color: #0b315d;
+          background: #dff6fa;
+          border-color: #b7e7ef;
+        }
+        .monthEndPage .taskline:hover {
+          background: #f5fbfd;
+        }
+        .monthEndPage .minirow:hover {
+          color: #0b315d;
+          transform: translateX(3px);
+        }
+        .monthEndPage .metric:hover {
+          border-color: #05b8d1;
+          transform: translateY(-4px);
+        }
+        .monthEndPage .faq-q:hover {
+          color: #057da4;
+          background: #f3fbfd;
+          border-radius: 8px;
+          padding-left: 12px;
+          padding-right: 12px;
+        }
+        .monthEndPage .faq-q:hover span {
+          transform: rotate(45deg);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .monthEndPage {
+          scroll-behavior: auto;
+        }
+        .monthEndPage *, .monthEndPage *:before, .monthEndPage *:after {
+          transition: none !important;
+        }
+        .monthEndPage *:hover {
+          transform: none !important;
+          translate: none !important;
+        }
+      }
+    
