@@ -1,0 +1,2836 @@
+
+        .amazonReconciliation {
+            --navy: #0e234b;
+            --deep: #071a3a;
+            --blue: #1678ed;
+            --cyan: #07bfdd;
+            --aqua: #36e5e4;
+            --muted: #607b9c;
+            --light: #eef8fc;
+            --line: #d8e8f3;
+            --white: #fff;
+            --radius: 23px;
+            --shadow: 0 20px 70px rgba(21, 72, 121, .1)
+        }
+
+        .amazonReconciliation * {
+            box-sizing: border-box
+        }
+
+        .amazonReconciliation {
+            scroll-behavior: smooth
+        }
+
+        .amazonReconciliation {
+            margin: 0;
+            color: var(--navy);
+            background: white;
+            font: 16px/1.55 'Arial', system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased
+        }
+
+        .amazonReconciliation button, .amazonReconciliation input {
+            font: inherit
+        }
+
+        .amazonReconciliation button {
+            cursor: pointer
+        }
+
+        .amazonReconciliation a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .amazonReconciliation svg {
+            width: 20px;
+            height: 20px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.75;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0
+        }
+
+        .amazonReconciliation h1, .amazonReconciliation h2, .amazonReconciliation h3, .amazonReconciliation p {
+            margin-top: 0
+        }
+
+        .amazonReconciliation h1, .amazonReconciliation h2, .amazonReconciliation h3 {
+            line-height: 1.08;
+            letter-spacing: -.055em
+        }
+
+        .amazonReconciliation h1 {
+            font-size: clamp(3.4rem, 4.65vw, 5.45rem);
+            font-weight: 700
+        }
+
+        .amazonReconciliation h2 {
+            font-size: clamp(2.55rem, 3.2vw, 4.15rem);
+            font-weight: 800
+        }
+
+        .amazonReconciliation h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: -.035em
+        }
+
+        .amazonReconciliation em {
+            font-style: normal;
+            color: #13b1d6
+        }
+
+        .amazonReconciliation small {
+            font-size: .76rem
+        }
+
+        .amazonReconciliation .shell {
+            width: min(1350px, calc(100% - 104px));
+            margin: 0 auto
+        }
+
+        .amazonReconciliation .section {
+            padding: 100px 0;
+            scroll-margin-top: 80px
+        }
+
+        .amazonReconciliation .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: .69rem;
+            color: #1479b8;
+            letter-spacing: .1em;
+            font-weight: 700;
+            margin-bottom: 24px;
+            line-height: 1.3
+        }
+
+        .amazonReconciliation .dash {
+            width: 27px;
+            height: 2px;
+            background: #09cae5;
+            display: inline-block;
+            flex-shrink: 0
+        }
+
+        .amazonReconciliation .section p:not(.eyebrow) {
+            color: var(--muted)
+        }
+
+        .amazonReconciliation .center-heading {
+            max-width: 800px;
+            margin: 0 auto 54px;
+            text-align: center
+        }
+
+        .amazonReconciliation .center-heading .eyebrow {
+            justify-content: center
+        }
+
+        .amazonReconciliation .center-heading h2 {
+            margin-bottom: 18px;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .center-heading p {
+            max-width: 620px;
+            margin: 0 auto
+        }
+
+        .amazonReconciliation .section-heading-rail, .amazonReconciliation .split-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 52px;
+            margin-bottom: 48px
+        }
+
+        .amazonReconciliation .section-heading-rail>div, .amazonReconciliation .split-head>div {
+            max-width: 750px
+        }
+
+        .amazonReconciliation .section-heading-rail>p, .amazonReconciliation .split-head>p {
+            max-width: 380px;
+            margin: 0 0 7px !important
+        }
+
+        .amazonReconciliation .section-heading-rail h2, .amazonReconciliation .split-head h2 {
+            margin-bottom: 0;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 17px 22px;
+            border-radius: 11px;
+            border: 1px solid transparent;
+            font-weight: 800;
+            font-size: .84rem;
+            line-height: 1.3;
+            transition: transform .2s, box-shadow .2s, background .2s
+        }
+
+        .amazonReconciliation .btn:hover {
+            transform: translateY(-3px)
+        }
+
+        .amazonReconciliation .btn svg {
+            width: 17px;
+            height: 17px
+        }
+
+        .amazonReconciliation .btn-primary {
+            color: #fff;
+            background: linear-gradient(110deg, #04c8d5, #1878ee);
+            box-shadow: 0 12px 32px rgba(10, 160, 225, .22)
+        }
+
+        .amazonReconciliation .btn-outline {
+            border-color: #bfdeef;
+            color: #12325b;
+            background: white
+        }
+
+        .amazonReconciliation .btn-outline:hover {
+            border-color: #2ab4e9
+        }
+
+        .amazonReconciliation .button-row {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap
+        }
+
+        .amazonReconciliation .text-link {
+            display: inline-flex;
+            gap: 10px;
+            align-items: center;
+            color: #1784c2;
+            font-weight: 700
+        }
+
+        .amazonReconciliation .text-link svg {
+            width: 16px
+        }
+
+        /* HEADER */
+        .amazonReconciliation .site-header {
+            height: 78px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, .96);
+            border-bottom: 1px solid #e9f1f7;
+            backdrop-filter: blur(18px)
+        }
+
+        .amazonReconciliation .nav-inner {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px
+        }
+
+        .amazonReconciliation .brand {
+            display: block;
+            width: 153px;
+            height: auto;
+            object-fit: contain
+        }
+
+        .amazonReconciliation .nav-inner nav {
+            display: flex;
+            align-items: center;
+            gap: 28px
+        }
+
+        .amazonReconciliation .nav-inner nav a {
+            font-size: .79rem;
+            font-weight: 700;
+            color: #425d7e;
+            transition: color .2s
+        }
+
+        .amazonReconciliation .nav-inner nav a:hover {
+            color: #09a5c9
+        }
+
+        .amazonReconciliation .nav-actions {
+            display: flex;
+            gap: 12px
+        }
+
+        .amazonReconciliation .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #0d2853;
+            color: white;
+            font-weight: 800;
+            padding: 11px 17px;
+            border-radius: 9px;
+            font-size: .79rem
+        }
+
+        .amazonReconciliation .nav-cta svg {
+            width: 15px;
+            height: 15px
+        }
+
+        .amazonReconciliation .menu-toggle {
+            display: none;
+            border: 0;
+            background: none;
+            padding: 8px
+        }
+
+        .amazonReconciliation .menu-toggle span {
+            display: block;
+            background: #102c57;
+            width: 24px;
+            height: 2px;
+            margin: 5px
+        }
+
+        /* HERO */
+        .amazonReconciliation .hero {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            min-height: clamp(650px, 51.3vw, 820px);
+            margin-top: 66px;
+            background: url("/assets/amazon-reconciliation-banner.png") center center / cover no-repeat #f8fcff
+        }
+
+        .amazonReconciliation .hero:before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(90deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, .08) 37%, transparent 62%);
+            pointer-events: none
+        }
+
+        .amazonReconciliation .hero:after {
+            content: none
+        }
+
+        .amazonReconciliation .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 48%) minmax(0, 52%);
+            align-items: center;
+            min-height: inherit;
+            position: relative;
+            z-index: 2;
+            gap: 0;
+            padding-top: 48px;
+            padding-bottom: 48px
+        }
+
+        .amazonReconciliation .hero-grid.shell {
+            width: min(1350px, calc(100% - 140px))
+        }
+
+        .amazonReconciliation .hero-copy {
+            position: relative;
+            z-index: 2;
+            max-width: 630px;
+            padding: 0 0 25px
+        }
+
+        .amazonReconciliation .hero-copy .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 17px;
+            margin-bottom: 25px;
+            border-radius: 999px;
+            background: #e4f6fd;
+            color: #12355f;
+            font-size: .83rem;
+            letter-spacing: -.015em;
+            text-transform: none
+        }
+
+        .amazonReconciliation .hero-copy .eyebrow:before {
+            content: "a";
+            width: 20px;
+            height: 20px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            background: #fff;
+            border-radius: 50%;
+            color: #102649;
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1
+        }
+
+        .amazonReconciliation .hero-copy h1 {
+            max-width: 630px;
+            margin-bottom: 23px;
+            font-size: clamp(2.85rem, 3.8vw, 3.30rem);
+            line-height: 1.06;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .hero-copy h1 em {
+            color: #159ee0
+        }
+
+        .amazonReconciliation .hero-lede {
+            max-width: 555px;
+            color: #58708e;
+            line-height: 1.65;
+            font-size: 1.02rem;
+            margin-bottom: 35px
+        }
+
+        .amazonReconciliation .trust-inline {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 29px
+        }
+
+        .amazonReconciliation .trust-inline span {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: .72rem;
+            color: #233e63;
+            font-weight: 700
+        }
+
+        .amazonReconciliation .trust-inline svg {
+            width: 16px;
+            height: 16px;
+            color: #02b4ca
+        }
+
+        .amazonReconciliation .hero-art {
+            height: 525px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-left: 28px
+        }
+
+        .amazonReconciliation .art-orbit {
+            position: absolute;
+            border: 1px solid rgba(0, 196, 236, .23);
+            border-radius: 50%;
+            width: 560px;
+            height: 450px;
+            transform: rotate(-22deg);
+            left: 50px;
+            top: 30px
+        }
+
+        .amazonReconciliation .orbit-two {
+            width: 440px;
+            height: 350px;
+            left: 110px;
+            top: 85px;
+            opacity: .65
+        }
+
+        .amazonReconciliation .hero-art-label {
+            position: absolute;
+            top: 16px;
+            right: 30px;
+            letter-spacing: .12em;
+            color: #4b80a7;
+            font-weight: 800;
+            font-size: .58rem;
+            display: flex;
+            gap: 8px;
+            align-items: center
+        }
+
+        .amazonReconciliation .hero-art-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #06cfcf;
+            box-shadow: 0 0 0 5px #c9f7f7
+        }
+
+        .amazonReconciliation .waterfall {
+            position: relative;
+            width: 580px;
+            background: linear-gradient(153deg, #0c3362, #081e43 72%);
+            border: 1px solid #377caa;
+            border-radius: 26px;
+            box-shadow: 0 35px 80px rgba(10, 49, 103, .25), inset 0 1px 0 rgba(255, 255, 255, .12);
+            color: #fff;
+            padding: 28px 30px 21px;
+            transform: rotate(-3deg);
+            overflow: hidden
+        }
+
+        .amazonReconciliation .waterfall:after {
+            content: '';
+            position: absolute;
+            inset: auto -50px -130px 20%;
+            height: 240px;
+            background: radial-gradient(circle, #009bd866, transparent 65%);
+            pointer-events: none
+        }
+
+        .amazonReconciliation .waterfall-top {
+            display: flex;
+            justify-content: space-between;
+            color: #8aaccb;
+            font-size: .62rem;
+            letter-spacing: .1em;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .wf-period {
+            color: #3ae7e5
+        }
+
+        .amazonReconciliation .waterfall-title {
+            font-size: 1.28rem;
+            letter-spacing: -.03em;
+            margin: 15px 0 25px
+        }
+
+        .amazonReconciliation .waterfall-title strong {
+            color: #4ee5eb
+        }
+
+        .amazonReconciliation .wf-levels {
+            background: #fff;
+            border-radius: 18px;
+            color: #112f5c;
+            padding: 18px 21px
+        }
+
+        .amazonReconciliation .wf-level {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: .81rem;
+            font-weight: 700;
+            padding: 3px 0 12px
+        }
+
+        .amazonReconciliation .wf-level b {
+            font-size: 1.55rem;
+            letter-spacing: -.04em
+        }
+
+        .amazonReconciliation .wf-line {
+            height: 7px;
+            position: absolute
+        }
+
+        .amazonReconciliation .wf-level.positive b {
+            color: #1469ce
+        }
+
+        .amazonReconciliation .wf-level.payout {
+            background: #dff9fa;
+            border-radius: 11px;
+            padding: 10px 12px;
+            margin-top: 10px;
+            color: #047b96
+        }
+
+        .amazonReconciliation .wf-level.payout b {
+            color: #047c9c
+        }
+
+        .amazonReconciliation .wf-deduction {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 8px 0;
+            color: #57708e;
+            font-size: .77rem
+        }
+
+        .amazonReconciliation .wf-deduction b {
+            margin-left: auto;
+            color: #cf6471;
+            font-size: .85rem
+        }
+
+        .amazonReconciliation .mini-square {
+            width: 8px;
+            height: 8px;
+            border-radius: 3px;
+            background: #34c6df
+        }
+
+        .amazonReconciliation .mini-square.coral {
+            background: #ff8988
+        }
+
+        .amazonReconciliation .mini-square.violet {
+            background: #9879f8
+        }
+
+        .amazonReconciliation .wf-foot {
+            display: flex;
+            justify-content: space-between;
+            margin: 17px 2px 0;
+            font-size: .65rem;
+            color: #b6ddf2
+        }
+
+        .amazonReconciliation .wf-foot span {
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .amazonReconciliation .wf-foot svg {
+            width: 13px;
+            height: 13px
+        }
+
+        .amazonReconciliation .pulse {
+            width: 7px;
+            height: 7px;
+            background: #4be6d9;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px #38e8d42c
+        }
+
+        .amazonReconciliation .float-note {
+            position: absolute;
+            background: rgba(255, 255, 255, .98);
+            border: 1px solid #d5e8f5;
+            box-shadow: 0 16px 38px #104b8729;
+            border-radius: 14px;
+            padding: 11px 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 2;
+            transform: rotate(4deg)
+        }
+
+        .amazonReconciliation .float-note small {
+            display: block;
+            font-size: .64rem;
+            color: #6e88a0
+        }
+
+        .amazonReconciliation .float-note strong {
+            font-size: .84rem;
+            white-space: nowrap
+        }
+
+        .amazonReconciliation .note-icon {
+            width: 37px;
+            height: 37px;
+            background: #dcf9ff;
+            color: #09accd;
+            border-radius: 9px;
+            display: grid;
+            place-items: center
+        }
+
+        .amazonReconciliation .note-icon svg {
+            width: 19px
+        }
+
+        .amazonReconciliation .note-icon.warm {
+            background: #fff4e7;
+            color: #fb8a3b
+        }
+
+        .amazonReconciliation .float-note.note-top {
+            top: 46px;
+            left: 21px
+        }
+
+        .amazonReconciliation .float-note.note-bottom {
+            bottom: 18px;
+            right: -8px;
+            transform: rotate(3deg)
+        }
+
+        .amazonReconciliation .orange {
+            color: #fb884c
+        }
+
+        .amazonReconciliation .hero-bottom {
+            position: relative;
+            z-index: 3;
+            border-top: 1px solid #d9edf6;
+            height: 67px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 35px;
+            color: #7492aa;
+            font-size: .68rem;
+            font-weight: 800;
+            letter-spacing: .12em
+        }
+
+        .amazonReconciliation .hero-bottom i {
+            width: 5px;
+            height: 5px;
+            background: #11bdd4;
+            border-radius: 50%
+        }
+
+        /* CHALLENGES */
+        .amazonReconciliation .challenges {
+            background: white
+        }
+
+        .amazonReconciliation .challenges .split-head h2 {
+            max-width: 740px;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .challenge-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 33fr) minmax(0, 67fr);
+            gap: 32px;
+            align-items: center
+        }
+
+        .amazonReconciliation .challenge-center {
+            height: 420px;
+            position: relative;
+            display: grid;
+            place-items: center
+        }
+
+        .amazonReconciliation .rings {
+            position: relative;
+            width: 310px;
+            height: 310px;
+            display: grid;
+            place-items: center
+        }
+
+        .amazonReconciliation .r {
+            position: absolute;
+            border: 1px solid #c7eaf4;
+            border-radius: 50%;
+            inset: 0
+        }
+
+        .amazonReconciliation .r2 {
+            inset: 32px
+        }
+
+        .amazonReconciliation .r3 {
+            inset: 68px
+        }
+
+        .amazonReconciliation .r:before {
+            content: '';
+            width: 14px;
+            height: 14px;
+            position: absolute;
+            background: #19cde3;
+            border: 4px solid #fff;
+            box-shadow: 0 0 0 1px #cceef4;
+            border-radius: 50%;
+            top: 40px;
+            right: 28px
+        }
+
+        .amazonReconciliation .r2:before {
+            top: auto;
+            bottom: 32px;
+            right: 22px;
+            background: #448fff
+        }
+
+        .amazonReconciliation .r3:before {
+            top: 15px;
+            right: 7px;
+            background: #8276ed
+        }
+
+        .amazonReconciliation .center-glyph {
+            width: 122px;
+            height: 122px;
+            background: linear-gradient(135deg, #10c6dc, #0669e5);
+            border-radius: 29px;
+            display: grid;
+            place-items: center;
+            box-shadow: 0 20px 40px #1c85df40;
+            transform: rotate(-9deg)
+        }
+
+        .amazonReconciliation .center-glyph svg {
+            color: white;
+            width: 62px;
+            height: 62px;
+            stroke-width: 1.2
+        }
+
+        .amazonReconciliation .ring-caption {
+            position: absolute;
+            bottom: 28px;
+            font-size: .62rem;
+            font-weight: 800;
+            letter-spacing: .16em;
+            color: #6b95ae
+        }
+
+        .amazonReconciliation .challenge-tiles {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px
+        }
+
+        .amazonReconciliation .challenge-tile {
+            padding: 26px 28px 24px;
+            border: 1px solid #deecf5;
+            border-radius: 23px;
+            background: linear-gradient(140deg, #fff, #f5fbfe);
+            min-height: 220px;
+            box-shadow: 0 14px 38px #183d6410;
+            position: relative
+        }
+
+        .amazonReconciliation .challenge-tile:nth-child(2) {
+            transform: translateY(25px)
+        }
+
+        .amazonReconciliation .challenge-tile:nth-child(4) {
+            transform: translateY(25px)
+        }
+
+        .amazonReconciliation .tile-num {
+            position: absolute;
+            right: 24px;
+            top: 24px;
+            color: #aac7d8;
+            font-size: .67rem;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .tile-symbol {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            font-size: 1.45rem;
+            font-weight: 800;
+            display: grid;
+            place-items: center;
+            margin-bottom: 17px
+        }
+
+        .amazonReconciliation .tile-symbol.blue {
+            background: #d9f5fd;
+            color: #048fc8
+        }
+
+        .amazonReconciliation .tile-symbol.green {
+            background: #d9f9ee;
+            color: #10b98d
+        }
+
+        .amazonReconciliation .tile-symbol.violet {
+            background: #eeeaff;
+            color: #7567e5
+        }
+
+        .amazonReconciliation .tile-symbol.orange {
+            background: #fff0e4;
+            color: #f38c4f
+        }
+
+        .amazonReconciliation .challenge-tile h3 {
+            margin: 0 0 9px
+        }
+
+        .amazonReconciliation .challenge-tile p {
+            font-size: .84rem;
+            margin: 0;
+            color: #71839d !important;
+            line-height: 1.55
+        }
+
+        /* STAGES */
+        .amazonReconciliation .date-section {
+            background: radial-gradient(circle at 92% 18%, #103d72, #081d40 45%, #061831 100%);
+            position: relative;
+            overflow: hidden
+        }
+
+        .amazonReconciliation .date-section:after {
+            content: '';
+            width: 600px;
+            height: 600px;
+            border: 1px solid #1d5a82;
+            position: absolute;
+            right: -220px;
+            bottom: -350px;
+            border-radius: 50%;
+            pointer-events: none
+        }
+
+        .amazonReconciliation .date-section .dark-heading {
+            position: relative;
+            z-index: 2
+        }
+
+        .amazonReconciliation .date-section h2, .amazonReconciliation .date-section h3 {
+            color: white;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .date-section p {
+            color: #b4cbe1 !important
+        }
+
+        .amazonReconciliation .date-section .eyebrow {
+            color: #65cce0
+        }
+
+        .amazonReconciliation .date-switch {
+            display: flex;
+            gap: 9px;
+            justify-content: center;
+            margin: 55px auto 20px;
+            position: relative;
+            z-index: 2
+        }
+
+        .amazonReconciliation .date-tab {
+            border: 1px solid #285378;
+            padding: 13px 24px;
+            border-radius: 100px;
+            background: #153760;
+            color: #b7d1e5;
+            font-size: .79rem;
+            font-weight: 700
+        }
+
+        .amazonReconciliation .date-tab.active {
+            color: #052a48;
+            background: #62e4e6;
+            border-color: #62e4e6
+        }
+
+        .amazonReconciliation .date-explainer {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 48% 52%;
+            align-items: center;
+            background: linear-gradient(120deg, #10315c, #09254a);
+            border: 1px solid #2b5479;
+            max-width: 990px;
+            margin: 0 auto;
+            border-radius: 23px;
+            overflow: hidden;
+            min-height: 317px
+        }
+
+        .amazonReconciliation .date-visual {
+            min-height: 315px;
+            padding: 30px;
+            background: radial-gradient(circle at 30% 40%, #174d7f, #0b2b54);
+            display: grid;
+            place-content: center
+        }
+
+        .amazonReconciliation .stage-kicker {
+            text-align: center;
+            letter-spacing: .15em;
+            color: #72d8ec;
+            font-size: .62rem;
+            font-weight: 800;
+            margin-bottom: 15px
+        }
+
+        .amazonReconciliation .calendar-graphic {
+            background: white;
+            border-radius: 17px;
+            transform: rotate(-4deg);
+            box-shadow: 0 18px 45px #06162999;
+            padding: 24px;
+            min-width: 300px
+        }
+
+        .amazonReconciliation .calendar-top {
+            color: #25486c;
+            font-size: .73rem;
+            font-weight: 800;
+            display: flex;
+            justify-content: space-between
+        }
+
+        .amazonReconciliation .calendar-top svg {
+            width: 17px;
+            color: #0dbed6
+        }
+
+        .amazonReconciliation .calendar-row {
+            display: flex;
+            gap: 7px;
+            margin: 25px 0 10px
+        }
+
+        .amazonReconciliation .calendar-row span {
+            flex: 1;
+            padding: 11px 0;
+            text-align: center;
+            background: #f1f7fa;
+            color: #57718e;
+            border-radius: 8px;
+            font-size: .74rem;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .calendar-row .highlight {
+            background: #1bc5db;
+            color: white;
+            box-shadow: 0 7px 14px #0bcce143
+        }
+
+        .amazonReconciliation .calendar-caption {
+            font-size: .73rem;
+            color: #6782a0;
+            text-align: center
+        }
+
+        .amazonReconciliation .date-text {
+            padding: 40px 52px
+        }
+
+        .amazonReconciliation .stage-number {
+            color: #39e2e5;
+            font-size: .72rem;
+            font-weight: 800;
+            letter-spacing: .17em
+        }
+
+        .amazonReconciliation .date-text h3 {
+            font-size: 2rem;
+            margin: 17px 0
+        }
+
+        .amazonReconciliation .date-text p {
+            line-height: 1.75;
+            font-size: .91rem
+        }
+
+        .amazonReconciliation .definition-chip {
+            display: flex;
+            gap: 11px;
+            border-radius: 11px;
+            background: #173d68;
+            color: #bed4e3;
+            font-size: .74rem;
+            padding: 13px;
+            margin-top: 22px
+        }
+
+        .amazonReconciliation .definition-chip svg {
+            width: 17px;
+            color: #51e5ed
+        }
+
+        .amazonReconciliation .fine-note {
+            text-align: center;
+            font-size: .71rem;
+            margin: 24px 0 0 !important
+        }
+
+        /* TRANSACTIONS */
+        .amazonReconciliation .transaction-section {
+            background: #fff
+        }
+
+        .amazonReconciliation .type-pills {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 28px
+        }
+
+        .amazonReconciliation .type-pill {
+            padding: 11px 18px;
+            background: #f3f9fc;
+            border: 1px solid #dcebf3;
+            border-radius: 50px;
+            color: #4e6e8c;
+            font-weight: 700;
+            font-size: .79rem
+        }
+
+        .amazonReconciliation .type-pill.active {
+            background: #08305b;
+            color: white;
+            border-color: #08305b
+        }
+
+        .amazonReconciliation .transaction-stage {
+            background: linear-gradient(120deg, #f0faff, #e5f7fc 50%, #fafefe);
+            border-radius: 28px;
+            display: grid;
+            grid-template-columns: 32% 1fr 21%;
+            align-items: center;
+            gap: 40px;
+            padding: 47px 54px;
+            min-height: 280px;
+            border: 1px solid #d5eff7
+        }
+
+        .amazonReconciliation .tx-illustration {
+            height: 210px;
+            position: relative;
+            display: grid;
+            place-items: center
+        }
+
+        .amazonReconciliation .tx-glyph {
+            display: grid;
+            place-items: center;
+            width: 136px;
+            height: 136px;
+            border-radius: 27px;
+            background: linear-gradient(145deg, #06d2d6, #1377e6);
+            color: white;
+            font-size: 5.7rem;
+            font-weight: 600;
+            line-height: 1;
+            box-shadow: 0 20px 40px #139ade44
+        }
+
+        .amazonReconciliation .tx-graph {
+            display: flex;
+            gap: 6px;
+            align-items: end;
+            position: absolute;
+            right: 0;
+            bottom: 0
+        }
+
+        .amazonReconciliation .tx-graph span {
+            width: 15px;
+            background: linear-gradient(#44e2e6, #2682e8);
+            border-radius: 5px 5px 0 0
+        }
+
+        .amazonReconciliation .tx-graph span:nth-child(1) {
+            height: 30px
+        }
+
+        .amazonReconciliation .tx-graph span:nth-child(2) {
+            height: 52px
+        }
+
+        .amazonReconciliation .tx-graph span:nth-child(3) {
+            height: 41px
+        }
+
+        .amazonReconciliation .tx-graph span:nth-child(4) {
+            height: 77px
+        }
+
+        .amazonReconciliation .tx-graph span:nth-child(5) {
+            height: 105px
+        }
+
+        .amazonReconciliation .tx-text small {
+            color: #1784ac;
+            font-weight: 800;
+            letter-spacing: .15em
+        }
+
+        .amazonReconciliation .tx-text h3 {
+            font-size: 2rem;
+            margin: 12px 0
+        }
+
+        .amazonReconciliation .tx-text p {
+            line-height: 1.7
+        }
+
+        .amazonReconciliation .tx-review {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            color: #1c8da8;
+            font-weight: 700;
+            font-size: .76rem;
+            margin-top: 25px
+        }
+
+        .amazonReconciliation .tx-review svg {
+            width: 15px
+        }
+
+        .amazonReconciliation .tx-mini {
+            padding: 23px 18px;
+            background: white;
+            border: 1px solid #d9edf6;
+            border-radius: 15px;
+            box-shadow: 0 12px 30px #33637c0e
+        }
+
+        .amazonReconciliation .tx-mini small {
+            display: block;
+            font-size: .59rem;
+            font-weight: 800;
+            letter-spacing: .1em;
+            color: #91a5b8
+        }
+
+        .amazonReconciliation .tx-mini strong {
+            display: block;
+            font-size: 1.66rem;
+            letter-spacing: -.05em;
+            color: #1478bf;
+            margin: 13px 0 5px
+        }
+
+        .amazonReconciliation .tx-mini span {
+            color: #6b8197;
+            font-size: .72rem
+        }
+
+        /* PROCESS */
+        .amazonReconciliation .workflow-section {
+            background: #f2f9fc
+        }
+
+        .amazonReconciliation .process-line {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 13px;
+            position: relative;
+            margin: 85px 0 32px
+        }
+
+        .amazonReconciliation .process-line:before {
+            content: '';
+            position: absolute;
+            top: 38px;
+            left: 8%;
+            width: 84%;
+            height: 2px;
+            background: repeating-linear-gradient(90deg, #b7e3f0 0 7px, transparent 7px 14px)
+        }
+
+        .amazonReconciliation .process-node {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            position: relative;
+            background: transparent;
+            border: 0;
+            text-align: center;
+            padding: 0 6px;
+            color: #6a839e
+        }
+
+        .amazonReconciliation .process-node i {
+            width: 78px;
+            height: 78px;
+            display: grid;
+            place-items: center;
+            background: white;
+            border: 1px solid #c6e4f1;
+            border-radius: 50%;
+            font-style: normal;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #169ed3;
+            box-shadow: 0 10px 25px #1b8dcb14;
+            transition: background .2s, transform .2s
+        }
+
+        .amazonReconciliation .process-node.active i {
+            background: linear-gradient(145deg, #08d4d9, #117ce8);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 18px 32px #118cdf44;
+            transform: translateY(-5px)
+        }
+
+        .amazonReconciliation .process-node strong {
+            margin-top: 16px;
+            color: #0f2d52;
+            font-size: 1rem
+        }
+
+        .amazonReconciliation .process-node span {
+            font-size: .82rem
+        }
+
+        .amazonReconciliation .workflow-detail {
+            background: white;
+            border: 1px solid #ddeef7;
+            box-shadow: 0 16px 50px #1859820e;
+            border-radius: 22px;
+            padding: 30px 38px;
+            display: grid;
+            grid-template-columns: 110px 1fr 210px;
+            gap: 30px;
+            align-items: center
+        }
+
+        .amazonReconciliation .workflow-number {
+            font-size: 5.2rem;
+            color: #d7f2f7;
+            font-weight: 700;
+            line-height: 1;
+            letter-spacing: -.09em
+        }
+
+        .amazonReconciliation .workflow-detail small {
+            font-size: .68rem;
+            color: #1595ba;
+            letter-spacing: .16em;
+            font-weight: 700
+        }
+
+        .amazonReconciliation .workflow-detail h3 {
+            font-size: 1.46rem;
+            margin: 6px 0 9px
+        }
+
+        .amazonReconciliation .workflow-detail p {
+            font-size: .84rem;
+            margin: 0;
+            max-width: 560px
+        }
+
+        .amazonReconciliation .workflow-stamp {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            color: #268bb2;
+            font-size: .78rem;
+            line-height: 1.4;
+            background: #eaf9fd;
+            padding: 15px;
+            border-radius: 12px
+        }
+
+        .amazonReconciliation .workflow-stamp svg {
+            width: 28px;
+            height: 28px
+        }
+
+        /* EXCEPTIONS */
+        .amazonReconciliation .exception-section {
+            background: #fff
+        }
+
+        .amazonReconciliation .exception-console {
+            border: 1px solid #dcecf5;
+            border-radius: 25px;
+            box-shadow: 0 22px 60px rgba(35, 90, 140, .11);
+            overflow: hidden;
+            background: #fff
+        }
+
+        .amazonReconciliation .console-toolbar {
+            background: #0b2a54;
+            color: white;
+            padding: 23px 29px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: center
+        }
+
+        .amazonReconciliation .console-mark {
+            display: flex;
+            gap: 12px;
+            align-items: center
+        }
+
+        .amazonReconciliation .console-mark strong {
+            font-size: .87rem
+        }
+
+        .amazonReconciliation .console-mark small {
+            font-size: .69rem;
+            color: #8caecc
+        }
+
+        .amazonReconciliation .small-dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 50%;
+            background: #18dcd0;
+            box-shadow: 0 0 0 5px #18dcd01f
+        }
+
+        .amazonReconciliation .console-count {
+            font-size: .75rem;
+            color: #b2c9de
+        }
+
+        .amazonReconciliation .console-count b {
+            color: #48e5e6;
+            font-size: 1rem
+        }
+
+        .amazonReconciliation .exception-filters {
+            display: flex;
+            gap: 10px;
+            padding: 22px 28px;
+            border-bottom: 1px solid #e7eff5;
+            flex-wrap: wrap
+        }
+
+        .amazonReconciliation .filter {
+            border: 1px solid #dfecf3;
+            color: #557692;
+            padding: 8px 16px;
+            border-radius: 100px;
+            background: #f6fafc;
+            font-size: .84rem;
+            font-weight: 700
+        }
+
+        .amazonReconciliation .filter.active {
+            background: #0b81bf;
+            color: white;
+            border-color: #0b81bf
+        }
+
+        .amazonReconciliation .issue-table-wrap {
+            overflow-x: auto
+        }
+
+        .amazonReconciliation .issue-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 660px
+        }
+
+        .amazonReconciliation .issue-table th {
+            font-size: .65rem;
+            letter-spacing: .12em;
+            color: #90a6b9;
+            text-align: left;
+            padding: 16px 30px;
+            background: #f8fcfe
+        }
+
+        .amazonReconciliation .issue-table td {
+            padding: 17px 30px;
+            border-top: 1px solid #edf3f7;
+            font-size: .8rem;
+            color: #456987
+        }
+
+        .amazonReconciliation .issue-table td:first-child {
+            font-weight: 800;
+            color: #173657
+        }
+
+        .amazonReconciliation .issue-table td:nth-child(3) {
+            font-weight: 800;
+            color: #d9774f
+        }
+
+        .amazonReconciliation .pill-status {
+            display: inline-block;
+            padding: 5px 11px;
+            background: #fff2e8;
+            color: #b67738;
+            border-radius: 30px;
+            font-size: .64rem;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .view-issue {
+            border: 0;
+            background: #e5f8fd;
+            color: #078db8;
+            border-radius: 8px;
+            font-weight: 800;
+            padding: 7px 12px;
+            font-size: .7rem
+        }
+
+        .amazonReconciliation .console-foot {
+            padding: 18px 28px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #6d88a0;
+            font-size: .7rem;
+            background: #f2f9fc;
+            flex-wrap: wrap
+        }
+
+        .amazonReconciliation .console-foot svg {
+            width: 16px;
+            color: #06a9b9
+        }
+
+        .amazonReconciliation .console-foot>span {
+            color: #0c6f9a;
+            font-weight: 800
+        }
+
+        /* REPORT */
+        .amazonReconciliation .report-section {
+            background: linear-gradient(180deg, #eaf7fc, #fff)
+        }
+
+        .amazonReconciliation .report-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 31fr) minmax(0, 69fr);
+            gap: 25px;
+            align-items: start
+        }
+
+        .amazonReconciliation .report-controls {
+            padding: 30px 32px;
+            border: 1px solid #d5e9f4;
+            border-radius: 22px;
+            background: white;
+            box-shadow: 0 10px 32px #14547e0b
+        }
+
+        .amazonReconciliation .report-controls-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 28px
+        }
+
+        .amazonReconciliation .report-controls-heading h3 {
+            margin: 0
+        }
+
+        .amazonReconciliation .report-controls-heading span {
+            font-size: .68rem;
+            color: #7aa2b9
+        }
+
+        .amazonReconciliation .report-controls label {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: .75rem;
+            color: #5e7791;
+            font-weight: 700;
+            margin-top: 23px
+        }
+
+        .amazonReconciliation .report-controls label strong {
+            color: #0a3160
+        }
+
+        .amazonReconciliation .report-controls input {
+            width: 100%;
+            margin: 12px 0;
+            accent-color: #09bddd
+        }
+
+        .amazonReconciliation .reset-btn {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 24px;
+            background: transparent;
+            color: #0d8eac;
+            border: 0;
+            font-size: .75rem;
+            font-weight: 800;
+            padding: 0
+        }
+
+        .amazonReconciliation .reset-btn svg {
+            width: 15px
+        }
+
+        .amazonReconciliation .report-controls-note {
+            background: #effaff;
+            border-radius: 12px;
+            padding: 14px;
+            margin-top: 30px;
+            color: #6d8499;
+            font-size: .7rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px
+        }
+
+        .amazonReconciliation .report-controls-note svg {
+            width: 17px;
+            color: #159dbd
+        }
+
+        .amazonReconciliation .report-paper {
+            background: white;
+            border: 1px solid #d5e7f0;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 24px 65px #14547e1c
+        }
+
+        .amazonReconciliation .paper-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 26px 33px;
+            border-bottom: 1px solid #edf3f7
+        }
+
+        .amazonReconciliation .paper-top small {
+            font-size: .63rem;
+            font-weight: 800;
+            letter-spacing: .15em;
+            color: #1c97ba
+        }
+
+        .amazonReconciliation .paper-top h3 {
+            font-size: 1.5rem;
+            margin: 4px 0 0
+        }
+
+        .amazonReconciliation .paper-tag {
+            background: #e9faff;
+            color: #069cb6;
+            font-weight: 800;
+            font-size: .64rem;
+            padding: 8px 10px;
+            border-radius: 7px
+        }
+
+        .amazonReconciliation .paper-summary {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            padding: 25px 33px
+        }
+
+        .amazonReconciliation .paper-summary>div {
+            background: #f1fafe;
+            padding: 18px;
+            border-radius: 13px
+        }
+
+        .amazonReconciliation .paper-summary>div:nth-child(2) {
+            background: #e8faf5
+        }
+
+        .amazonReconciliation .paper-summary>div:nth-child(3) {
+            background: #fff7f1
+        }
+
+        .amazonReconciliation .paper-summary span {
+            color: #7292ab;
+            font-size: .73rem;
+            display: block
+        }
+
+        .amazonReconciliation .paper-summary strong {
+            font-size: 1.5rem;
+            display: block;
+            letter-spacing: -.06em
+        }
+
+        .amazonReconciliation .recon-list {
+            padding: 4px 33px 22px
+        }
+
+        .amazonReconciliation .recon-list>div {
+            display: flex;
+            justify-content: space-between;
+            padding: 11px 0;
+            border-bottom: 1px solid #e8f0f6;
+            font-size: .79rem;
+            color: #647e99
+        }
+
+        .amazonReconciliation .recon-list b {
+            color: #173759
+        }
+
+        .amazonReconciliation .recon-list .recon-total {
+            font-weight: 800;
+            border: none;
+            font-size: .92rem;
+            color: #0d2e56
+        }
+
+        .amazonReconciliation .recon-list .recon-total b {
+            color: #058da7
+        }
+
+        .amazonReconciliation .variance-strip {
+            margin: 0 33px 22px;
+            border-radius: 11px;
+            background: #fff4ea;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 20px
+        }
+
+        .amazonReconciliation .variance-strip small {
+            display: block;
+            color: #b98a63;
+            font-size: .57rem;
+            font-weight: 800;
+            letter-spacing: .1em
+        }
+
+        .amazonReconciliation .variance-strip strong {
+            font-size: 1.4rem;
+            color: #d87636
+        }
+
+        .amazonReconciliation .variance-status {
+            color: #ad713e;
+            font-size: .74rem;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .paper-footer {
+            padding: 16px 33px;
+            background: #f4fafe;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            color: #7d95a9;
+            font-size: .64rem
+        }
+
+        .amazonReconciliation .paper-footer button {
+            background: none;
+            border: 0;
+            color: #147fa5;
+            font-weight: 800;
+            font-size: .7rem;
+            display: flex;
+            gap: 6px;
+            align-items: center
+        }
+
+        .amazonReconciliation .paper-footer svg {
+            width: 15px
+        }
+
+        /* EXPERTISE */
+        .amazonReconciliation .expertise-section {
+            background: #fff
+        }
+
+        .amazonReconciliation .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px
+        }
+
+        .amazonReconciliation .expertise-grid article {
+            padding: 35px 32px;
+            border-radius: 24px;
+            border: 1px solid #d9ebf4;
+            min-height: 285px;
+            position: relative
+        }
+
+        .amazonReconciliation .expertise-grid article:nth-child(1) {
+            background: #eff9fd
+        }
+
+        .amazonReconciliation .expertise-grid article:nth-child(2) {
+            background: #f5f4ff
+        }
+
+        .amazonReconciliation .expertise-grid article:nth-child(3) {
+            background: #f1fbf6
+        }
+
+        .amazonReconciliation .expertise-icon {
+            height: 58px;
+            width: 58px;
+            display: grid;
+            place-items: center;
+            background: white;
+            border-radius: 16px;
+            color: #129cc8;
+            margin-bottom: 23px;
+            box-shadow: 0 9px 23px #176c9d19
+        }
+
+        .amazonReconciliation .expertise-icon svg {
+            width: 29px;
+            height: 29px
+        }
+
+        .amazonReconciliation .expertise-grid article>span {
+            display: block;
+            color: #8aa9bc;
+            font-size: .69rem;
+            font-weight: 700;
+            letter-spacing: .12em
+        }
+
+        .amazonReconciliation .expertise-grid h3 {
+            margin: 10px 0
+        }
+
+        .amazonReconciliation .expertise-grid p {
+            font-size: .83rem;
+            line-height: 1.75
+        }
+
+        .amazonReconciliation .timing-note {
+            display: grid;
+            grid-template-columns: 62px 1fr 165px;
+            gap: 22px;
+            align-items: center;
+            border: 1px solid #dbeef6;
+            background: #f7fcfe;
+            border-radius: 20px;
+            margin-top: 30px;
+            padding: 25px 28px
+        }
+
+        .amazonReconciliation .timing-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 13px;
+            display: grid;
+            place-items: center;
+            background: #ddf8fe;
+            color: #098dae
+        }
+
+        .amazonReconciliation .timing-icon svg {
+            width: 24px;
+            height: 24px
+        }
+
+        .amazonReconciliation .timing-note h3 {
+            font-size: 1rem;
+            letter-spacing: -.03em;
+            margin: 0 0 7px;
+            font-weight: 800;
+        }
+
+        .amazonReconciliation .timing-note p {
+            font-size: .77rem;
+            margin: 0
+        }
+
+        .amazonReconciliation .timing-note>a {
+            font-size: .77rem;
+            font-weight: 700;
+            color: #0b92bd
+        }
+
+        /* SCENARIO */
+        .amazonReconciliation .scenario-section {
+            background: #edf8fc
+        }
+
+        .amazonReconciliation .scenario-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+            align-items: center;
+            gap: 55px
+        }
+
+        .amazonReconciliation .scenario-grid h2 {
+            margin: 0 0 26px
+        }
+
+        .amazonReconciliation .scenario-grid>div:first-child>p:not(.eyebrow) {
+            line-height: 1.8;
+            max-width: 500px
+        }
+
+        .amazonReconciliation .scenario-disclaimer {
+            display: flex;
+            gap: 12px;
+            border-top: 1px solid #d2e4ed;
+            padding-top: 23px;
+            font-size: .74rem;
+            color: #5e819a;
+            margin-top: 25px
+        }
+
+        .amazonReconciliation .scenario-disclaimer svg {
+            width: 18px;
+            color: #139eb9
+        }
+
+        .amazonReconciliation .scenario-visual {
+            background: linear-gradient(145deg, #09264f, #0e3e75);
+            padding: 30px;
+            border-radius: 24px;
+            color: #fff;
+            box-shadow: 0 24px 70px #0c4c7940;
+            position: relative
+        }
+
+        .amazonReconciliation .scenario-ribbon {
+            color: #70dde7;
+            font-size: .64rem;
+            font-weight: 700;
+            letter-spacing: .15em
+        }
+
+        .amazonReconciliation .scenario-rows {
+            margin: 25px 0;
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px 25px
+        }
+
+        .amazonReconciliation .scenario-rows>div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #e6eff6;
+            font-size: .88rem;
+            color: #536e88
+        }
+
+        .amazonReconciliation .scenario-rows b {
+            font-size: 1.45rem;
+            color: #14335b
+        }
+
+        .amazonReconciliation .scenario-rows .scenario-gap {
+            border: none;
+            color: #b9703d
+        }
+
+        .amazonReconciliation .scenario-rows .scenario-gap b {
+            color: #dc7c43
+        }
+
+        .amazonReconciliation .scenario-path {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px 0
+        }
+
+        .amazonReconciliation .scenario-path>div {
+            height: 2px;
+            background: #2ac5da;
+            flex: 1
+        }
+
+        .amazonReconciliation .path-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 1px solid #387ab0;
+            border-radius: 50%;
+            width: 88px;
+            height: 88px;
+            color: #63e5e4;
+            font-weight: 800;
+            font-size: 1.25rem
+        }
+
+        .amazonReconciliation .path-circle small {
+            font-size: .65rem;
+            color: #bfd6ed
+        }
+
+        .amazonReconciliation .scenario-visual>p {
+            color: #a7c4dd !important;
+            font-size: .73rem;
+            margin: 15px 0 0
+        }
+
+        /* FAQ */
+        .amazonReconciliation .faq-section {
+            background: white
+        }
+
+        .amazonReconciliation .faq-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+            gap: 70px
+        }
+
+        .amazonReconciliation .faq-grid h2 {
+            margin-bottom: 22px
+        }
+
+        .amazonReconciliation .faq-grid>div:first-child p:not(.eyebrow) {
+            margin-bottom: 25px
+        }
+
+        .amazonReconciliation .faq-list details {
+            border-bottom: 1px solid #dce9f2;
+            padding: 19px 0
+        }
+
+        .amazonReconciliation .faq-list summary {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: center;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer
+        }
+
+        .amazonReconciliation .faq-list summary::-webkit-details-marker {
+            display: none
+        }
+
+        .amazonReconciliation .faq-list summary span {
+            position: relative;
+            width: 25px;
+            height: 25px;
+            flex-shrink: 0;
+            border: 1px solid #cde7ef;
+            border-radius: 50%
+        }
+
+        .amazonReconciliation .faq-list summary span:before, .amazonReconciliation .faq-list summary span:after {
+            content: '';
+            position: absolute;
+            background: #148cb5;
+            width: 9px;
+            height: 1.8px;
+            top: 11px;
+            left: 7px
+        }
+
+        .amazonReconciliation .faq-list summary span:after {
+            transform: rotate(90deg)
+        }
+
+        .amazonReconciliation .faq-list details[open] summary span:after {
+            display: none
+        }
+
+        .amazonReconciliation .faq-list details p {
+            font-size: .81rem;
+            max-width: 650px;
+            padding: 13px 35px 0 0;
+            margin: 0
+        }
+
+        /* CLOSE / FOOTER */
+        .amazonReconciliation .closing {
+            background: #061a3b;
+            padding: 81px 0;
+            position: relative;
+            overflow: hidden
+        }
+
+        .amazonReconciliation .closing:before {
+            content: '';
+            width: 780px;
+            height: 430px;
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(ellipse, #0b6bbd67, transparent 70%);
+            right: -150px;
+            bottom: -200px
+        }
+
+        .amazonReconciliation .closing-inner {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 360px;
+            align-items: end;
+            gap: 50px
+        }
+
+        .amazonReconciliation .closing .eyebrow {
+            color: #64e4ee
+        }
+
+        .amazonReconciliation .closing h2 {
+            color: #fff;
+            margin: 0 0 20px;
+            font-weight: 900;
+            font-size: clamp(2.5rem, 3.35vw, 4.5rem)
+        }
+
+        .amazonReconciliation .closing p:not(.eyebrow) {
+            color: #afc7db;
+            max-width: 650px;
+            margin: 0
+        }
+
+        .amazonReconciliation .closing-actions {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 17px;
+            padding-bottom: 10px
+        }
+
+        .amazonReconciliation .btn-aqua {
+            background: linear-gradient(105deg, #21e8de, #188be9);
+            color: #06264d;
+            text-align: center;
+            box-shadow: 0 18px 33px #05c6ec2d
+        }
+
+        .amazonReconciliation .closing-phone {
+            color: #b3cee2;
+            font-size: .78rem;
+            font-weight: 800
+        }
+
+        .amazonReconciliation .closing-ornament {
+            position: absolute;
+            right: 1%;
+            top: -20px;
+            display: flex;
+            gap: 6px;
+            transform: rotate(20deg);
+            opacity: .14
+        }
+
+        .amazonReconciliation .closing-ornament span {
+            width: 6px;
+            height: 110px;
+            background: #7ceaf5;
+            border-radius: 10px
+        }
+
+        .amazonReconciliation .closing-ornament span:nth-child(2) {
+            height: 150px
+        }
+
+        .amazonReconciliation .closing-ornament span:nth-child(3) {
+            height: 90px
+        }
+
+        .amazonReconciliation .footer {
+            background: #04152e;
+            color: #fff
+        }
+
+        .amazonReconciliation .footer-main {
+            padding: 70px 0 58px;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.3fr;
+            gap: 50px
+        }
+
+        .amazonReconciliation .footer-logo {
+            width: 150px;
+            height: auto;
+            filter: brightness(0) invert(1);
+            margin-bottom: 18px
+        }
+
+        .amazonReconciliation .footer-main p, .amazonReconciliation .footer-main span {
+            color: #88a4bf;
+            font-size: .75rem;
+            line-height: 1.8
+        }
+
+        .amazonReconciliation .footer-main strong {
+            display: block;
+            font-size: .78rem;
+            margin-bottom: 22px
+        }
+
+        .amazonReconciliation .footer-main a {
+            display: block;
+            color: #94afc8;
+            font-size: .75rem;
+            margin-bottom: 10px
+        }
+
+        .amazonReconciliation .footer-main a:hover {
+            color: #5fe4e4
+        }
+
+        .amazonReconciliation .brand, .amazonReconciliation .brand img, .amazonReconciliation .nav-inner nav a, .amazonReconciliation .nav-cta, .amazonReconciliation .btn, .amazonReconciliation .btn svg, .amazonReconciliation .text-link, .amazonReconciliation .text-link svg, .amazonReconciliation .waterfall, .amazonReconciliation .float-note, .amazonReconciliation .challenge-tile, .amazonReconciliation .center-glyph, .amazonReconciliation .date-tab, .amazonReconciliation .calendar-graphic, .amazonReconciliation .calendar-row span, .amazonReconciliation .definition-chip, .amazonReconciliation .type-pill, .amazonReconciliation .transaction-stage, .amazonReconciliation .tx-glyph, .amazonReconciliation .tx-mini, .amazonReconciliation .process-node, .amazonReconciliation .process-node i, .amazonReconciliation .workflow-detail, .amazonReconciliation .filter, .amazonReconciliation .view-issue, .amazonReconciliation .issue-table tbody tr, .amazonReconciliation .report-controls, .amazonReconciliation .report-paper, .amazonReconciliation .paper-summary>div, .amazonReconciliation .recon-list>div, .amazonReconciliation .variance-strip, .amazonReconciliation .expertise-grid article, .amazonReconciliation .expertise-icon, .amazonReconciliation .timing-note, .amazonReconciliation .timing-icon, .amazonReconciliation .timing-note>a, .amazonReconciliation .scenario-visual, .amazonReconciliation .scenario-rows>div, .amazonReconciliation .path-circle, .amazonReconciliation .faq-list details, .amazonReconciliation .faq-list summary, .amazonReconciliation .faq-list summary span, .amazonReconciliation .closing, .amazonReconciliation .footer-main a {
+            transition:
+                color .22s ease,
+                background-color .22s ease,
+                border-color .22s ease,
+                box-shadow .24s ease,
+                transform .24s ease,
+                translate .24s ease;
+        }
+
+        .amazonReconciliation .nav-inner nav a, .amazonReconciliation .footer-main a {
+            position: relative
+        }
+
+        .amazonReconciliation .nav-inner nav a:after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -7px;
+            height: 2px;
+            border-radius: 2px;
+            background: linear-gradient(90deg, #07bfdd, #1678ed);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .22s ease
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .amazonReconciliation .brand:hover img {
+                transform: scale(1.035)
+            }
+
+            .amazonReconciliation .nav-inner nav a:hover:after {
+                transform: scaleX(1)
+            }
+
+            .amazonReconciliation .btn:hover svg, .amazonReconciliation .text-link:hover svg, .amazonReconciliation .view-issue:hover svg {
+                transform: translateX(4px)
+            }
+
+            .amazonReconciliation .waterfall:hover, .amazonReconciliation .transaction-stage:hover, .amazonReconciliation .workflow-detail:hover, .amazonReconciliation .exception-console:hover, .amazonReconciliation .report-controls:hover, .amazonReconciliation .report-paper:hover, .amazonReconciliation .scenario-visual:hover {
+                translate: 0 -4px;
+                box-shadow: 0 25px 65px rgba(15, 69, 112, .16)
+            }
+
+            .amazonReconciliation .float-note:hover, .amazonReconciliation .challenge-tile:hover, .amazonReconciliation .tx-mini:hover, .amazonReconciliation .expertise-grid article:hover, .amazonReconciliation .timing-note:hover {
+                translate: 0 -4px;
+                box-shadow: 0 20px 45px rgba(15, 69, 112, .12);
+                border-color: #b6e2ee
+            }
+
+            .amazonReconciliation .challenge-tile:hover .tile-symbol, .amazonReconciliation .expertise-grid article:hover .expertise-icon, .amazonReconciliation .timing-note:hover .timing-icon, .amazonReconciliation .center-glyph:hover, .amazonReconciliation .tx-glyph:hover {
+                transform: translateY(-3px) rotate(-4deg)
+            }
+
+            .amazonReconciliation .date-tab:not(.active):hover, .amazonReconciliation .type-pill:not(.active):hover, .amazonReconciliation .filter:not(.active):hover {
+                background: #e4f8fc;
+                border-color: #8fd9e8;
+                color: #087ba8;
+                transform: translateY(-2px)
+            }
+
+            .amazonReconciliation .date-section .date-tab:not(.active):hover {
+                color: #fff;
+                background: #1d4b75
+            }
+
+            .amazonReconciliation .calendar-graphic:hover {
+                transform: rotate(0);
+                box-shadow: 0 23px 48px #061629aa
+            }
+
+            .amazonReconciliation .calendar-row span:not(.highlight):hover {
+                background: #def6fb;
+                color: #087fa7;
+                transform: translateY(-2px)
+            }
+
+            .amazonReconciliation .process-node:hover i {
+                transform: translateY(-4px) scale(1.05);
+                box-shadow: 0 15px 32px #118cdf30
+            }
+
+            .amazonReconciliation .process-node:not(.active):hover i {
+                color: #087eae;
+                border-color: #77d3e4
+            }
+
+            .amazonReconciliation .issue-table tbody tr:hover {
+                background: #f5fbfd
+            }
+
+            .amazonReconciliation .view-issue:hover {
+                background: #d3f3fa;
+                color: #056d98;
+                transform: translateY(-1px)
+            }
+
+            .amazonReconciliation .paper-summary>div:hover, .amazonReconciliation .scenario-rows>div:hover {
+                transform: translateX(3px)
+            }
+
+            .amazonReconciliation .recon-list>div:not(.recon-total):hover {
+                color: #153d67;
+                padding-left: 6px;
+                padding-right: 6px
+            }
+
+            .amazonReconciliation .variance-strip:hover {
+                background: #ffeddd;
+                transform: translateY(-2px)
+            }
+
+            .amazonReconciliation .timing-note>a:hover {
+                color: #056b9d;
+                transform: translateX(3px)
+            }
+
+            .amazonReconciliation .path-circle:hover {
+                border-color: #5be2e7;
+                color: #fff;
+                transform: scale(1.05)
+            }
+
+            .amazonReconciliation .faq-list details:hover {
+                border-color: #9bdcea
+            }
+
+            .amazonReconciliation .faq-list summary:hover {
+                color: #087da5
+            }
+
+            .amazonReconciliation .faq-list summary span {
+                transition: transform .22s ease
+            }
+
+            .amazonReconciliation .faq-list details[open] summary span {
+                transform: rotate(45deg)
+            }
+
+            .amazonReconciliation .footer-main a:hover {
+                color: #5fe4e4;
+                transform: translateX(3px)
+            }
+        }
+
+        .amazonReconciliation .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #1e3e5c;
+            padding: 22px 0;
+            color: #728ba5;
+            font-size: .67rem
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:1140px) {
+            .amazonReconciliation .shell {
+                width: min(100% - 68px, 1200px)
+            }
+
+            .amazonReconciliation .nav-inner nav {
+                gap: 16px
+            }
+
+            .amazonReconciliation .hero-grid {
+                grid-template-columns: 49% 51%
+            }
+
+            .amazonReconciliation .hero h1 {
+                font-size: clamp(2.85rem, 3.8vw, 3.55rem)
+            }
+
+            .amazonReconciliation .waterfall {
+                width: 500px
+            }
+
+            .amazonReconciliation .float-note.note-bottom {
+                right: -10px
+            }
+
+            .amazonReconciliation .transaction-stage {
+                grid-template-columns: 26% 1fr 22%;
+                gap: 18px;
+                padding: 32px
+            }
+
+            .amazonReconciliation .scenario-grid {
+                gap: 24px
+            }
+        }
+
+        @media(max-width:900px) {
+            .amazonReconciliation .section {
+                padding: 100px 0
+            }
+
+            .amazonReconciliation .hero-grid.shell {
+                width: min(1350px, calc(100% - 68px))
+            }
+
+            .amazonReconciliation .nav-inner nav {
+                display: none;
+                position: absolute;
+                top: 77px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 35px;
+                background: #fff;
+                border-bottom: 1px solid #d9eaf4;
+                box-shadow: 0 18px 30px #00244d15
+            }
+
+            .amazonReconciliation .nav-inner nav.open {
+                display: flex
+            }
+
+            .amazonReconciliation .nav-inner nav a {
+                padding: 10px
+            }
+
+            .amazonReconciliation .menu-toggle {
+                display: block
+            }
+
+            .amazonReconciliation .hero {
+                min-height: 700px;
+                background-size: auto 56%;
+                background-position: right bottom
+            }
+
+            .amazonReconciliation .hero:before {
+                background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, .98) 48%, rgba(255, 255, 255, .12) 100%)
+            }
+
+            .amazonReconciliation .hero-grid {
+                grid-template-columns: 1fr;
+                min-height: 700px;
+                padding: 48px 0 300px
+            }
+
+            .amazonReconciliation .hero-copy {
+                max-width: 650px
+            }
+
+            .amazonReconciliation .section-heading-rail, .amazonReconciliation .split-head {
+                align-items: start;
+                flex-direction: column;
+                gap: 18px
+            }
+
+            .amazonReconciliation .challenge-layout {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .challenge-center {
+                height: 320px
+            }
+
+            .amazonReconciliation .challenge-tiles {
+                margin-top: 15px
+            }
+
+            .amazonReconciliation .date-explainer {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .date-visual {
+                min-height: 240px
+            }
+
+            .amazonReconciliation .date-text {
+                padding: 34px
+            }
+
+            .amazonReconciliation .transaction-stage {
+                grid-template-columns: 1fr 2fr
+            }
+
+            .amazonReconciliation .tx-mini {
+                grid-column: 2
+            }
+
+            .amazonReconciliation .tx-illustration {
+                grid-row: span 2
+            }
+
+            .amazonReconciliation .report-layout {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .report-controls {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                column-gap: 35px
+            }
+
+            .amazonReconciliation .report-controls-heading, .amazonReconciliation .report-controls-note {
+                grid-column: 1/-1
+            }
+
+            .amazonReconciliation .report-controls label {
+                margin-top: 10px
+            }
+
+            .amazonReconciliation .expertise-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .amazonReconciliation .timing-note {
+                grid-template-columns: 50px 1fr
+            }
+
+            .amazonReconciliation .timing-note>a {
+                grid-column: 2
+            }
+
+            .amazonReconciliation .scenario-grid, .amazonReconciliation .faq-grid {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .scenario-visual {
+                max-width: 690px
+            }
+
+            .amazonReconciliation .closing-inner {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .closing-actions {
+                padding-bottom: 0
+            }
+
+            .amazonReconciliation .footer-main {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:620px) {
+            .amazonReconciliation .shell {
+                width: calc(100% - 36px)
+            }
+
+            .amazonReconciliation .hero-grid.shell {
+                width: calc(100% - 36px)
+            }
+
+            .amazonReconciliation .site-header {
+                height: 67px
+            }
+
+            .amazonReconciliation .nav-inner nav {
+                top: 66px
+            }
+
+            .amazonReconciliation .brand {
+                width: 130px
+            }
+
+            .amazonReconciliation .nav-cta {
+                font-size: .7rem;
+                padding: 9px 10px
+            }
+
+            .amazonReconciliation .nav-cta svg {
+                display: none
+            }
+
+            .amazonReconciliation .section {
+                padding: 50px 0
+            }
+
+            .amazonReconciliation .hero {
+                min-height: 820px;
+                background-size: auto 43%;
+                background-position: right bottom
+            }
+
+            .amazonReconciliation .hero:before {
+                background: linear-gradient(180deg, #fff 0%, #fff 70%, rgba(255, 255, 255, .92) 78%, rgba(255, 255, 255, .08) 100%)
+            }
+
+            .amazonReconciliation .hero-grid {
+                min-height: 820px;
+                padding: 38px 0 300px
+            }
+
+            .amazonReconciliation .hero-copy {
+                max-width: none
+            }
+
+            .amazonReconciliation .hero h1 {
+                font-size: clamp(2.45rem, 9.5vw, 3.2rem)
+            }
+
+            .amazonReconciliation h2 {
+                font-size: clamp(2.2rem, 9vw, 3rem)
+            }
+
+            .amazonReconciliation .hero-lede {
+                font-size: .91rem
+            }
+
+            .amazonReconciliation .hero-copy .eyebrow {
+                margin-bottom: 20px;
+                font-size: .76rem
+            }
+
+            .amazonReconciliation .button-row {
+                flex-direction: column;
+                align-items: stretch
+            }
+
+            .amazonReconciliation .btn {
+                padding: 15px 16px;
+                font-size: .77rem
+            }
+
+            .amazonReconciliation .trust-inline {
+                gap: 12px
+            }
+
+            .amazonReconciliation .trust-inline span {
+                font-size: .63rem
+            }
+
+            .amazonReconciliation .challenge-tiles {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .challenge-tile:nth-child(n) {
+                transform: none
+            }
+
+            .amazonReconciliation .challenge-center {
+                height: 290px
+            }
+
+            .amazonReconciliation .rings {
+                transform: scale(.85)
+            }
+
+            .amazonReconciliation .date-switch {
+                flex-wrap: wrap;
+                gap: 7px
+            }
+
+            .amazonReconciliation .date-tab {
+                padding: 10px 12px;
+                font-size: .62rem
+            }
+
+            .amazonReconciliation .date-visual {
+                padding: 25px 12px
+            }
+
+            .amazonReconciliation .calendar-graphic {
+                min-width: 0;
+                width: 275px
+            }
+
+            .amazonReconciliation .date-text h3 {
+                font-size: 1.5rem
+            }
+
+            .amazonReconciliation .type-pills {
+                justify-content: start
+            }
+
+            .amazonReconciliation .type-pill {
+                font-size: .67rem
+            }
+
+            .amazonReconciliation .transaction-stage {
+                grid-template-columns: 1fr;
+                padding: 25px;
+                gap: 13px
+            }
+
+            .amazonReconciliation .tx-illustration {
+                grid-row: auto;
+                height: 160px
+            }
+
+            .amazonReconciliation .tx-glyph {
+                width: 110px;
+                height: 110px;
+                font-size: 4.8rem
+            }
+
+            .amazonReconciliation .tx-mini {
+                grid-column: 1
+            }
+
+            .amazonReconciliation .process-line {
+                grid-template-columns: repeat(5, 1fr);
+                gap: 0
+            }
+
+            .amazonReconciliation .process-line:before {
+                top: 24px
+            }
+
+            .amazonReconciliation .process-node i {
+                width: 46px;
+                height: 46px;
+                font-size: .8rem
+            }
+
+            .amazonReconciliation .process-node strong {
+                font-size: .62rem
+            }
+
+            .amazonReconciliation .process-node span {
+                display: none
+            }
+
+            .amazonReconciliation .workflow-detail {
+                grid-template-columns: 50px 1fr;
+                padding: 22px;
+                gap: 16px
+            }
+
+            .amazonReconciliation .workflow-number {
+                font-size: 3.1rem
+            }
+
+            .amazonReconciliation .workflow-stamp {
+                grid-column: 1/-1
+            }
+
+            .amazonReconciliation .console-toolbar {
+                padding: 15px;
+                align-items: start
+            }
+
+            .amazonReconciliation .console-mark {
+                flex-wrap: wrap
+            }
+
+            .amazonReconciliation .console-mark small {
+                display: none
+            }
+
+            .amazonReconciliation .exception-filters {
+                padding: 15px
+            }
+
+            .amazonReconciliation .issue-table th, .amazonReconciliation .issue-table td {
+                padding: 13px 18px
+            }
+
+            .amazonReconciliation .console-foot {
+                padding: 17px
+            }
+
+            .amazonReconciliation .report-controls {
+                display: block;
+                padding: 25px
+            }
+
+            .amazonReconciliation .report-layout {
+                gap: 20px
+            }
+
+            .amazonReconciliation .paper-top {
+                padding: 21px
+            }
+
+            .amazonReconciliation .paper-summary {
+                grid-template-columns: 1fr;
+                gap: 8px;
+                padding: 16px
+            }
+
+            .amazonReconciliation .paper-summary>div {
+                padding: 12px
+            }
+
+            .amazonReconciliation .paper-summary strong {
+                font-size: 1.18rem
+            }
+
+            .amazonReconciliation .recon-list {
+                padding: 0 18px 14px
+            }
+
+            .amazonReconciliation .recon-list>div {
+                font-size: .68rem
+            }
+
+            .amazonReconciliation .variance-strip {
+                margin: 0 15px 15px;
+                padding: 14px
+            }
+
+            .amazonReconciliation .paper-footer {
+                padding: 17px;
+                flex-wrap: wrap
+            }
+
+            .amazonReconciliation .expertise-grid {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .expertise-grid article {
+                min-height: 0
+            }
+
+            .amazonReconciliation .timing-note {
+                grid-template-columns: 1fr
+            }
+
+            .amazonReconciliation .timing-note>a {
+                grid-column: 1
+            }
+
+            .amazonReconciliation .scenario-path .path-circle {
+                height: 66px;
+                width: 66px;
+                font-size: 1rem
+            }
+
+            .amazonReconciliation .faq-grid {
+                gap: 28px
+            }
+
+            .amazonReconciliation .closing {
+                padding: 70px 0
+            }
+
+            .amazonReconciliation .footer-main {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px
+            }
+
+            .amazonReconciliation .footer-main>div:first-child {
+                grid-column: 1/-1
+            }
+
+            .amazonReconciliation .footer-bottom {
+                gap: 20px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .amazonReconciliation {
+                scroll-behavior: auto
+            }
+
+            .amazonReconciliation * {
+                animation: none !important;
+                transition: none !important
+            }
+        }
+    
+.hero {
+    background: none;
+    margin-top: 0;
+    padding: 0;
+}

@@ -172,6 +172,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "amazon-reconciliation"
+                                  ? "/amazon-reconciliation"
                                 : service.slug === "month-end-close-automation"
                                   ? "/month-end-close-automation"
                                 : service.slug === "financial-dashboards-and-insights"
