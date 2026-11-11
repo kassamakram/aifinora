@@ -42,7 +42,7 @@ const serviceGroups = [
       { name: "Sales Tax Filing", slug: "sales-tax-filing" },
       {
         name: "E-commerce Inventory Management",
-        slug: "ecommerce-inventory-management",
+        slug: "e-commerce-inventory-management",
       },
       { name: "Revenue Recognition", slug: "revenue-recognition" },
       { name: "Insurance Reconciliation", slug: "insurance-reconciliation" },
@@ -172,10 +172,13 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
-                                : service.slug === "amazon-reconciliation"
-                                  ? "/amazon-reconciliation"
+                                  : service.slug === "e-commerce-inventory-management"
+                                  ? "/e-commerce-inventory-management"
                                    : service.slug === "sales-tax-filing"
                                   ? "/sales-tax-filing"
+                                : service.slug === "amazon-reconciliation"
+                                  ? "/amazon-reconciliation"
+                                
                                 : service.slug === "month-end-close-automation"
                                   ? "/month-end-close-automation"
                                 : service.slug === "financial-dashboards-and-insights"
