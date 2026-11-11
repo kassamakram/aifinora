@@ -1,0 +1,2362 @@
+.sales-tax-page {
+            --ink: #102b55;
+            --night: #071e43;
+            --blue: #1268ef;
+            --cyan: #00c7db;
+            --sky: #ecf9ff;
+            --muted: #607792;
+            --line: #dfeaf5;
+            --white: #fff;
+            --green: #18ad91;
+            --font: 'Segoe UI', Inter, Arial, sans-serif;
+            --shadow: 0 22px 60px rgba(19, 71, 125, .09)
+        }
+
+        .sales-tax-page * {
+            box-sizing: border-box
+        }
+
+        .sales-tax-page {
+            scroll-behavior: smooth
+        }
+
+        .sales-tax-page {
+            margin: 0;
+            color: var(--ink);
+            font-family: var(--font);
+            background: #fff;
+            -webkit-font-smoothing: antialiased
+        }
+
+        .sales-tax-page button,
+.sales-tax-page input,
+.sales-tax-page a {
+            font: inherit
+        }
+
+        .sales-tax-page button {
+            cursor: pointer
+        }
+
+        .sales-tax-page a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .sales-tax-page a:focus-visible,
+.sales-tax-page button:focus-visible,
+.sales-tax-page input:focus-visible {
+            outline: 3px solid #11b9e6;
+            outline-offset: 3px
+        }
+
+        .sales-tax-page .container {
+            width: min(1350px, calc(100% - 84px));
+            margin: auto
+        }
+
+        .sales-tax-page p {
+            line-height: 1.78;
+            color: var(--muted)
+        }
+
+        .sales-tax-page h1,
+.sales-tax-page h2,
+.sales-tax-page h3,
+.sales-tax-page h4,
+.sales-tax-page p {
+            margin-top: 0
+        }
+
+        .sales-tax-page h1,
+.sales-tax-page h2,
+.sales-tax-page h3,
+.sales-tax-page h4 {
+            letter-spacing: -.045em
+        }
+
+        .sales-tax-page h2 {
+            font-size: clamp(34px, 3.6vw, 54px);
+            line-height: 1.14;
+            margin-bottom: 23px;
+            font-weight: 800;
+        }
+
+        .sales-tax-page h3 {
+            font-size: 21px;
+            line-height: 1.28
+        }
+
+        .sales-tax-page .cyan {
+            color: #08b9d0
+        }
+
+        .sales-tax-page .blue {
+            color: #1c84e9
+        }
+
+        .sales-tax-page .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: .19em;
+            font-weight: 850;
+            color: #2774b1;
+            margin-bottom: 28px
+        }
+
+        .sales-tax-page .eyebrow:before {
+            content: "";
+            display: block;
+            height: 2px;
+            width: 32px;
+            border-radius: 5px;
+            background: linear-gradient(90deg, var(--cyan), #227bff)
+        }
+
+        .sales-tax-page .eyebrow.light {
+            color: #91ddf5
+        }
+
+        .sales-tax-page .sublead {
+            font-size: 17px;
+            max-width: 570px
+        }
+
+        .sales-tax-page .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 16px 25px;
+            border-radius: 12px;
+            border: 1px solid transparent;
+            font-size: 14px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: transform .2s, box-shadow .2s, background .2s
+        }
+
+        .sales-tax-page .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 9px 21px rgba(5, 80, 150, .16)
+        }
+
+        .sales-tax-page .btn.primary {
+            background: linear-gradient(110deg, #06c6d9, #176de9);
+            color: white;
+            box-shadow: 0 10px 20px rgba(12, 125, 211, .15)
+        }
+
+        .sales-tax-page .btn.secondary {
+            border-color: #bad4ea;
+            background: #fff;
+            color: #153b71
+        }
+
+        .sales-tax-page .btn.dark {
+            background: #0c2c5c;
+            color: #fff
+        }
+
+        .sales-tax-page .btn.outline-light {
+            border-color: #5085b4;
+            color: #fff;
+            background: transparent
+        }
+
+        .sales-tax-page .section {
+            padding: 135px 0;
+            position: relative;
+            overflow: hidden
+        }
+
+        .sales-tax-page .section-head.center {
+            text-align: center;
+            max-width: 775px;
+            margin: 0 auto 65px
+        }
+
+        .sales-tax-page .section-head.center .eyebrow {
+            justify-content: center
+        }
+
+        .sales-tax-page .section-head.center p {
+            margin: auto;
+            max-width: 620px
+        }
+
+        .sales-tax-page .nav {
+            height: 84px;
+            border-bottom: 1px solid #e6edf4;
+            background: rgba(255, 255, 255, .96);
+            position: relative;
+            z-index: 30
+        }
+
+        .sales-tax-page .nav-inner {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px
+        }
+
+        .sales-tax-page .logo {
+            display: block;
+            width: 192px;
+            height: auto
+        }
+
+        .sales-tax-page .nav-links {
+            display: flex;
+            gap: 34px;
+            align-items: center
+        }
+
+        .sales-tax-page .nav-links a {
+            font-size: 12px;
+            font-weight: 760;
+            color: #385476
+        }
+
+        .sales-tax-page .nav-links a:hover {
+            color: #047da7
+        }
+
+        .sales-tax-page .nav .btn {
+            padding: 13px 21px
+        }
+
+        .sales-tax-page .menu-btn {
+            display: none;
+            background: none;
+            border: 0;
+            font-size: 25px;
+            color: var(--ink)
+        }
+
+        /* HERO */
+        .sales-tax-page .hero {
+            min-height: clamp(620px, 51.1vw, 854px);
+            background: url("/assets/sales-tax-filing-ui-banner.png") center center / cover no-repeat #f8fcff;
+            overflow: hidden;
+            position: relative;
+            isolation: isolate;
+                margin-top: 50px;
+        }
+
+        .sales-tax-page .hero:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(90deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .08) 39%, transparent 65%);
+            pointer-events: none
+        }
+
+        .sales-tax-page .hero-main {
+            min-height: inherit;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            align-items: center;
+            padding: 50px 0 90px
+        }
+
+        .sales-tax-page .hero-copy {
+            max-width: 570px
+        }
+
+        .sales-tax-page .hero-copy .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: #e2f5fc;
+            color: #173a62;
+            letter-spacing: 0;
+            text-transform: none;
+            font-size: 13px;
+            font-weight: 650;
+            margin-bottom: 24px
+        }
+
+        .sales-tax-page .hero-copy .eyebrow:before {
+            content: "▣";
+            width: 18px;
+            height: 18px;
+            background: #fff;
+            border-radius: 4px;
+            display: grid;
+            place-items: center;
+            color: #1d7bc2;
+            font-size: 12px;
+            letter-spacing: 0
+        }
+
+        .sales-tax-page .hero h1 {
+            font-size: clamp(42px, 4.1vw, 57px);
+            line-height: 1.06;
+            max-width: 570px;
+            margin: 0 0 23px;
+            font-weight: 800
+        }
+
+        .sales-tax-page .hero h1 .cyan {
+            color: #159ee1
+        }
+
+        .sales-tax-page .hero .desc {
+            font-size: 16px;
+            line-height: 1.65;
+            max-width: 540px;
+            margin-bottom: 29px;
+            color: #5b7290
+        }
+
+        .sales-tax-page .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .sales-tax-page .hero-bullets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 19px;
+            margin-top: 27px;
+            font-size: 11px;
+            color: #314d6c;
+            font-weight: 600
+        }
+
+        .sales-tax-page .hero-bullets span:before {
+            content: '✓';
+            color: #02bfcf;
+            margin-right: 8px;
+            font-weight: 900
+        }
+
+        .sales-tax-page .hero-copy {
+            position: relative;
+            z-index: 3
+        }
+
+        .sales-tax-page .visual-world,
+.sales-tax-page .small-strip {
+            display: none
+        }
+
+        .sales-tax-page .visual-world {
+            position: relative;
+            height: 558px;
+            isolation: isolate
+        }
+
+        .sales-tax-page .visual-world:before {
+            content: "";
+            position: absolute;
+            inset: 25px 0 10px 3%;
+            border-radius: 49% 51% 42% 58%;
+            background: radial-gradient(ellipse at center, rgba(52, 210, 243, .22), rgba(105, 189, 252, .08) 48%, transparent 70%);
+            z-index: -1
+        }
+
+        .sales-tax-page .halo {
+            border: 1px solid rgba(22, 177, 223, .32);
+            width: 470px;
+            height: 470px;
+            border-radius: 50%;
+            position: absolute;
+            right: 4%;
+            top: 8%;
+            transform: rotate(-22deg)
+        }
+
+        .sales-tax-page .halo:after {
+            content: "";
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #1dd6e9;
+            right: 4%;
+            top: 27%;
+            box-shadow: 0 0 0 6px #f4fdff, 0 0 26px #08c4e4
+        }
+
+        .sales-tax-page .map-dot {
+            position: absolute;
+            inset: 29px 4% 20px 11%;
+            opacity: .24;
+            background-image: radial-gradient(#248cc9 1.5px, transparent 1.5px);
+            background-size: 18px 18px;
+            clip-path: polygon(17% 24%, 65% 10%, 84% 25%, 87% 42%, 94% 42%, 84% 70%, 52% 66%, 37% 86%, 8% 61%, 20% 43%);
+            z-index: -1
+        }
+
+        .sales-tax-page .tax-document {
+            position: absolute;
+            left: 17%;
+            top: 12%;
+            width: 70%;
+            max-width: 408px;
+            padding: 26px 29px 22px;
+            background: #fff;
+            border: 1px solid #deebf8;
+            border-radius: 19px;
+            box-shadow: 0 35px 90px rgba(16, 72, 128, .23);
+            transform: rotate(-5deg)
+        }
+
+        .sales-tax-page .tax-document:before {
+            content: "";
+            position: absolute;
+            inset: 13px -18px -16px 13px;
+            border: 1px solid #c7e5f5;
+            background: #e9f8fd;
+            border-radius: 20px;
+            transform: rotate(7deg);
+            z-index: -1
+        }
+
+        .sales-tax-page .document-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px dashed #c7ddec;
+            padding-bottom: 20px;
+            margin-bottom: 16px
+        }
+
+        .sales-tax-page .doc-flag {
+            font-size: 10px;
+            letter-spacing: .18em;
+            font-weight: 850;
+            color: #4596bb
+        }
+
+        .sales-tax-page .doc-stamp {
+            padding: 7px 11px;
+            background: #e6faf8;
+            color: #169b91;
+            font-weight: 800;
+            border-radius: 20px;
+            font-size: 10px
+        }
+
+        .sales-tax-page .doc-title {
+            font-size: 24px;
+            font-weight: 840;
+            letter-spacing: -.05em;
+            margin-bottom: 6px
+        }
+
+        .sales-tax-page .doc-sub {
+            font-size: 12px;
+            color: #7190a8;
+            margin-bottom: 27px
+        }
+
+        .sales-tax-page .doc-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 13px 0;
+            border-bottom: 1px solid #e8eff6;
+            font-size: 13px;
+            color: #58738c
+        }
+
+        .sales-tax-page .doc-row strong {
+            color: #0c2e5a;
+            font-size: 15px
+        }
+
+        .sales-tax-page .doc-row.total {
+            background: linear-gradient(90deg, #e2fbff, #f4fafb);
+            margin: 17px -10px -3px;
+            border-radius: 12px;
+            padding: 16px 10px;
+            border: 0;
+            color: #0e4d76;
+            font-weight: 740
+        }
+
+        .sales-tax-page .doc-row.total strong {
+            font-size: 24px;
+            color: #029fc0
+        }
+
+        .sales-tax-page .float-tag {
+            position: absolute;
+            background: #fff;
+            border: 1px solid #d9edf7;
+            border-radius: 13px;
+            padding: 13px 15px;
+            box-shadow: 0 16px 38px rgba(21, 87, 142, .14);
+            z-index: 6
+        }
+
+        .sales-tax-page .float-tag .tiny {
+            font-size: 9px;
+            font-weight: 820;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: #739ab0
+        }
+
+        .sales-tax-page .float-tag strong {
+            display: block;
+            margin-top: 5px;
+            font-size: 14px;
+            color: #0c315e
+        }
+
+        .sales-tax-page .float-tag.one {
+            right: 0%;
+            top: 5%;
+            transform: rotate(5deg)
+        }
+
+        .sales-tax-page .float-tag.two {
+            left: 3%;
+            bottom: 20%;
+            transform: rotate(-6deg)
+        }
+
+        .sales-tax-page .float-tag.three {
+            right: 1%;
+            bottom: 2%;
+            transform: rotate(4deg)
+        }
+
+        .sales-tax-page .doticon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #c7fbf9, #bfe5ff);
+            border-radius: 12px;
+            width: 41px;
+            height: 41px;
+            color: #008eca;
+            font-size: 22px
+        }
+
+        .sales-tax-page .small-strip {
+            background: #f5fbfe;
+            border-top: 1px solid #e8f0f8;
+            border-bottom: 1px solid #e8f0f8
+        }
+
+        .sales-tax-page .strip-inner {
+            min-height: 79px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 26px;
+            color: #5c7b94;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .sales-tax-page .strip-inner span {
+            display: flex;
+            gap: 9px;
+            align-items: center
+        }
+
+        .sales-tax-page .strip-inner i {
+            font-style: normal;
+            font-size: 17px;
+            color: #12b9cc
+        }
+
+        /* Challenges */
+        .sales-tax-page .challenge {
+            background: linear-gradient(115deg, #08244d, #0e376d 70%, #0a2a57);
+            color: #fff;
+            padding: 104px 0
+        }
+
+        .sales-tax-page .challenge:after {
+            content: "";
+            width: 430px;
+            height: 430px;
+            border: 1px solid rgba(34, 219, 240, .16);
+            border-radius: 50%;
+            position: absolute;
+            right: -170px;
+            top: -180px;
+            box-shadow: 0 0 0 70px rgba(19, 170, 213, .035), 0 0 0 150px rgba(29, 128, 194, .032)
+        }
+
+        .sales-tax-page .challenge-layout {
+            display: grid;
+            grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+            gap: 70px;
+            align-items: start;
+            position: relative;
+            z-index: 1
+        }
+
+        .sales-tax-page .challenge h2 {
+            color: #fff
+        }
+
+        .sales-tax-page .challenge p {
+            color: #a9c3d9
+        }
+
+        .sales-tax-page .challenges-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px
+        }
+
+        .sales-tax-page .challenge-tile {
+            padding: 26px;
+            min-height: 160px;
+            border: 1px solid rgba(115, 192, 238, .20);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, .045);
+            position: relative;
+            backdrop-filter: blur(3px);
+            transition: .25s
+        }
+
+        .sales-tax-page .challenge-tile:hover {
+            background: rgba(35, 135, 199, .19);
+            transform: translateY(-4px)
+        }
+
+        .sales-tax-page .challenge-tile:nth-child(2) {
+            margin-top: 0
+        }
+
+        .sales-tax-page .challenge-tile:nth-child(4) {
+            margin-top: 0
+        }
+
+        .sales-tax-page .challenge-tile:nth-child(5) {
+            grid-column: span 2;
+            min-height: auto
+        }
+
+        .sales-tax-page .challenge-tile .num {
+            color: #4ce3e5;
+            font-size: 11px;
+            letter-spacing: .14em;
+            font-weight: 800
+        }
+
+        .sales-tax-page .challenge-tile h3 {
+            margin: 14px 0 8px;
+            font-size: 19px;
+            color: #fff
+        }
+
+        .sales-tax-page .challenge-tile p {
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.7
+        }
+
+        /* Obligations */
+        .sales-tax-page .obligations {
+            background: linear-gradient(115deg, #fff 0%, #f8fcff 54%, #f4fbff 100%);
+            padding: 100px 0
+        }
+
+        .sales-tax-page .obligation-grid {
+            display: grid;
+            grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+            align-items: center;
+            gap: 46px
+        }
+
+        .sales-tax-page .obligation-intro {
+            max-width: 470px
+        }
+
+        .sales-tax-page .obligation-intro .eyebrow {
+            gap: 14px;
+            margin-bottom: 25px;
+            font-size: 12px;
+            letter-spacing: .16em
+        }
+
+        .sales-tax-page .obligation-intro h2 {
+            font-size: clamp(36px, 3.45vw, 52px);
+            line-height: 1.03;
+            margin-bottom: 19px;
+            font-weight: 800;
+        }
+
+        .sales-tax-page .obligation-intro > p {
+            max-width: 465px;
+            font-size: 15px;
+            line-height: 1.55;
+            color: #607995
+        }
+
+        .sales-tax-page .obligation-menu {
+            display: grid;
+            gap: 11px;
+            margin-top: 30px;
+            padding-left: 35px;
+            position: relative
+        }
+
+        .sales-tax-page .obligation-menu:before {
+            content: "";
+            position: absolute;
+            width: 2px;
+            left: 10px;
+            top: 26px;
+            bottom: 26px;
+            background: #cbdceb
+        }
+
+        .sales-tax-page .obligation-tab {
+            display: flex;
+            gap: 13px;
+            align-items: center;
+            text-align: left;
+            min-width: 0;
+            min-height: 59px;
+            width: 100%;
+            position: relative;
+            border: 1px solid #e5eef7;
+            border-radius: 17px;
+            padding: 8px 17px;
+            background: rgba(255, 255, 255, .94);
+            color: #12345e;
+            font-size: 15px;
+            font-weight: 700;
+            box-shadow: 0 7px 18px rgba(48, 101, 151, .07);
+            transition: background .22s ease, box-shadow .22s ease, transform .22s ease, border-color .22s ease
+        }
+
+        .sales-tax-page .obligation-tab:before {
+            content: "";
+            position: absolute;
+            left: -36px;
+            top: 50%;
+            width: 17px;
+            height: 17px;
+            border: 2px solid #cbdceb;
+            border-radius: 50%;
+            background: #fff;
+            transform: translateY(-50%);
+            z-index: 1;
+            box-shadow: 0 0 0 4px #f8fcff
+        }
+
+        .sales-tax-page .obligation-tab:hover {
+            transform: translateX(3px);
+            border-color: #9de8f1;
+            box-shadow: 0 10px 24px rgba(34, 145, 190, .12)
+        }
+
+        .sales-tax-page .obligation-tab:focus-visible {
+            outline: 3px solid rgba(17, 179, 212, .35);
+            outline-offset: 3px
+        }
+
+        .sales-tax-page .obligation-tab .tab-icon {
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            background: #eff8ff;
+            color: #168bca;
+            font-size: 22px;
+            font-weight: 600
+        }
+
+        .sales-tax-page .obligation-tab .counter {
+            color: #52718f;
+            min-width: 22px;
+            height: 28px;
+            display: grid;
+            place-items: center;
+            font-size: 13px;
+            font-weight: 750
+        }
+
+        .sales-tax-page .obligation-tab .tab-label {
+            min-width: 0;
+            flex: 1
+        }
+
+        .sales-tax-page .obligation-tab .tab-arrow {
+            color: #8ca9c3;
+            font-size: 25px;
+            line-height: 1;
+            margin-left: auto
+        }
+
+        .sales-tax-page .obligation-tab.active {
+            background: linear-gradient(105deg, #47d9e8 0%, #16c6df 100%);
+            border-color: transparent;
+            color: #082f5a;
+            box-shadow: 0 11px 22px rgba(20, 184, 211, .22)
+        }
+
+        .sales-tax-page .obligation-tab.active:before {
+            width: 18px;
+            height: 18px;
+            border: 5px solid #fff;
+            background: #03bdcd;
+            box-shadow: 0 0 0 5px rgba(46, 218, 227, .28)
+        }
+
+        .sales-tax-page .obligation-tab.active .tab-icon {
+            background: rgba(255, 255, 255, .23);
+            color: #fff
+        }
+
+        .sales-tax-page .obligation-tab.active .counter,
+.sales-tax-page .obligation-tab.active .tab-arrow {
+            color: #fff
+        }
+
+        .sales-tax-page .concept-display {
+            min-height: 600px;
+            border-radius: 39px;
+            padding: 30px 42px;
+            background: linear-gradient(145deg, rgba(247, 252, 255, .97), rgba(235, 248, 255, .96));
+            border: 1px solid #fff;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 18px 48px rgba(77, 156, 207, .14), inset 0 0 0 1px rgba(213, 237, 250, .55)
+        }
+
+        .sales-tax-page .concept-display:before {
+            content: "";
+            position: absolute;
+            right: 7%;
+            top: -75px;
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #78d4ff, #d9f7ff);
+            opacity: .26
+        }
+
+        .sales-tax-page .concept-display:after {
+            content: "";
+            position: absolute;
+            right: -85px;
+            bottom: 12%;
+            width: 370px;
+            height: 370px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #8bdeff, #dff8ff);
+            opacity: .3
+        }
+
+        .sales-tax-page .concept-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px
+        }
+
+        .sales-tax-page .concept-display .concept-index {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 17px;
+            border-radius: 999px;
+            background: #c9f5fc;
+            color: #174775;
+            font-size: 12px;
+            letter-spacing: .12em;
+            font-weight: 850
+        }
+
+        .sales-tax-page .concept-display h3 {
+            font-size: clamp(26px, 2.75vw, 38px);
+            line-height: 1.12;
+            margin: 18px 0 12px
+        }
+
+        .sales-tax-page .concept-display p {
+            max-width: 490px;
+            margin-bottom: 0;
+            font-size: 15px;
+            line-height: 1.5;
+            color: #5d7896
+        }
+
+        .sales-tax-page .concept-stages {
+            display: flex;
+            gap: 9px;
+            position: relative;
+            margin-top: 17px;
+            flex-wrap: wrap;
+            z-index: 2
+        }
+
+        .sales-tax-page .concept-stages span {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 50px;
+            padding: 9px 13px;
+            background: rgba(255, 255, 255, .91);
+            border: 1px solid #d5edf9;
+            color: #234a6d;
+            font-size: 11px;
+            font-weight: 720;
+            box-shadow: 0 4px 11px rgba(75, 141, 183, .1)
+        }
+
+        .sales-tax-page .concept-stages span:before {
+            content: "•";
+            color: #12a9dc;
+            font-size: 17px;
+            line-height: 10px
+        }
+
+        .sales-tax-page .concept-map {
+            position: absolute;
+            z-index: 1;
+            left: 5%;
+            right: 5%;
+            bottom: 12px;
+            width: 90%;
+            height: 300px;
+            overflow: visible
+        }
+
+        .sales-tax-page .concept-map .map-glow {
+            fill: #b7ecff;
+            opacity: .4
+        }
+
+        .sales-tax-page .concept-map .us-shape {
+            fill: url(#usFill);
+            stroke: #fff;
+            stroke-width: 3
+        }
+
+        .sales-tax-page .concept-map .state-lines {
+            fill: none;
+            stroke: rgba(255, 255, 255, .84);
+            stroke-width: 2
+        }
+
+        .sales-tax-page .concept-map .route {
+            fill: none;
+            stroke: #08c5e1;
+            stroke-width: 3;
+            stroke-dasharray: 8 8
+        }
+
+        .sales-tax-page .concept-map .hot-state {
+            fill: #1ed0e2;
+            opacity: .85
+        }
+
+        .sales-tax-page .map-pin {
+            fill: #12c6de;
+            stroke: #fff;
+            stroke-width: 5;
+            filter: drop-shadow(0 5px 7px rgba(13, 144, 187, .26))
+        }
+
+        .sales-tax-page .map-callout {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 15px;
+            border: 1px solid #e3f3fb;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, .95);
+            color: #193b61;
+            font-size: 11px;
+            font-weight: 750;
+            box-shadow: 0 12px 25px rgba(57, 141, 188, .16)
+        }
+
+        .sales-tax-page .map-callout:before {
+            content: "✓";
+            width: 24px;
+            height: 24px;
+            display: grid;
+            place-items: center;
+            flex: 0 0 24px;
+            border-radius: 50%;
+            background: #42d9d8;
+            color: #fff;
+            font-size: 14px
+        }
+
+        .sales-tax-page .map-callout.left {
+            left: 5%;
+            bottom: 18%
+        }
+
+        .sales-tax-page .map-callout.right {
+            right: 3%;
+            bottom: 29%
+        }
+
+        .sales-tax-page .concept-orb {
+            position: absolute;
+            display: none
+        }
+
+        /* Offerings */
+        .sales-tax-page .offerings {
+            background: #f6fbff
+        }
+
+        .sales-tax-page .service-head {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: end;
+            margin-bottom: 56px
+        }
+
+        .sales-tax-page .cap-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr .8fr;
+            grid-template-rows: 214px 214px;
+            gap: 17px
+        }
+
+        .sales-tax-page .cap-card {
+            background: #fff;
+            border: 1px solid #e1eaf3;
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 0 15px 35px rgba(16, 78, 134, .045);
+            position: relative;
+            overflow: hidden
+        }
+
+        .sales-tax-page .cap-card.feature {
+            grid-row: span 2;
+            background: linear-gradient(145deg, #073163, #0d6da8);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 33px
+        }
+
+        .sales-tax-page .cap-card.feature p {
+            color: #c9e3f1
+        }
+
+        .sales-tax-page .cap-card.feature h3 {
+            font-size: 31px;
+            max-width: 280px
+        }
+
+        .sales-tax-page .cap-card.feature:after {
+            content: "";
+            width: 240px;
+            height: 240px;
+            border: 2px solid rgba(55, 209, 244, .32);
+            position: absolute;
+            border-radius: 50%;
+            right: -85px;
+            bottom: -105px;
+            box-shadow: 0 0 0 36px rgba(42, 207, 235, .06)
+        }
+
+        .sales-tax-page .cap-card h3 {
+            font-size: 19px;
+            margin: 16px 0 8px
+        }
+
+        .sales-tax-page .cap-card p {
+            font-size: 12px;
+            margin: 0
+        }
+
+        .sales-tax-page .cap-card .small-icon {
+            display: grid;
+            place-items: center;
+            width: 44px;
+            height: 44px;
+            background: #e3f8ff;
+            color: #099ec4;
+            border-radius: 12px;
+            font-size: 20px;
+            font-weight: 850
+        }
+
+        .sales-tax-page .cap-card .card-no {
+            position: absolute;
+            right: 24px;
+            top: 21px;
+            color: #d0e6f4;
+            font-weight: 850
+        }
+
+        .sales-tax-page .cap-card.feature .card-no {
+            color: #4ee1ef
+        }
+
+        /* Workflow */
+        .sales-tax-page .workflow {
+            background: #fff
+        }
+
+        .sales-tax-page .workflow-stage {
+            display: grid;
+            grid-template-columns: .96fr 1.04fr;
+            gap: 52px;
+            align-items: center
+        }
+
+        .sales-tax-page .wf-rail {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 7px;
+            margin: 42px 0 27px
+        }
+
+        .sales-tax-page .wf-btn {
+            border: 1px solid #d5e8f4;
+            border-radius: 11px;
+            background: #fff;
+            height: 51px;
+            font-size: 12px;
+            color: #4d7b9c;
+            font-weight: 800
+        }
+
+        .sales-tax-page .wf-btn.active {
+            background: linear-gradient(135deg, #00c5d7, #1f78ec);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 8px 20px rgba(14, 154, 212, .2)
+        }
+
+        .sales-tax-page .wf-detail {
+            background: #e8f9ff;
+            border-radius: 22px;
+            padding: 30px 33px;
+            min-height: 280px;
+            border: 1px solid #c7eef8
+        }
+
+        .sales-tax-page .wf-detail small {
+            color: #2d84aa;
+            font-weight: 820;
+            letter-spacing: .15em
+        }
+
+        .sales-tax-page .wf-detail h3 {
+            font-size: 28px;
+            margin: 17px 0
+        }
+
+        .sales-tax-page .wf-detail p {
+            font-size: 15px
+        }
+
+        .sales-tax-page .wf-progress {
+            display: flex;
+            gap: 9px;
+            margin-top: 24px
+        }
+
+        .sales-tax-page .wf-progress span {
+            flex: 1;
+            height: 4px;
+            background: #cbe6f3;
+            border-radius: 3px
+        }
+
+        .sales-tax-page .wf-progress span.filled {
+            background: #07bbd0
+        }
+
+        .sales-tax-page .workflow-art {
+            height: 450px;
+            border-radius: 26px;
+            background: linear-gradient(152deg, #091f49, #0b4781 85%);
+            position: relative;
+            overflow: hidden
+        }
+
+        .sales-tax-page .workflow-art:before {
+            content: "";
+            position: absolute;
+            width: 330px;
+            height: 330px;
+            border-radius: 50%;
+            border: 1px solid #246aa5;
+            right: -80px;
+            top: -100px;
+            box-shadow: 0 0 0 45px rgba(20, 129, 187, .09), 0 0 0 90px rgba(30, 120, 187, .06)
+        }
+
+        .sales-tax-page .art-paper {
+            position: absolute;
+            inset: 18% 23% 15% 19%;
+            background: #fff;
+            border-radius: 16px;
+            transform: rotate(-7deg);
+            box-shadow: 0 25px 40px rgba(0, 0, 0, .2);
+            padding: 29px
+        }
+
+        .sales-tax-page .art-paper:after {
+            content: 'REVIEWED';
+            position: absolute;
+            right: -21px;
+            bottom: 26px;
+            border: 3px solid #3abfa9;
+            color: #199a85;
+            border-radius: 9px;
+            transform: rotate(-9deg);
+            font-size: 19px;
+            font-weight: 900;
+            padding: 7px 10px;
+            opacity: .92
+        }
+
+        .sales-tax-page .paper-title {
+            height: 9px;
+            background: #155d9d;
+            border-radius: 3px;
+            width: 56%;
+            margin-bottom: 29px
+        }
+
+        .sales-tax-page .paper-line {
+            height: 9px;
+            background: #cde8f3;
+            width: 80%;
+            border-radius: 4px;
+            margin: 15px 0
+        }
+
+        .sales-tax-page .paper-line.short {
+            width: 49%
+        }
+
+        .sales-tax-page .paper-line.long {
+            width: 95%
+        }
+
+        .sales-tax-page .art-float {
+            position: absolute;
+            color: #effeff;
+            background: #0da4be;
+            border: 1px solid #8fe3f1;
+            padding: 10px 15px;
+            border-radius: 12px;
+            font-weight: 760;
+            font-size: 12px;
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .16)
+        }
+
+        .sales-tax-page .art-float.a {
+            left: 6%;
+            top: 21%
+        }
+
+        .sales-tax-page .art-float.b {
+            right: 6%;
+            bottom: 10%
+        }
+
+        .sales-tax-page .art-float.c {
+            right: 6%;
+            top: 12%;
+            background: #fff;
+            color: #285578
+        }
+
+        /* Compliance */
+        .sales-tax-page .compliance {
+            background: linear-gradient(#f4faff, #fff)
+        }
+
+        .sales-tax-page .compliance-grid {
+            display: grid;
+            grid-template-columns: 1fr .78fr;
+            gap: 70px;
+            align-items: center
+        }
+
+        .sales-tax-page .calendar {
+            background: #fff;
+            border: 1px solid #deedf8;
+            box-shadow: var(--shadow);
+            border-radius: 25px;
+            padding: 33px
+        }
+
+        .sales-tax-page .cal-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 26px
+        }
+
+        .sales-tax-page .cal-top h3 {
+            margin: 0;
+            font-size: 22px
+        }
+
+        .sales-tax-page .cal-controls {
+            display: flex;
+            gap: 8px
+        }
+
+        .sales-tax-page .cal-controls button {
+            background: #f1f9fd;
+            border: 1px solid #d2ebf6;
+            border-radius: 9px;
+            padding: 8px 13px;
+            color: #315f80;
+            font-weight: 800
+        }
+
+        .sales-tax-page .cal-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px
+        }
+
+        .sales-tax-page .cal-grid span,
+.sales-tax-page .cal-grid button {
+            height: 42px;
+            display: grid;
+            place-items: center;
+            font-size: 12px;
+            border-radius: 8px
+        }
+
+        .sales-tax-page .cal-grid .wd {
+            color: #96adc0;
+            font-size: 10px;
+            font-weight: 840
+        }
+
+        .sales-tax-page .cal-grid button {
+            border: 1px solid transparent;
+            background: #f6faff;
+            color: #55728c
+        }
+
+        .sales-tax-page .cal-grid button.mark {
+            background: #def8ff;
+            border-color: #b4eaf6;
+            color: #0079a1;
+            font-weight: 800
+        }
+
+        .sales-tax-page .cal-grid button.selected {
+            background: #09b7d5;
+            color: white;
+            border-color: #03a9c5
+        }
+
+        .sales-tax-page .cal-bottom {
+            font-size: 11px;
+            margin-top: 20px;
+            color: #7894ab
+        }
+
+        .sales-tax-page .checklist {
+            display: grid;
+            gap: 15px;
+            margin-top: 31px
+        }
+
+        .sales-tax-page .checkline {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            padding: 14px 0;
+            border-bottom: 1px solid #e1edf5
+        }
+
+        .sales-tax-page .checkline .square {
+            width: 40px;
+            height: 40px;
+            background: #e2f8ff;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            color: #00a6c7;
+            font-size: 17px
+        }
+
+        .sales-tax-page .checkline strong {
+            font-size: 14px
+        }
+
+        .sales-tax-page .checkline small {
+            display: block;
+            margin-top: 5px;
+            color: #7891a8
+        }
+
+        .sales-tax-page .calendar-status {
+            background: #e8f7fc;
+            border-radius: 15px;
+            padding: 19px 23px;
+            margin-top: 28px;
+            border: 1px solid #c9e8f3;
+            font-size: 12px;
+            color: #335b7a
+        }
+
+        /* Example calculator */
+        .sales-tax-page .example {
+            background: #08264f;
+            color: #fff
+        }
+
+        .sales-tax-page .example:before {
+            content: "";
+            position: absolute;
+            left: -200px;
+            top: -280px;
+            height: 530px;
+            width: 530px;
+            border-radius: 50%;
+            border: 1px solid rgba(60, 212, 236, .2);
+            box-shadow: 0 0 0 65px rgba(22, 186, 228, .045), 0 0 0 130px rgba(45, 139, 227, .035)
+        }
+
+        .sales-tax-page .example-grid {
+            display: grid;
+            grid-template-columns: .75fr 1.25fr;
+            gap: 90px;
+            align-items: center
+        }
+
+        .sales-tax-page .example h2 {
+            color: white
+        }
+
+        .sales-tax-page .example p {
+            color: #afc9dc
+        }
+
+        .sales-tax-page .calc {
+            background: #fff;
+            border: 1px solid #bdddea;
+            border-radius: 25px;
+            padding: 34px;
+            color: #12335b;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, .22)
+        }
+
+        .sales-tax-page .calc-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            align-items: center;
+            border-bottom: 1px solid #deebf5;
+            padding-bottom: 19px;
+            margin-bottom: 24px
+        }
+
+        .sales-tax-page .calc-head h3 {
+            font-size: 19px;
+            margin: 0
+        }
+
+        .sales-tax-page .demo-pill {
+            background: #e4fbf8;
+            border-radius: 30px;
+            color: #009984;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 8px 11px
+        }
+
+        .sales-tax-page .calc-fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px
+        }
+
+        .sales-tax-page .field label {
+            display: block;
+            font-size: 11px;
+            color: #6e859d;
+            font-weight: 760;
+            margin-bottom: 9px
+        }
+
+        .sales-tax-page .field input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #dce9f2;
+            border-radius: 10px;
+            color: #153a65;
+            font-weight: 800;
+            background: #f8fcfe
+        }
+
+        .sales-tax-page .calc-breakdown {
+            border-radius: 15px;
+            background: #f0faff;
+            margin-top: 23px;
+            padding: 21px
+        }
+
+        .sales-tax-page .calc-breakdown .line {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            height: auto;
+            margin: 0;
+            padding: 10px 0;
+            background: transparent;
+            font-size: 13px;
+            color: #627e94
+        }
+
+        .sales-tax-page .calc-breakdown .line b {
+            color: #163e70
+        }
+
+        .sales-tax-page .calc-breakdown .line.total {
+            border-top: 1px solid #bfdde9;
+            margin-top: 10px;
+            padding-top: 18px;
+            font-weight: 800;
+            color: #10365f
+        }
+
+        .sales-tax-page .calc-breakdown .line.total b {
+            font-size: 27px;
+            color: #08aeca
+        }
+
+        .sales-tax-page .calc-bar {
+            background: #c8e5ed;
+            height: 9px;
+            border-radius: 50px;
+            overflow: hidden;
+            margin-top: 17px
+        }
+
+        .sales-tax-page .calc-bar span {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, #04c2d6, #246fea);
+            width: 84%;
+            transition: width .3s
+        }
+
+        .sales-tax-page .calc-note {
+            font-size: 11px;
+            color: #8097aa;
+            line-height: 1.7;
+            margin: 20px 0 0
+        }
+
+        .sales-tax-page .source-link {
+            text-decoration: underline;
+            text-underline-offset: 3px
+        }
+
+        /* Accountability */
+        .sales-tax-page .accountability {
+            background: #fff
+        }
+
+        .sales-tax-page .roles {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start
+        }
+
+        .sales-tax-page .role-cards {
+            display: grid;
+            gap: 13px
+        }
+
+        .sales-tax-page .role-item {
+            padding: 23px 26px;
+            border: 1px solid #dceaf3;
+            background: linear-gradient(120deg, #fff, #f8fcff);
+            border-radius: 17px;
+            display: flex;
+            gap: 19px;
+            align-items: start
+        }
+
+        .sales-tax-page .role-item .role-n {
+            font-size: 12px;
+            font-weight: 900;
+            color: #10a6c5;
+            border: 1px solid #bce7f6;
+            border-radius: 10px;
+            padding: 9px
+        }
+
+        .sales-tax-page .role-item h3 {
+            margin: 0 0 7px;
+            font-size: 18px
+        }
+
+        .sales-tax-page .role-item p {
+            font-size: 12px;
+            margin: 0
+        }
+
+        .sales-tax-page .scope-note {
+            background: #e9faff;
+            padding: 24px 29px;
+            border-radius: 18px;
+            border: 1px solid #ccecf7;
+            margin-top: 33px
+        }
+
+        .sales-tax-page .scope-note strong {
+            color: #0a4774
+        }
+
+        .sales-tax-page .scope-note p {
+            font-size: 12px;
+            margin: 7px 0 0
+        }
+
+        /* Related */
+        .sales-tax-page .related {
+            background: #f3faff
+        }
+
+        .sales-tax-page .related-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px
+        }
+
+        .sales-tax-page .related-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 22px;
+            border: 1px solid #dcecf5;
+            min-height: 262px;
+            box-shadow: 0 14px 40px rgba(18, 75, 123, .05);
+            display: flex;
+            flex-direction: column;
+            transition: transform .2s
+        }
+
+        .sales-tax-page .related-card:hover {
+            transform: translateY(-6px)
+        }
+
+        .sales-tax-page .related-card .rel-icon {
+            font-size: 29px;
+            width: 65px;
+            height: 65px;
+            border-radius: 17px;
+            background: #e5f9ff;
+            display: grid;
+            place-items: center;
+            margin-bottom: 25px
+        }
+
+        .sales-tax-page .related-card:nth-child(2) .rel-icon {
+            background: #e5fdf5
+        }
+
+        .sales-tax-page .related-card:nth-child(3) .rel-icon {
+            background: #eff0ff
+        }
+
+        .sales-tax-page .related-card h3 {
+            margin-bottom: 9px
+        }
+
+        .sales-tax-page .related-card p {
+            font-size: 13px;
+            flex: 1
+        }
+
+        .sales-tax-page .related-card .arrow-link {
+            font-size: 12px;
+            color: #0089c6;
+            font-weight: 830
+        }
+
+        /* FAQ + CTA */
+        .sales-tax-page .faq {
+            background: #fff
+        }
+
+        .sales-tax-page .faq-grid {
+            display: grid;
+            grid-template-columns: .7fr 1.3fr;
+            gap: 80px
+        }
+
+        .sales-tax-page .faq-list {
+            display: grid;
+            gap: 12px
+        }
+
+        .sales-tax-page .faq-list details {
+            border: 1px solid #dfeaf3;
+            border-radius: 13px;
+            background: #fff;
+            padding: 20px 24px
+        }
+
+        .sales-tax-page .faq-list details[open] {
+            background: #f3fbff;
+            border-color: #aee5f4
+        }
+
+        .sales-tax-page .faq-list summary {
+            list-style: none;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 770;
+            color: #173657;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .sales-tax-page .faq-list summary::-webkit-details-marker {
+            display: none
+        }
+
+        .sales-tax-page .faq-list summary:after {
+            content: '+';
+            color: #04b2cf;
+            font-size: 20px
+        }
+
+        .sales-tax-page .faq-list details[open] summary:after {
+            content: '−'
+        }
+
+        .sales-tax-page .faq-list p {
+            font-size: 13px;
+            margin: 13px 0 0
+        }
+
+        .sales-tax-page .cta-wrap {
+            padding: 0 0 75px
+        }
+
+        .sales-tax-page .cta-box {
+            padding: 55px 65px;
+            background: linear-gradient(110deg, #08295a, #067ba9);
+            color: #fff;
+            border-radius: 27px;
+            display: flex;
+            justify-content: space-between;
+            gap: 48px;
+            align-items: center;
+            position: relative;
+            overflow: hidden
+        }
+
+        .sales-tax-page .cta-box:after {
+            content: "";
+            width: 470px;
+            height: 470px;
+            border: 1px solid #1ddae0;
+            border-radius: 50%;
+            position: absolute;
+            right: -210px;
+            top: -240px;
+            box-shadow: 0 0 0 55px rgba(24, 165, 220, .075), 0 0 0 110px rgba(24, 165, 220, .035)
+        }
+
+        .sales-tax-page .cta-box>* {
+            position: relative;
+            z-index: 2
+        }
+
+        .sales-tax-page .cta-box h2 {
+            font-size: 35px;
+            color: white;
+            max-width: 590px;
+            margin: 0 0 12px;
+            font-weight: 800;
+        }
+
+        .sales-tax-page .cta-box p {
+            color: #c8e4f1;
+            font-size: 14px;
+            margin: 0
+        }
+
+        .sales-tax-page .footer {
+            background: #071a35;
+            padding: 55px 0 30px;
+            color: #c2d3e4
+        }
+
+        .sales-tax-page .footer-inner {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 50px
+        }
+
+        .sales-tax-page .footer-logo {
+            filter: brightness(0) invert(1);
+            width: 160px;
+            margin-bottom: 10px
+        }
+
+        .sales-tax-page .footer h4 {
+            color: #fff;
+            font-size: 13px;
+            margin-bottom: 15px
+        }
+
+        .sales-tax-page .footer p,
+.sales-tax-page .footer a {
+            font-size: 11px;
+            line-height: 1.9;
+            color: #a8c0d6
+        }
+
+        .sales-tax-page .footer a {
+            display: block;
+            margin-bottom: 7px
+        }
+
+        .sales-tax-page .footer a:hover {
+            color: #53deef
+        }
+
+        .sales-tax-page .footer-bottom {
+            border-top: 1px solid #1c3b5e;
+            margin-top: 36px;
+            padding-top: 22px;
+            color: #7f9db6;
+            font-size: 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px
+        }
+
+        .sales-tax-page .fade-enter {
+            animation: come .23s ease both
+        }
+
+        @keyframes come {
+            from {
+                opacity: .2;
+                transform: translateY(8px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @media(max-width:1080px) {
+            .sales-tax-page .nav-links {
+                gap: 18px
+            }
+
+            .sales-tax-page .container {
+                width: min(100% - 54px, 1232px)
+            }
+
+            .sales-tax-page .hero-main {
+                gap: 20px
+            }
+
+            .sales-tax-page .hero {
+                background-position: left center
+            }
+
+            .sales-tax-page .hero h1 {
+                font-size: 48px
+            }
+
+            .sales-tax-page .tax-document {
+                left: 11%;
+                width: 77%
+            }
+
+            .sales-tax-page .challenge-layout,
+.sales-tax-page .example-grid {
+                gap: 50px
+            }
+
+            .sales-tax-page .obligation-grid,
+.sales-tax-page .roles {
+                gap: 45px
+            }
+
+            .sales-tax-page .cap-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: repeat(3, auto)
+            }
+
+            .sales-tax-page .cap-card {
+                min-height: 210px
+            }
+
+            .sales-tax-page .cap-card.feature {
+                grid-row: span 2
+            }
+        }
+
+        @media(max-width:950px) and (min-width:791px) {
+            .sales-tax-page .hero-copy {
+                max-width: 470px
+            }
+
+            .sales-tax-page .hero h1 {
+                font-size: clamp(40px, 5vw, 46px)
+            }
+
+            .sales-tax-page .obligation-grid {
+                grid-template-columns: 1fr;
+                gap: 38px
+            }
+
+            .sales-tax-page .obligation-intro {
+                max-width: none
+            }
+
+            .sales-tax-page .obligation-menu {
+                max-width: 620px;
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:790px) {
+            .sales-tax-page .container {
+                width: calc(100% - 36px)
+            }
+
+            .sales-tax-page .nav {
+                height: 74px
+            }
+
+            .sales-tax-page .logo {
+                width: 155px
+            }
+
+            .sales-tax-page .nav-links {
+                display: none;
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 74px;
+                background: white;
+                padding: 22px 28px;
+                box-shadow: 0 16px 30px #14345820;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 18px
+            }
+
+            .sales-tax-page .nav-links.open {
+                display: flex
+            }
+
+            .sales-tax-page .menu-btn {
+                display: block
+            }
+
+            .sales-tax-page .nav .desktop-cta {
+                display: none
+            }
+
+            .sales-tax-page .section {
+                padding: 89px 0
+            }
+
+            .sales-tax-page .hero-main {
+                grid-template-columns: 1fr;
+                min-height: 700px;
+                padding: 52px 0 145px;
+                align-items: start
+            }
+
+            .sales-tax-page .hero {
+                min-height: 700px;
+                background-size: auto 480px;
+                background-position: 72% bottom
+            }
+
+            .sales-tax-page .hero:before {
+                background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, .97) 48%, rgba(255, 255, 255, .78) 70%, rgba(255, 255, 255, 0) 100%)
+            }
+
+            .sales-tax-page .hero h1 {
+                font-size: clamp(40px, 9vw, 57px)
+            }
+
+            .sales-tax-page .hero .desc {
+                font-size: 15px
+            }
+
+            .sales-tax-page .strip-inner {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 20px 0;
+                gap: 15px
+            }
+
+            .sales-tax-page .challenge-layout,
+.sales-tax-page .obligation-grid,
+.sales-tax-page .service-head,
+.sales-tax-page .workflow-stage,
+.sales-tax-page .compliance-grid,
+.sales-tax-page .example-grid,
+.sales-tax-page .roles,
+.sales-tax-page .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 45px
+            }
+
+            .sales-tax-page .obligations {
+                padding: 78px 0
+            }
+
+            .sales-tax-page .obligation-grid {
+                gap: 34px
+            }
+
+            .sales-tax-page .obligation-intro {
+                max-width: none
+            }
+
+            .sales-tax-page .obligation-menu {
+                grid-template-columns: 1fr;
+                max-width: 520px
+            }
+
+            .sales-tax-page .concept-display {
+                min-height: 600px
+            }
+
+            .sales-tax-page .challenge-tile:nth-child(2),
+.sales-tax-page .challenge-tile:nth-child(4) {
+                margin-top: 0
+            }
+
+            .sales-tax-page .cap-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto
+            }
+
+            .sales-tax-page .cap-card.feature {
+                grid-column: 1/-1;
+                grid-row: auto;
+                min-height: 250px
+            }
+
+            .sales-tax-page .related-grid {
+                grid-template-columns: 1fr
+            }
+
+            .sales-tax-page .workflow-art {
+                height: 340px
+            }
+
+            .sales-tax-page .faq-grid {
+                gap: 22px
+            }
+
+            .sales-tax-page .cta-box {
+                padding: 44px 32px;
+                flex-direction: column;
+                align-items: start
+            }
+
+            .sales-tax-page .footer-inner {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .sales-tax-page .obligation-menu {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:520px) {
+            .sales-tax-page .btn {
+                padding: 14px 17px;
+                white-space: normal
+            }
+
+            .sales-tax-page .hero-actions {
+                gap: 10px
+            }
+
+            .sales-tax-page .hero-bullets {
+                gap: 9px 17px
+            }
+
+            .sales-tax-page .tax-document {
+                left: 13%;
+                top: 14%;
+                width: 76%;
+                padding: 19px 18px
+            }
+
+            .sales-tax-page .doc-title {
+                font-size: 19px
+            }
+
+            .sales-tax-page .doc-sub {
+                font-size: 10px;
+                margin-bottom: 12px
+            }
+
+            .sales-tax-page .doc-row {
+                font-size: 11px;
+                padding: 10px 0
+            }
+
+            .sales-tax-page .doc-row strong {
+                font-size: 12px
+            }
+
+            .sales-tax-page .doc-row.total strong {
+                font-size: 18px
+            }
+
+            .sales-tax-page .float-tag {
+                padding: 8px 11px
+            }
+
+            .sales-tax-page .float-tag strong {
+                font-size: 10px
+            }
+
+            .sales-tax-page .float-tag .tiny {
+                font-size: 8px
+            }
+
+            .sales-tax-page .float-tag.one {
+                right: 0;
+                top: 3%
+            }
+
+            .sales-tax-page .float-tag.two {
+                left: 1%;
+                bottom: 10%
+            }
+
+            .sales-tax-page .float-tag.three {
+                right: 0;
+                bottom: 0
+            }
+
+            .sales-tax-page .halo {
+                width: 300px;
+                height: 300px;
+                right: 3%;
+                top: 9%
+            }
+
+            .sales-tax-page .challenges-list,
+.sales-tax-page .cap-grid,
+.sales-tax-page .calc-fields {
+                grid-template-columns: 1fr
+            }
+
+            .sales-tax-page .obligations {
+                padding: 70px 0
+            }
+
+            .sales-tax-page .obligation-intro h2 {
+                font-size: clamp(35px, 9vw, 46px)
+            }
+
+            .sales-tax-page .obligation-menu {
+                padding-left: 32px
+            }
+
+            .sales-tax-page .obligation-tab {
+                gap: 9px;
+                padding: 8px 11px;
+                font-size: 13px
+            }
+
+            .sales-tax-page .obligation-tab .tab-icon {
+                width: 38px;
+                height: 38px;
+                flex-basis: 38px;
+                font-size: 20px
+            }
+
+            .sales-tax-page .concept-display {
+                min-height: 570px;
+                padding: 25px 20px;
+                border-radius: 27px
+            }
+
+            .sales-tax-page .concept-display h3 {
+                font-size: 27px
+            }
+
+            .sales-tax-page .concept-display p {
+                font-size: 14px
+            }
+
+            .sales-tax-page .concept-stages {
+                gap: 7px;
+                margin-top: 15px
+            }
+
+            .sales-tax-page .concept-stages span {
+                padding: 8px 10px;
+                font-size: 10px
+            }
+
+            .sales-tax-page .concept-map {
+                left: 3%;
+                right: 3%;
+                bottom: 8px;
+                width: 94%;
+                height: 240px
+            }
+
+            .sales-tax-page .map-callout {
+                padding: 9px 10px;
+                font-size: 9px
+            }
+
+            .sales-tax-page .map-callout.left {
+                left: 3%;
+                bottom: 14%
+            }
+
+            .sales-tax-page .map-callout.right {
+                right: 2%;
+                bottom: 27%
+            }
+
+            .sales-tax-page .challenge-tile:nth-child(5) {
+                grid-column: auto
+            }
+
+            .sales-tax-page .cap-card.feature {
+                grid-column: auto
+            }
+
+            .sales-tax-page .obligation-menu {
+                grid-template-columns: 1fr
+            }
+
+            .sales-tax-page .concept-display {
+                min-height: 570px;
+                padding: 25px 20px;
+                border-radius: 27px
+            }
+
+            .sales-tax-page .concept-display h3 {
+                font-size: 27px
+            }
+
+            .sales-tax-page .service-head {
+                margin-bottom: 30px
+            }
+
+            .sales-tax-page .calendar {
+                padding: 16px
+            }
+
+            .sales-tax-page .cal-grid {
+                gap: 3px
+            }
+
+            .sales-tax-page .cal-grid span,
+.sales-tax-page .cal-grid button {
+                height: 35px
+            }
+
+            .sales-tax-page .wf-btn {
+                height: 43px
+            }
+
+            .sales-tax-page .wf-rail {
+                gap: 4px
+            }
+
+            .sales-tax-page .workflow-art {
+                height: 290px
+            }
+
+            .sales-tax-page .art-paper {
+                padding: 18px
+            }
+
+            .sales-tax-page .art-float {
+                font-size: 9px
+            }
+
+            .sales-tax-page .cta-box h2 {
+                font-size: 27px
+            }
+
+            .sales-tax-page .footer-inner {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px
+            }
+
+            .sales-tax-page .footer-inner .brand-footer {
+                grid-column: span 2
+            }
+
+            .sales-tax-page .footer-bottom {
+                flex-direction: column
+            }
+
+            .sales-tax-page .calc {
+                padding: 22px
+            }
+
+            .sales-tax-page .example-grid {
+                gap: 26px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .sales-tax-page {
+                scroll-behavior: auto
+            }
+
+            .sales-tax-page *,
+.sales-tax-page *:before,
+.sales-tax-page *:after {
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important
+            }
+        }
+
+
+ .light {
+    background: transparent !important;
+}
+
+.hero {
+    background: none;
+    margin-top: 0;
+    padding: 0;
+}

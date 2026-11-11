@@ -66,6 +66,27 @@ export default function ContactPage() {
                 <span><ShieldCheck size={12} /> Thoughtful support</span>
               </div>
             </div>
+            <form id="inquiry" className="form" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
+              <h3>Start your inquiry</h3>
+              <p className="sub">Fields marked * are required.</p>
+              <div className="row">
+                <div className="field"><label htmlFor="name">Full Name *</label><input id="name" required placeholder="Your full name" /></div>
+                <div className="field"><label htmlFor="email">Business Email *</label><input id="email" type="email" required placeholder="you@company.com" /></div>
+              </div>
+              <div className="row">
+                <div className="field"><label htmlFor="co">Company Name <span style={{ fontWeight: 400, color: "#9aa5bd" }}>(optional)</span></label><input id="co" placeholder="Company / organization" /></div>
+                <div className="field"><label htmlFor="type">Inquiry Type *</label>
+                  <select id="type" required defaultValue=""><option value="" disabled>Select a category</option><option>General inquiry</option><option>Sales & partnerships</option><option>Customer support</option></select></div>
+              </div>
+              <div className="field"><label htmlFor="subj">Subject *</label><input id="subj" required placeholder="A short summary of your inquiry" /></div>
+              <div className="field"><label htmlFor="msg">Your Message *</label><textarea id="msg" required placeholder="Tell us a little about what you need..." /></div>
+              <label className="consent"><input type="checkbox" required /> <span>I agree that AI Finora may use the information I provide to respond to my inquiry, in accordance with the <Link href="/privacy" className="link">Privacy Policy</Link>.</span></label>
+              <div className="submit-row">
+                <button className="btn btn-dark" type="submit">Submit Inquiry <ArrowRight size={14} /></button>
+                <small>This design is a preview. No inquiry will be sent until a backend is connected.</small>
+              </div>
+              {sent && <p className="ok" role="status">Thanks — your inquiry was captured locally.</p>}
+            </form>
           </div>
         </section>
 
@@ -90,7 +111,7 @@ export default function ContactPage() {
         </section>
 
         {/* FORM */}
-        <section className="section tinted" id="inquiry">
+        <section className="section tinted">
           <div className="wrap split">
             <div>
               <div className="eyebrow">Send us a message</div>
@@ -103,27 +124,9 @@ export default function ContactPage() {
               <div className="callout"><b>Prefer a conversation?</b><br />You can also call <Link href="tel:+18283670905" className="link">(828) 367-0905</Link> or <Link href="/book" className="link">book a meeting</Link>.</div>
             </div>
 
-            <form className="form" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
-              <h3>Start your inquiry</h3>
-              <p className="sub">Fields marked * are required.</p>
-              <div className="row">
-                <div className="field"><label htmlFor="name">Full Name *</label><input id="name" required placeholder="Your full name" /></div>
-                <div className="field"><label htmlFor="email">Business Email *</label><input id="email" type="email" required placeholder="you@company.com" /></div>
-              </div>
-              <div className="row">
-                <div className="field"><label htmlFor="co">Company Name <span style={{ fontWeight: 400, color: "#9aa5bd" }}>(optional)</span></label><input id="co" placeholder="Company / organization" /></div>
-                <div className="field"><label htmlFor="type">Inquiry Type *</label>
-                  <select id="type" required defaultValue=""><option value="" disabled>Select a category</option><option>General inquiry</option><option>Sales & partnerships</option><option>Customer support</option></select></div>
-              </div>
-              <div className="field"><label htmlFor="subj">Subject *</label><input id="subj" required placeholder="A short summary of your inquiry" /></div>
-              <div className="field"><label htmlFor="msg">Your Message *</label><textarea id="msg" required placeholder="Tell us a little about what you need..." /></div>
-              <label className="consent"><input type="checkbox" required /> <span>I agree that AI Finora may use the information I provide to respond to my inquiry, in accordance with the <Link href="/privacy" className="link">Privacy Policy</Link>.</span></label>
-              <div className="submit-row">
-                <button className="btn btn-dark" type="submit">Submit Inquiry <ArrowRight size={14} /></button>
-                <small>This design is a preview. No inquiry will be sent until a backend is connected.</small>
-              </div>
-              {sent && <p className="ok" role="status">Thanks — your inquiry was captured locally.</p>}
-            </form>
+            <div className="contact-image">
+              <img src="/assets/contact-banner.png" alt="AI Finora contact illustration" />
+            </div>
           </div>
         </section>
 

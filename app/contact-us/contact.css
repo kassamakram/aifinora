@@ -27,7 +27,7 @@ main.contact-content .link{display:inline-flex;align-items:center;gap:8px;font-s
 
 main.contact-content .hero::before{display:none!important}
 /* hero */
-main.contact-content .hero{position:relative;overflow:hidden;background:#f1f6fc url("/assets/contact-main-banner.png") center/cover no-repeat;padding:110px 0 80px}
+main.contact-content .hero{position:relative;overflow:hidden;background:#f1f6fc;padding:60px 0 80px}
 main.contact-content .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
 main.contact-content .hero-actions{display:flex;gap:12px;margin-top:34px}
 main.contact-content .hero-meta{display:flex;gap:24px;margin-top:30px;font-size:10.5px;font-weight:700;color:var(--blue)}
@@ -61,6 +61,8 @@ main.contact-content .existing-customers{padding-top:120px}
 .note .ico{width:36px;height:36px;flex:none}
 .callout{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:12px;margin-top:14px}
 .form{background:#fff;border-radius:18px;padding:34px;box-shadow:0 30px 70px rgba(40,80,160,.12)}
+.contact-image{height:397px;min-height:320px;overflow:hidden;border-radius:18px;}
+.contact-image img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover}
 .form h3{font-size:20px;color:var(--navy)}
 .form .sub{font-size:12px;color:var(--muted);margin:6px 0 22px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -127,10 +129,6 @@ main.contact-content .faq-q{color:var(--navy);font-family: 'Plus Jakarta Sans' !
  main.contact-content .wrap{padding-right:20px;padding-left:20px}
  main.contact-content .hero{
    padding:112px 0 56px;
-   background-image:linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.78)),url("/assets/contact-main-banner.png");
-   background-position:center,right center;
-   background-size:cover,auto 100%;
-   background-repeat:no-repeat;
  }
  main.contact-content .grid3{grid-template-columns:minmax(0,1fr)}
  main.contact-content .hero .wrap{gap:0}
@@ -146,6 +144,7 @@ main.contact-content .faq-q{color:var(--navy);font-family: 'Plus Jakarta Sans' !
  main.contact-content .card{padding:22px}
  main.contact-content .card h3{margin-top:24px}
  main.contact-content .form{padding:24px}
+ main.contact-content .contact-image,main.contact-content .contact-image img{min-height:240px}
  main.contact-content .consent{align-items:flex-start}
  main.contact-content .consent input{flex:none;margin-top:3px}
  main.contact-content .submit-row{align-items:stretch;flex-direction:column;gap:12px}

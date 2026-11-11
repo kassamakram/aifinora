@@ -174,6 +174,8 @@ export default function Header() {
                                 ? "/ask-finora"
                                 : service.slug === "amazon-reconciliation"
                                   ? "/amazon-reconciliation"
+                                   : service.slug === "sales-tax-filing"
+                                  ? "/sales-tax-filing"
                                 : service.slug === "month-end-close-automation"
                                   ? "/month-end-close-automation"
                                 : service.slug === "financial-dashboards-and-insights"
@@ -189,6 +191,7 @@ export default function Header() {
                                   : service.slug === "cash-flow-management"
                                     ? "/cash-flow-management"
                                   : `/services#${service.slug}`
+                                  
                             }
                             onClick={closeMobileMenu}
                           >
