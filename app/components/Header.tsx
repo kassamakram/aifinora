@@ -172,6 +172,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "property-management-accounting"
+                                  ? "/property-management-accounting"
                                  : service.slug === "insurance-reconciliation"
                                   ? "/insurance-reconciliation"
                                   : service.slug === "e-commerce-inventory-management"
