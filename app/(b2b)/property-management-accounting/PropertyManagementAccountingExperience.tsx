@@ -633,7 +633,6 @@ export default function PropertyManagementAccounting() {
     renderPortfolio();
 
     /* ---- statement ---- */
-    const statementKeys = ["rent", "maintenance", "utilities", "vendors", "insurance"] as const;
     let currentStatement: {
       property: string;
       period: "oct" | "sep";
@@ -655,13 +654,30 @@ export default function PropertyManagementAccounting() {
 
       const property = propertyEl.value;
       const period = periodSel.value as "oct" | "sep";
-      const rows = summaries(period, property);
 
-      const d = Object.fromEntries(statementKeys.map((k) => [k, sum(rows, k)])) as Record<
-        (typeof statementKeys)[number],
-        number
-      >;
-      const costs = sum(rows, "costs");
+      // Derive totals directly from PROPERTIES (PropertyPeriod fields),
+      // since summaries() rows do not carry the expense breakdown.
+      const selectedProps =
+        property === "all"
+          ? Object.values(PROPERTIES)
+          : PROPERTIES[property]
+            ? [PROPERTIES[property]]
+            : [];
+
+      const d = selectedProps.reduce(
+        (acc, prop) => {
+          const p = prop[period];
+          acc.rent += p.rent;
+          acc.maintenance += p.maintenance;
+          acc.utilities += p.utilities;
+          acc.vendors += p.vendors;
+          acc.insurance += p.insurance;
+          return acc;
+        },
+        { rent: 0, maintenance: 0, utilities: 0, vendors: 0, insurance: 0 },
+      );
+
+      const costs = d.maintenance + d.utilities + d.vendors + d.insurance;
       const noi = d.rent - costs;
       currentStatement = { property, period, ...d, costs, noi };
 
