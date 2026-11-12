@@ -53,7 +53,7 @@ const serviceGroups = [
       },
       {
         name: "Insurance and Mortgage Loan Accounting",
-        slug: "insurance-and-mortgage-loan-accounting",
+        slug: "insurance-mortgage-loan-accounting",
       },
       {
         name: "Real Estate Business Wealth Management",
@@ -172,6 +172,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "insurance-mortgage-loan-accounting"
+                                  ? "/insurance-mortgage-loan-accounting"
                                 : service.slug === "property-management-accounting"
                                   ? "/property-management-accounting"
                                  : service.slug === "insurance-reconciliation"

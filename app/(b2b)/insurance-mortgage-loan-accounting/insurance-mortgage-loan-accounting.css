@@ -1,0 +1,2221 @@
+/* ==========================================================================
+   Insurance & Mortgage Loan Accounting — scoped styles (imla- prefix)
+   ========================================================================== */
+
+.imla-root {
+  --imla-ink: #0b214a;
+  --imla-ink2: #172e56;
+  --imla-navy: #071b3e;
+  --imla-navy2: #092954;
+  --imla-cyan: #02c6df;
+  --imla-blue: #087bdd;
+  --imla-bright: #0aaed5;
+  --imla-ice: #eef9fc;
+  --imla-mist: #f6fafc;
+  --imla-mute: #5d7894;
+  --imla-line: #d9e9f2;
+  --imla-white: #fff;
+  --imla-shadow: 0 24px 60px rgba(11, 48, 91, 0.1);
+  --imla-shadow2: 0 12px 34px rgba(5, 43, 78, 0.1);
+  --imla-r: 22px;
+
+  font-family: "DM Sans", "Manrope", Arial, sans-serif;
+  color: var(--imla-ink);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+.imla-root * {
+  box-sizing: border-box;
+}
+
+.imla-root {
+  scroll-behavior: smooth;
+}
+
+.imla-root a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.imla-root button,
+.imla-root input {
+  font: inherit;
+}
+
+.imla-root button {
+  cursor: pointer;
+}
+
+.imla-root button:focus-visible,
+.imla-root a:focus-visible,
+.imla-root input:focus-visible,
+.imla-root summary:focus-visible {
+  outline: 3px solid #05c4e0;
+  outline-offset: 3px;
+}
+
+.imla-root p {
+  line-height: 1.8;
+}
+
+.imla-i {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.imla-sprite {
+  pointer-events: none;
+}
+
+.imla-wrap {
+  width: min(1350px, calc(100% - 80px));
+  margin: auto;
+}
+
+.imla-section {
+  padding: 130px 0;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Eyebrow */
+.imla-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #096eac;
+  text-transform: uppercase;
+}
+.imla-eyebrow.imla-center {
+  justify-content: center;
+}
+.imla-eyebrow.imla-eyebrow-light {
+  color: #c2e9fb;
+}
+.imla-eyebrow.imla-eyebrow-muted {
+  color: #4297be;
+}
+
+.imla-dash {
+  height: 2px;
+  width: 29px;
+  display: inline-block;
+  background: var(--imla-cyan);
+  border-radius: 4px;
+}
+
+.imla-text-aqua {
+  color: var(--imla-cyan);
+}
+
+.imla-root h1,
+.imla-root h2,
+.imla-root h3,
+.imla-root p {
+  margin-top: 0;
+}
+
+.imla-root h1 {
+  font-size: clamp(43px, 5.1vw, 80px);
+  letter-spacing: -4.3px;
+  line-height: 1.095;
+  font-weight: 800;
+}
+.imla-root h2 {
+  font-size: clamp(36px, 3.6vw, 55px);
+  letter-spacing: -2.5px;
+  line-height: 1.17;
+  font-weight: 800;
+}
+.imla-root h3 {
+  letter-spacing: -0.7px;
+}
+.imla-root p {
+  color: var(--imla-mute);
+  font-size: 16px;
+}
+
+/* Buttons */
+.imla-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 10px;
+  min-height: 52px;
+  padding: 0 23px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: transform 0.25s, background 0.25s, box-shadow 0.25s, color 0.25s;
+}
+.imla-btn:hover {
+  transform: translateY(-3px);
+}
+.imla-btn-small {
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 13px;
+}
+.imla-btn-primary {
+  background: linear-gradient(112deg, #00d4dc, #0875ef);
+  color: white;
+  box-shadow: 0 12px 24px rgba(0, 170, 220, 0.22);
+}
+.imla-btn-primary:hover {
+  box-shadow: 0 17px 35px rgba(0, 150, 220, 0.3);
+}
+.imla-btn-ink {
+  color: white;
+  background: #0b254c;
+}
+.imla-btn-ink:hover {
+  background: #125889;
+}
+.imla-btn-outline {
+  border-color: #bed6e9;
+  background: #fff;
+  color: #0a2a51;
+}
+.imla-btn-outline:hover {
+  border-color: #07bede;
+  box-shadow: 0 8px 22px rgba(0, 134, 185, 0.08);
+}
+.imla-btn-ghost {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.26);
+}
+.imla-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------------- Hero ---------------- */
+.imla-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 760px;
+  padding: 44px 0 48px;
+  background: #f7fcff url("/assets/insurance-and-mortgage-loan-accounting-banner.png") center / cover no-repeat;
+}
+.imla-hero-wrap {
+  position: relative;
+  z-index: 1;
+}
+.imla-hero-top {
+  width: 56%;
+  max-width: 650px;
+  margin: 0;
+  text-align: left;
+}
+.imla-hero-top .imla-eyebrow {
+  justify-content: flex-start;
+  gap: 12px;
+  color: #0c2e59;
+  letter-spacing: 1.4px;
+  font-size: 11px;
+}
+.imla-hero-top h1 {
+  margin: 22px 0 18px;
+  max-width: 650px;
+  font-size: clamp(36px, 3.8vw, 49px);
+  letter-spacing: -1.8px;
+  line-height: 1.13;
+}
+.imla-lede {
+  font-size: 16px;
+  max-width: 580px;
+  margin: 0 0 27px;
+  color: #56718e;
+  line-height: 1.55;
+}
+.imla-hero-features {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  max-width: 610px;
+  margin: 0 0 35px;
+}
+.imla-hero-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 17px;
+  border-right: 1px solid #dcebf4;
+  color: #152e53;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.imla-hero-feature:first-child {
+  padding-left: 0;
+}
+.imla-hero-feature:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+.imla-hero-feature-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 11px;
+  background: #edf8fc;
+  color: #0876bd;
+}
+.imla-hero-feature-icon .imla-i {
+  width: 23px;
+  height: 23px;
+}
+.imla-hero-actions {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.imla-hero-actions .imla-btn-primary {
+  color: #fff;
+  background: linear-gradient(110deg, #07518e, #08294f);
+  box-shadow: 0 12px 24px rgba(8, 48, 87, 0.18);
+}
+.imla-hero-actions .imla-btn-primary:hover {
+  background: linear-gradient(110deg, #0864a9, #0b3765);
+  box-shadow: 0 16px 30px rgba(8, 48, 87, 0.24);
+}
+.imla-hero-play-icon {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.imla-hero-play-icon .imla-i {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  stroke-width: 1;
+}
+
+/* ---------------- Blueprint ---------------- */
+.imla-blueprint-section {
+  padding: 46px 0 62px;
+  background: #f2fbfd;
+}
+.imla-hero-blueprint {
+  background: #fff;
+  border: 1px solid #c7e6f2;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 25px 75px rgba(8, 63, 109, 0.13);
+  position: relative;
+  max-width: 1350px;
+  margin-inline: auto;
+}
+.imla-hero-blueprint::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, rgba(0, 195, 228, 0.045), transparent 45%, rgba(31, 123, 218, 0.05));
+}
+.imla-blueprint-topline,
+.imla-blueprint-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 30px;
+  background: #f5fbfe;
+  gap: 16px;
+}
+.imla-blueprint-topline {
+  border-bottom: 1px solid #e0eff6;
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  color: #386180;
+}
+.imla-blueprint-topline > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.imla-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #19cfba;
+  box-shadow: 0 0 0 5px rgba(25, 207, 186, 0.12);
+}
+.imla-track-grid {
+  display: grid;
+  grid-template-columns: 1fr 110px 1fr;
+  align-items: stretch;
+  padding: 27px;
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+.imla-track {
+  border-radius: 20px;
+  padding: 29px 28px 25px;
+  min-height: 255px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.imla-track:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 32px rgba(0, 75, 135, 0.09);
+}
+.imla-track-policy {
+  background: linear-gradient(140deg, #e7faff, #f4fcff);
+  border: 1px solid #c2ebf4;
+}
+.imla-track-loan {
+  background: linear-gradient(140deg, #f0f5ff, #f9fbff);
+  border: 1px solid #d1e2fb;
+}
+.imla-track-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.imla-track-number {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #4c84a3;
+  font-weight: 700;
+}
+.imla-simple-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  color: #049bcc;
+  background: white;
+  border: 1px solid #cae9f7;
+}
+.imla-simple-icon .imla-i {
+  height: 23px;
+  width: 23px;
+}
+.imla-track h3 {
+  font-size: 24px;
+  margin: 19px 0 7px;
+}
+.imla-track p {
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 370px;
+}
+.imla-track-rows {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid #cde5ee;
+  margin-top: 17px;
+}
+.imla-track-rows > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #d9ebf3;
+  font-size: 12px;
+  color: #6a829b;
+}
+.imla-track-rows b {
+  color: #143059;
+}
+.imla-pill-green {
+  color: #04876e !important;
+}
+.imla-pill-cyan {
+  color: #029fbc !important;
+}
+.imla-track-junction {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.imla-junction-line {
+  position: absolute;
+  width: 100%;
+  border-top: 1.5px dashed #26b8d9;
+}
+.imla-junction-core {
+  width: 57px;
+  height: 57px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  background: linear-gradient(135deg, #05cada, #0074ce);
+  color: white;
+  box-shadow: 0 12px 23px rgba(0, 166, 216, 0.24);
+  transform: rotate(45deg);
+}
+.imla-junction-core .imla-i {
+  transform: rotate(-45deg);
+  width: 26px;
+  height: 26px;
+}
+.imla-junction-caption {
+  position: absolute;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+  color: #1a759c;
+  text-align: center;
+  bottom: 24px;
+}
+.imla-blueprint-footer {
+  border-top: 1px solid #dfedf5;
+  flex-wrap: wrap;
+}
+.imla-bf-caption {
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.imla-bf-caption .imla-i {
+  color: #06afcc;
+}
+.imla-bf-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.imla-bf-chips span {
+  font-size: 11px;
+  padding: 7px 10px;
+  background: #fff;
+  border: 1px solid #d4e9f2;
+  border-radius: 50px;
+  color: #4e748e;
+}
+.imla-hero-endnote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding-top: 28px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #62849a;
+  font-weight: 700;
+}
+.imla-mini-line {
+  height: 3px;
+  width: 3px;
+  background: #09c2d9;
+  border-radius: 50%;
+}
+
+/* ---------------- Section intros ---------------- */
+.imla-section-intro {
+  margin-bottom: 52px;
+}
+.imla-section-intro.imla-center {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 58px;
+}
+.imla-section-intro.imla-center p {
+  margin: 0 auto;
+}
+.imla-section-intro h2 {
+  margin: 13px 0;
+}
+.imla-section-intro p {
+  margin-bottom: 0;
+}
+.imla-section-intro-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  align-items: end;
+  gap: 90px;
+}
+.imla-section-intro-split > p {
+  max-width: 390px;
+  align-self: center;
+  margin-top: 22px;
+}
+
+/* ---------------- Challenges ---------------- */
+.imla-challenges {
+  background: #061c3c;
+  color: white;
+  overflow: hidden;
+}
+.imla-challenges::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 10% 90%, rgba(0, 168, 211, 0.16), transparent 35%),
+    radial-gradient(circle at 100% 0%, rgba(5, 126, 214, 0.2), transparent 45%);
+}
+.imla-challenges-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.1fr;
+  gap: 110px;
+  position: relative;
+}
+.imla-challenge-copy {
+  position: sticky;
+  top: 115px;
+  align-self: start;
+}
+.imla-challenge-copy h2 {
+  margin: 19px 0 20px;
+}
+.imla-challenge-copy p {
+  color: #afc5db;
+}
+.imla-challenge-quote {
+  margin-top: 37px;
+  border-left: 2px solid #00d6e9;
+  padding: 7px 0 6px 25px;
+}
+.imla-small-tag {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #1de0f4;
+  font-weight: 700;
+  margin-bottom: 11px;
+}
+.imla-challenge-quote strong {
+  display: block;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+.imla-challenge-quote p {
+  font-size: 14px;
+  margin: 0;
+}
+.imla-challenge-list {
+  display: grid;
+  gap: 15px;
+}
+.imla-challenge-item {
+  display: grid;
+  grid-template-columns: 47px 1fr 19px;
+  align-items: center;
+  gap: 19px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(153, 219, 248, 0.16);
+  padding: 25px;
+  border-radius: 17px;
+  color: #ecf8ff;
+  transition: transform 0.25s, border-color 0.25s, background 0.25s;
+}
+.imla-challenge-item:hover {
+  transform: translateX(5px);
+  border-color: rgba(5, 223, 236, 0.45);
+}
+.imla-challenge-item.imla-is-active {
+  background: linear-gradient(95deg, rgba(5, 152, 190, 0.24), rgba(25, 69, 127, 0.21));
+  border-color: #09afc9;
+}
+.imla-challenge-num {
+  display: grid;
+  place-items: center;
+  background: rgba(21, 198, 230, 0.15);
+  border: 1px solid rgba(38, 192, 225, 0.28);
+  color: #2ee9f2;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.imla-challenge-item b {
+  font-size: 17px;
+  display: block;
+  margin-bottom: 7px;
+}
+.imla-challenge-item small {
+  font-size: 13px;
+  color: #9dbee0;
+}
+.imla-challenge-item > .imla-i {
+  color: #26d8ef;
+}
+
+/* ---------------- Scope ---------------- */
+.imla-scope-section {
+  background: #fff;
+}
+.imla-scope-switch {
+  display: inline-flex;
+  padding: 6px;
+  background: #f1f8fc;
+  border: 1px solid #d7eaf3;
+  border-radius: 14px;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+.imla-scope-tab {
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #4b718c;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 15px 22px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  transition: 0.25s;
+}
+.imla-scope-tab:hover {
+  color: #05668d;
+}
+.imla-scope-tab.imla-active {
+  background: #09294c;
+  color: #fff;
+  box-shadow: 0 8px 16px rgba(2, 39, 78, 0.14);
+}
+.imla-scope-display {
+  display: grid;
+  grid-template-columns: 0.87fr 1.13fr;
+  background: linear-gradient(105deg, #eaf9fc, #f9fcff);
+  border: 1px solid #daedf5;
+  border-radius: 25px;
+  overflow: hidden;
+  min-height: 355px;
+}
+.imla-scope-orb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 355px;
+  overflow: hidden;
+  background: radial-gradient(circle, rgba(9, 203, 227, 0.14) 0 25%, transparent 25.2%),
+    radial-gradient(circle, transparent 0 39%, rgba(11, 160, 214, 0.32) 39.2%, transparent 39.7%),
+    radial-gradient(circle, transparent 0 55%, rgba(11, 160, 214, 0.16) 55.3%, transparent 55.8%);
+}
+.imla-scope-orb-inner {
+  width: 130px;
+  height: 130px;
+  border-radius: 38px;
+  background: linear-gradient(145deg, #fff, #d8f8fd);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 20px 35px rgba(0, 135, 191, 0.15);
+  transform: rotate(-9deg);
+}
+.imla-scope-orb-inner > .imla-i {
+  height: 58px;
+  width: 58px;
+  transform: rotate(9deg);
+  color: #049fd0;
+  stroke-width: 1.35;
+}
+.imla-orbit-label {
+  position: absolute;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  background: #fff;
+  border: 1px solid #d1edf3;
+  padding: 9px 14px;
+  border-radius: 100px;
+  color: #3d7f9d;
+  box-shadow: 0 8px 18px rgba(0, 108, 164, 0.09);
+}
+.imla-orbit-label-a {
+  top: 66px;
+  left: 15%;
+}
+.imla-orbit-label-b {
+  right: 15%;
+  top: 46%;
+}
+.imla-orbit-label-c {
+  bottom: 68px;
+  left: 22%;
+}
+.imla-scope-info {
+  background: #fff;
+  padding: 55px 55px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.imla-scope-info h3 {
+  font-size: 31px;
+  margin: 15px 0 12px;
+  line-height: 1.25;
+}
+.imla-scope-info p {
+  font-size: 15px;
+}
+.imla-mini-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 17px 0;
+}
+.imla-mini-feature-grid > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #235272;
+  padding: 11px;
+  background: #f4fbfe;
+  border-radius: 10px;
+}
+.imla-mini-feature-grid .imla-i {
+  color: #00b2ca;
+  width: 16px;
+}
+.imla-scope-note {
+  font-size: 12px;
+  color: #7790a7;
+  border-top: 1px solid #e6eef3;
+  padding-top: 16px;
+  margin-top: 12px;
+}
+
+/* ---------------- Capabilities ---------------- */
+.imla-caps-section {
+  background: #eff9fc;
+}
+.imla-caps-shell {
+  padding: 13px;
+  background: #fff;
+  border: 1px solid #d5ebf4;
+  border-radius: 26px;
+  box-shadow: var(--imla-shadow);
+  display: grid;
+  grid-template-columns: 295px 1fr;
+  gap: 12px;
+}
+.imla-caps-menu {
+  padding: 14px 9px;
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+.imla-caps-choice {
+  display: grid;
+  grid-template-columns: 31px 1fr 16px;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  width: 100%;
+  padding: 17px 14px;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #436887;
+  transition: 0.25s;
+}
+.imla-caps-choice:hover {
+  background: #f3fafc;
+  transform: translateX(3px);
+}
+.imla-caps-choice.imla-active {
+  color: #052f54;
+  background: linear-gradient(96deg, #d6f8fb, #e9f6ff);
+  border-color: #8de2ec;
+}
+.imla-caps-choice-no {
+  font-size: 11px;
+  color: #0cabcc;
+}
+.imla-caps-choice > .imla-i {
+  height: 15px;
+  width: 15px;
+}
+.imla-caps-main {
+  padding: 42px 45px 25px;
+  background: linear-gradient(135deg, #f7fcff, #eafaff);
+  border-radius: 19px;
+  min-width: 0;
+}
+.imla-caps-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.imla-caps-header h3 {
+  font-size: 30px;
+  margin: 12px 0 8px;
+}
+.imla-caps-header p {
+  margin-bottom: 15px;
+  max-width: 510px;
+  font-size: 14px;
+}
+.imla-caps-icon {
+  display: grid;
+  place-items: center;
+  background: #c8f5fa;
+  color: #069fc0;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  transform: rotate(9deg);
+}
+.imla-caps-icon > .imla-i {
+  transform: rotate(-9deg);
+  width: 23px;
+  height: 23px;
+}
+.imla-caps-register {
+  background: white;
+  border: 1px solid #dce9f2;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 22px rgba(23, 92, 150, 0.05);
+}
+.imla-register-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 18px;
+  border-bottom: 1px solid #e5f0f6;
+  font-size: 14px;
+}
+.imla-sample-label {
+  background: #e4f9fd;
+  color: #1288a9;
+  font-size: 10px;
+  padding: 6px 8px;
+  border-radius: 50px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.imla-caps-register table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.imla-caps-register th,
+.imla-caps-register td {
+  text-align: left;
+  padding: 13px 17px;
+  border-bottom: 1px solid #edf3f6;
+}
+.imla-caps-register th {
+  font-size: 11px;
+  color: #7d95aa;
+  font-weight: 700;
+}
+.imla-caps-register tbody tr:last-child td {
+  border: 0;
+}
+.imla-status {
+  font-size: 11px;
+  padding: 6px 9px;
+  border-radius: 50px;
+  font-weight: 700;
+}
+.imla-status.imla-good {
+  background: #dff9ef;
+  color: #059b73;
+}
+.imla-status.imla-warn {
+  background: #fff1dc;
+  color: #b0780e;
+}
+.imla-caps-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 13px;
+  padding-top: 19px;
+  font-size: 11px;
+  color: #6d8ba5;
+}
+.imla-caps-foot > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.imla-caps-foot .imla-i {
+  color: #03b9cd;
+  width: 15px;
+}
+
+/* ---------------- Workflow ---------------- */
+.imla-workflow-section {
+  background: linear-gradient(110deg, #071e41, #0b2d56);
+  color: #fff;
+  overflow: clip;
+}
+.imla-workflow-section::before {
+  content: "";
+  position: absolute;
+  width: 850px;
+  height: 850px;
+  border: 1px solid rgba(0, 192, 220, 0.1);
+  border-radius: 50%;
+  top: -260px;
+  right: -450px;
+}
+.imla-workflow-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr;
+  gap: 100px;
+  align-items: start;
+}
+.imla-workflow-side {
+  position: sticky;
+  top: 118px;
+}
+.imla-workflow-side .imla-eyebrow {
+  color: #8cdbea;
+}
+.imla-workflow-side h2 {
+  margin: 20px 0;
+}
+.imla-workflow-side p {
+  color: #b4c9df;
+}
+.imla-workflow-progress {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 25px;
+  margin-top: 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cce1ef;
+  font-size: 12px;
+}
+.imla-workflow-progress-bar {
+  height: 4px;
+  width: 180px;
+  background: rgba(180, 217, 238, 0.17);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.imla-workflow-progress-bar span {
+  display: block;
+  width: 20%;
+  height: 100%;
+  background: #00e1e9;
+  transition: width 0.3s;
+}
+.imla-workflow-progress > b {
+  color: #36e2f0;
+}
+.imla-workflow-pills {
+  display: flex;
+  gap: 8px;
+  margin-top: 22px;
+}
+.imla-workflow-pills button {
+  border: 1px solid rgba(255, 255, 255, 0.19);
+  color: #b9d9e6;
+  background: transparent;
+  width: 40px;
+  height: 37px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.imla-workflow-pills button.imla-active,
+.imla-workflow-pills button:hover {
+  color: #071d3a;
+  background: #11d4e5;
+  border-color: #11d4e5;
+}
+.imla-workflow-cards {
+  display: grid;
+  gap: 26px;
+  padding: 10px 0;
+}
+.imla-workflow-card {
+  scroll-margin-top: 110px;
+  padding: 28px 31px 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(127, 201, 234, 0.2);
+  background: rgba(255, 255, 255, 0.055);
+  min-height: 244px;
+  transition: transform 0.3s, border 0.3s, background 0.3s;
+}
+.imla-workflow-card:hover,
+.imla-workflow-card.imla-in-view {
+  transform: translateY(-3px);
+  border-color: rgba(49, 227, 239, 0.73);
+  background: rgba(17, 162, 200, 0.11);
+}
+.imla-wf-meta {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: #79aeca;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.imla-wf-meta span {
+  background: rgba(4, 196, 230, 0.15);
+  padding: 8px;
+  border-radius: 8px;
+  color: #3fd9ee;
+}
+.imla-wf-body {
+  display: flex;
+  gap: 17px;
+  margin: 28px 0;
+}
+.imla-wf-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 51px;
+  height: 51px;
+  border-radius: 14px;
+  color: #00e4e8;
+  background: rgba(1, 189, 216, 0.12);
+  border: 1px solid rgba(0, 216, 234, 0.27);
+}
+.imla-wf-body h3 {
+  font-size: 23px;
+  margin: 0 0 10px;
+}
+.imla-wf-body p {
+  font-size: 14px;
+  color: #b2cce2;
+  margin: 0;
+}
+.imla-wf-line {
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  padding-top: 17px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 12px;
+}
+.imla-wf-line span {
+  color: #65d8e6;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+.imla-wf-line b {
+  font-weight: 600;
+  color: #d4e6f0;
+}
+
+/* ---------------- Policy ---------------- */
+.imla-policy-section {
+  background: #fff;
+}
+.imla-policy-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 25px;
+}
+.imla-policy-rail {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.imla-policy-choice {
+  background: #f4f9fc;
+  border: 1px solid #e0edf3;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 32px 1fr 28px;
+  align-items: center;
+  gap: 13px;
+  padding: 19px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #3b5b78;
+  transition: transform 0.25s, background 0.25s;
+}
+.imla-policy-choice:hover {
+  transform: translateX(4px);
+}
+.imla-policy-choice > .imla-i {
+  color: #09afcf;
+}
+.imla-policy-choice span {
+  text-align: right;
+  color: #8bacc1;
+  font-size: 11px;
+}
+.imla-policy-choice.imla-active {
+  background: linear-gradient(100deg, #093660, #00537b);
+  border-color: #027cba;
+  color: white;
+}
+.imla-policy-choice.imla-active .imla-i,
+.imla-policy-choice.imla-active span {
+  color: #4cdef1;
+}
+.imla-policy-stage {
+  padding: 42px;
+  border-radius: 23px;
+  background: linear-gradient(132deg, #06264c, #06517a);
+  box-shadow: 0 22px 50px rgba(0, 79, 131, 0.2);
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+.imla-policy-stage::before {
+  content: "";
+  position: absolute;
+  right: -100px;
+  top: -120px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(0, 228, 241, 0.24);
+  border-radius: 50%;
+}
+.imla-policy-stage-head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
+  position: relative;
+}
+.imla-policy-stage-head h3 {
+  font-size: 30px;
+  margin: 8px 0 20px;
+}
+.imla-stage-overline {
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #6de9ef;
+  font-size: 11px;
+}
+.imla-chip-white {
+  font-size: 11px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #c8edf2;
+}
+.imla-policy-flow {
+  display: flex;
+  align-items: stretch;
+  gap: 9px;
+  margin: 17px 0 23px;
+  position: relative;
+}
+.imla-policy-flow-node {
+  border: 1px solid rgba(162, 223, 247, 0.23);
+  background: rgba(255, 255, 255, 0.075);
+  border-radius: 14px;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 23px 18px;
+}
+.imla-policy-flow-node > .imla-i {
+  color: #23e1e8;
+  width: 24px;
+  height: 24px;
+}
+.imla-policy-flow-node b {
+  font-size: 14px;
+}
+.imla-policy-flow-node small {
+  font-size: 12px;
+  color: #b1d9e9;
+}
+.imla-node-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #8acde2;
+}
+.imla-flow-arrow {
+  display: grid;
+  place-items: center;
+  color: #25dff1;
+}
+.imla-policy-description {
+  font-size: 13px;
+  color: #bfdeeb;
+  margin: 0;
+  border-left: 2px solid #28e8ee;
+  padding-left: 15px;
+  position: relative;
+}
+
+/* ---------------- Calculator ---------------- */
+.imla-schedule-section {
+  background: #f2f9fc;
+}
+.imla-schedule-workspace {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 0;
+  background: #fff;
+  border: 1px solid #dbeaf2;
+  border-radius: 24px;
+  box-shadow: var(--imla-shadow);
+  overflow: hidden;
+}
+.imla-calc-side {
+  padding: 34px;
+  background: #09264b;
+  color: #fff;
+}
+.imla-calc-heading {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  color: #65e2ed;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.imla-calc-heading .imla-i {
+  width: 22px;
+  height: 22px;
+}
+.imla-calc-side label {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 18px 0 8px;
+}
+.imla-calc-side label small {
+  font-size: 11px;
+  color: #9dc8da;
+}
+.imla-input-wrap {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(169, 215, 242, 0.32);
+  border-radius: 10px;
+  color: #9de3f4;
+  overflow: hidden;
+}
+.imla-input-wrap:focus-within {
+  border-color: #21d4e6;
+}
+.imla-input-wrap span {
+  padding: 0 15px;
+  font-size: 13px;
+}
+.imla-input-wrap input {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  outline: none;
+  padding: 13px;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 700;
+  min-width: 0;
+}
+.imla-input-wrap input::-webkit-inner-spin-button {
+  opacity: 0.5;
+}
+.imla-calc-divider {
+  height: 1px;
+  background: rgba(214, 240, 252, 0.17);
+  margin: 29px 0 20px;
+}
+.imla-calc-assumptions {
+  display: flex;
+  gap: 12px;
+}
+.imla-calc-assumptions .imla-i {
+  color: #4bdbec;
+  width: 21px;
+  height: 21px;
+}
+.imla-calc-assumptions p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #bdd6e7;
+  margin: 0;
+}
+.imla-text-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  background: transparent;
+  color: #29d7ed;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 25px;
+  padding: 0;
+}
+.imla-text-button .imla-i {
+  height: 16px;
+  width: 16px;
+}
+.imla-calc-main {
+  padding: 35px 35px 28px;
+  min-width: 0;
+}
+.imla-calc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.imla-calc-top h3 {
+  font-size: 25px;
+  margin: 6px 0 0;
+}
+.imla-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 11px;
+  margin: 24px 0;
+}
+.imla-metrics-row > div {
+  border: 1px solid #dbeaf4;
+  padding: 17px 14px;
+  border-radius: 12px;
+  background: #f8fcfe;
+}
+.imla-metrics-row > div:first-child {
+  background: #e9fafd;
+}
+.imla-metrics-row span {
+  font-size: 11px;
+  color: #6c8ca2;
+  display: block;
+  margin-bottom: 8px;
+}
+.imla-metrics-row strong {
+  display: block;
+  font-size: 23px;
+  letter-spacing: -0.8px;
+}
+.imla-split-chart {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 15px;
+  background: #ecf4f9;
+}
+.imla-split-chart > div {
+  height: 100%;
+  transition: width 0.25s;
+}
+.imla-split-chart #imla-interestBar {
+  background: #14cae2;
+}
+.imla-split-chart #imla-principalBar {
+  background: #1266c5;
+}
+.imla-split-legend {
+  display: flex;
+  gap: 19px;
+  font-size: 11px;
+  color: #6686a1;
+  margin: 11px 0 22px;
+}
+.imla-dot {
+  height: 9px;
+  width: 9px;
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+.imla-dot.imla-interest {
+  background: #14cae2;
+}
+.imla-dot.imla-principal {
+  background: #1266c5;
+}
+.imla-table-scroll {
+  overflow-x: auto;
+}
+.imla-schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  min-width: 470px;
+}
+.imla-schedule-table th {
+  text-align: right;
+  font-size: 11px;
+  color: #7795ab;
+  padding: 12px 10px;
+  background: #f0f7fb;
+}
+.imla-schedule-table th:first-child,
+.imla-schedule-table td:first-child {
+  text-align: left;
+}
+.imla-schedule-table td {
+  text-align: right;
+  padding: 13px 10px;
+  border-bottom: 1px solid #e5eef4;
+  color: #365a78;
+}
+.imla-schedule-table tbody tr:hover {
+  background: #effbff;
+}
+.imla-schedule-table tbody tr:last-child td {
+  border: 0;
+}
+.imla-calc-foot {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #7790a6;
+  margin-top: 19px;
+}
+.imla-calc-foot a {
+  color: #0478b9;
+  text-decoration: underline;
+}
+
+/* ---------------- Controls ---------------- */
+.imla-controls-section {
+  background: #fff;
+}
+.imla-controls-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 35px;
+}
+.imla-review-panel {
+  padding: 30px 35px;
+  border: 1px solid #d9e9f4;
+  border-radius: 23px;
+  box-shadow: var(--imla-shadow2);
+}
+.imla-review-panel-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  align-items: center;
+}
+.imla-review-panel h3 {
+  font-size: 27px;
+  margin: 8px 0 0;
+}
+.imla-review-count {
+  font-size: 14px;
+  color: #05a9c5;
+  background: #e9fafe;
+  padding: 11px 13px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.imla-review-track {
+  height: 6px;
+  background: #e6f2f7;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 24px 0 13px;
+}
+.imla-review-track span {
+  display: block;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, #00d8dc, #098bdb);
+  transition: width 0.3s;
+}
+.imla-review-row {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  border-bottom: 1px solid #e5eef4;
+  padding: 16px 4px;
+  cursor: pointer;
+}
+.imla-review-row input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.imla-review-check {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border: 1px solid #c5dfec;
+  border-radius: 9px;
+  color: transparent;
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+.imla-review-row input:checked + .imla-review-check {
+  background: #11c4d7;
+  color: #fff;
+  border-color: #11c4d7;
+}
+.imla-review-row b,
+.imla-review-row small {
+  display: block;
+}
+.imla-review-row b {
+  font-size: 14px;
+}
+.imla-review-row small {
+  font-size: 12px;
+  margin-top: 4px;
+  color: #7c96aa;
+}
+.imla-review-row:hover b {
+  color: #0087b1;
+}
+.imla-review-status {
+  font-size: 13px;
+  color: #5b718a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+.imla-review-status .imla-i {
+  color: #00afc5;
+}
+.imla-controls-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.imla-control-feature {
+  background: #f2fafd;
+  border: 1px solid #e0eff4;
+  border-radius: 16px;
+  padding: 24px;
+  transition: 0.25s;
+}
+.imla-control-feature:hover {
+  transform: translateY(-5px);
+  border-color: #7dd8e8;
+}
+.imla-control-feature > .imla-i {
+  color: #04acc8;
+  height: 25px;
+  width: 25px;
+  margin-bottom: 20px;
+}
+.imla-control-feature h3 {
+  font-size: 17px;
+  margin: 0 0 7px;
+}
+.imla-control-feature p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ---------------- Proof ---------------- */
+.imla-proof-section {
+  background: linear-gradient(110deg, #f1fafe, #eaf6fc);
+}
+.imla-proof-top {
+  display: grid;
+  grid-template-columns: 1.1fr 0.6fr;
+  gap: 70px;
+  align-items: end;
+}
+.imla-proof-top h2 {
+  margin: 18px 0;
+}
+.imla-proof-top p {
+  max-width: 635px;
+}
+.imla-fiction-tag {
+  display: inline-block;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: #fff2d9;
+  color: #96621a;
+  letter-spacing: 0.6px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 23px;
+}
+.imla-proof-stat {
+  padding: 29px;
+  background: #082950;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  gap: 14px;
+  box-shadow: 0 20px 30px rgba(10, 55, 92, 0.14);
+}
+.imla-proof-stat span {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  color: #3ad8e6;
+  font-weight: 700;
+}
+.imla-proof-stat strong {
+  font-size: 26px;
+  line-height: 1.3;
+}
+.imla-proof-stat small {
+  font-size: 12px;
+  color: #abc9dd;
+}
+.imla-proof-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin-top: 42px;
+}
+.imla-proof-steps > div {
+  background: #fff;
+  border: 1px solid #d9edf6;
+  border-radius: 16px;
+  padding: 29px;
+  transition: 0.3s;
+}
+.imla-proof-steps > div:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--imla-shadow2);
+}
+.imla-proof-steps span {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  color: #009dbc;
+  font-weight: 700;
+}
+.imla-proof-steps h3 {
+  margin: 21px 0 9px;
+  font-size: 21px;
+}
+.imla-proof-steps p {
+  font-size: 13px;
+  margin: 0;
+}
+.imla-proof-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #d1e6f1;
+  padding-top: 27px;
+  margin-top: 32px;
+  font-size: 14px;
+  color: #587991;
+}
+.imla-proof-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  color: #007fab;
+}
+
+/* ---------------- FAQ / CTA ---------------- */
+.imla-faq-section {
+  background: #fff;
+  padding-bottom: 90px;
+}
+.imla-faq-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1fr;
+  gap: 110px;
+  margin-bottom: 110px;
+}
+.imla-faq-heading h2 {
+  margin: 19px 0;
+}
+.imla-faq-heading p {
+  max-width: 370px;
+}
+.imla-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #049cb9;
+  margin-top: 22px;
+}
+.imla-faq-list details {
+  border-bottom: 1px solid #dce8ef;
+}
+.imla-faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 4px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.imla-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.imla-faq-list details p {
+  padding: 0 25px 22px 4px;
+  font-size: 14px;
+  margin: 0;
+}
+.imla-faq-plus {
+  font-size: 24px;
+  color: #12b5ca;
+  font-weight: 400;
+  transition: transform 0.2s;
+}
+.imla-faq-list details[open] .imla-faq-plus {
+  transform: rotate(45deg);
+}
+.imla-final-cta {
+  background: linear-gradient(120deg, #061c40 0%, #104e83 100%);
+  border-radius: 23px;
+  padding: 60px 35px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+.imla-final-cta .imla-cta-decor {
+  position: absolute;
+  left: 0;
+  bottom: -67px;
+  width: 100%;
+  height: 165px;
+  opacity: 0.28;
+  background: radial-gradient(ellipse at 50% 100%, #1de7f5, transparent 65%);
+  pointer-events: none;
+}
+.imla-final-cta .imla-eyebrow {
+  position: relative;
+  justify-content: center;
+}
+.imla-final-cta h2 {
+  font-size: clamp(35px, 3.7vw, 55px);
+  margin: 19px auto 14px;
+  position: relative;
+}
+.imla-final-cta h2 span {
+  color: #39dfef;
+}
+.imla-final-cta p {
+  color: #c7dcea;
+  max-width: 600px;
+  margin: 0 auto 26px;
+  position: relative;
+}
+.imla-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+/* ---------------- Reveal transitions ---------------- */
+.imla-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.7s ease;
+}
+.imla-reveal.imla-is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.imla-delay1 {
+  transition-delay: 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .imla-root {
+    scroll-behavior: auto;
+  }
+  .imla-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .imla-root *,
+  .imla-root *::before,
+  .imla-root *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 1050px) {
+  .imla-wrap {
+    width: min(100% - 50px, 1100px);
+  }
+  .imla-section {
+    padding: 100px 0;
+  }
+  .imla-challenges-layout {
+    gap: 50px;
+  }
+  .imla-scope-display {
+    grid-template-columns: 0.75fr 1.25fr;
+  }
+  .imla-workflow-layout {
+    gap: 50px;
+  }
+  .imla-policy-grid {
+    grid-template-columns: 240px 1fr;
+  }
+  .imla-policy-stage {
+    padding: 30px;
+  }
+  .imla-schedule-workspace {
+    grid-template-columns: 280px 1fr;
+  }
+  .imla-caps-shell {
+    grid-template-columns: 240px 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .imla-wrap {
+    width: calc(100% - 38px);
+  }
+  .imla-section {
+    padding: 86px 0;
+  }
+  .imla-hero {
+    min-height: 0;
+    align-items: flex-start;
+    padding: 45px 0 285px;
+    background-size: auto 300px;
+    background-position: right bottom;
+  }
+  .imla-hero-top {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .imla-hero-top .imla-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .imla-hero-top h1 {
+    margin: 18px 0 16px;
+    font-size: clamp(35px, 8.5vw, 44px);
+    letter-spacing: -1.4px;
+    line-height: 1.12;
+  }
+  .imla-lede {
+    max-width: 550px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .imla-hero-features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 22px;
+  }
+  .imla-hero-feature {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0 8px;
+    font-size: 9px;
+  }
+  .imla-hero-feature:first-child {
+    padding-left: 0;
+  }
+  .imla-hero-feature-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .imla-hero-feature-icon .imla-i {
+    width: 19px;
+    height: 19px;
+  }
+  .imla-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .imla-hero-actions .imla-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+  .imla-hero-endnote {
+    display: none;
+  }
+  .imla-blueprint-section {
+    padding: 32px 0 48px;
+  }
+  .imla-hero-blueprint {
+    border-radius: 20px;
+  }
+  .imla-track-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+  .imla-track {
+    min-height: auto;
+  }
+  .imla-track-junction {
+    height: 54px;
+  }
+  .imla-junction-line {
+    height: 100%;
+    border-top: 0;
+    border-left: 1px dashed #00b5d0;
+    width: 1px;
+  }
+  .imla-junction-caption {
+    display: none;
+  }
+  .imla-junction-core {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+  }
+  .imla-blueprint-topline,
+  .imla-blueprint-footer {
+    padding: 15px;
+  }
+  .imla-blueprint-topline > span:nth-child(2) {
+    display: none;
+  }
+  .imla-bf-chips {
+    gap: 6px;
+  }
+  .imla-section-intro-split,
+  .imla-challenges-layout,
+  .imla-workflow-layout,
+  .imla-controls-grid,
+  .imla-proof-top,
+  .imla-faq-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .imla-section-intro-split > p {
+    margin: 0;
+    max-width: none;
+  }
+  .imla-section-intro {
+    margin-bottom: 35px;
+  }
+  .imla-challenge-copy,
+  .imla-workflow-side {
+    position: static;
+  }
+  .imla-challenges {
+    padding-bottom: 85px;
+  }
+  .imla-challenge-quote {
+    margin-top: 20px;
+  }
+  .imla-challenge-item {
+    padding: 20px;
+  }
+  .imla-scope-switch {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .imla-scope-tab {
+    flex: 1;
+    justify-content: center;
+    font-size: 12px;
+    white-space: nowrap;
+    padding: 12px 8px;
+  }
+  .imla-scope-display {
+    grid-template-columns: 1fr;
+  }
+  .imla-scope-orb {
+    min-height: 265px;
+  }
+  .imla-scope-info {
+    padding: 30px;
+  }
+  .imla-mini-feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .imla-caps-shell,
+  .imla-policy-grid,
+  .imla-schedule-workspace {
+    grid-template-columns: 1fr;
+  }
+  .imla-caps-menu {
+    grid-template-columns: 1fr 1fr;
+    padding: 5px;
+  }
+  .imla-caps-choice {
+    padding: 13px 9px;
+    font-size: 12px;
+    grid-template-columns: 21px 1fr 14px;
+  }
+  .imla-caps-main {
+    padding: 26px 20px;
+  }
+  .imla-caps-header h3,
+  .imla-policy-stage-head h3 {
+    font-size: 26px;
+  }
+  .imla-caps-register {
+    overflow: auto;
+  }
+  .imla-caps-register table {
+    min-width: 450px;
+  }
+  .imla-workflow-progress {
+    margin-top: 22px;
+  }
+  .imla-workflow-pills {
+    margin-bottom: 15px;
+  }
+  .imla-workflow-cards {
+    gap: 17px;
+  }
+  .imla-workflow-card {
+    min-height: auto;
+    padding: 23px;
+  }
+  .imla-policy-rail {
+    grid-template-columns: 1fr 1fr;
+  }
+  .imla-policy-choice {
+    grid-template-columns: 25px 1fr;
+    gap: 7px;
+    font-size: 12px;
+    padding: 12px 10px;
+  }
+  .imla-policy-choice span {
+    display: none;
+  }
+  .imla-policy-stage {
+    padding: 28px 17px;
+  }
+  .imla-policy-flow {
+    gap: 5px;
+  }
+  .imla-policy-flow-node {
+    padding: 18px 10px;
+    gap: 8px;
+  }
+  .imla-policy-flow-node b {
+    font-size: 11px;
+  }
+  .imla-policy-flow-node small {
+    font-size: 10px;
+  }
+  .imla-policy-flow-node > .imla-i {
+    height: 20px;
+  }
+  .imla-flow-arrow .imla-i {
+    width: 14px;
+  }
+  .imla-chip-white {
+    display: none;
+  }
+  .imla-calc-side,
+  .imla-calc-main {
+    padding: 25px 20px;
+  }
+  .imla-metrics-row {
+    grid-template-columns: 1fr;
+  }
+  .imla-metrics-row strong {
+    font-size: 24px;
+  }
+  .imla-controls-features {
+    grid-template-columns: 1fr 1fr;
+  }
+  .imla-control-feature {
+    padding: 18px;
+  }
+  .imla-review-panel {
+    padding: 23px;
+  }
+  .imla-proof-steps {
+    grid-template-columns: 1fr;
+  }
+  .imla-proof-bottom {
+    display: block;
+  }
+  .imla-proof-bottom a {
+    margin-top: 12px;
+  }
+  .imla-faq-layout {
+    margin-bottom: 75px;
+  }
+  .imla-final-cta {
+    padding: 47px 23px;
+  }
+}
+
+@media (max-width: 440px) {
+  .imla-wrap {
+    width: calc(100% - 30px);
+  }
+  .imla-hero-top h1 {
+    font-size: 36px;
+  }
+  .imla-hero-actions {
+    flex-direction: column;
+  }
+  .imla-hero-actions .imla-btn {
+    width: 100%;
+  }
+  .imla-track {
+    padding: 21px;
+  }
+  .imla-blueprint-topline {
+    font-size: 9px;
+  }
+  .imla-scope-tab {
+    font-size: 11px;
+  }
+  .imla-caps-menu {
+    grid-template-columns: 1fr;
+  }
+  .imla-policy-rail {
+    grid-template-columns: 1fr 1fr;
+  }
+  .imla-policy-flow {
+    flex-direction: column;
+  }
+  .imla-policy-flow-node {
+    padding: 15px;
+  }
+  .imla-flow-arrow {
+    height: 16px;
+    transform: rotate(90deg);
+  }
+  .imla-controls-features {
+    grid-template-columns: 1fr;
+  }
+}
