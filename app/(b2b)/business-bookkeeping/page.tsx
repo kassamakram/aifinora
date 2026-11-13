@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
-import B2BAskFinoraExperience from "./B2BAskFinoraExperience";
+import B2BAskFinoraExperience from "./BusinessBookkeepingExperience";
 
 export const metadata: Metadata = {
   title: "Real-Time Bookkeeping — AI-Powered Financial Intelligence",

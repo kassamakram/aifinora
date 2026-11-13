@@ -22,7 +22,7 @@ const serviceGroups = [
   {
     category: "Core Accounting & Financial Technology",
     services: [
-      { name: "Real-Time Bookkeeping", slug: "real-time-bookkeeping" },
+      { name: "Business Bookkeeping", slug: "business-bookkeeping" },
       { name: "Cash Flow Management", slug: "cash-flow-management" },
       {
         name: "Month-End Close Automation",
@@ -205,8 +205,8 @@ export default function Header() {
                                   ? "/personal-bookkeeping"
                                   : service.slug === "personal-wealth-management"
                                     ? "/personal-wealth-management"
-                                : service.slug === "real-time-bookkeeping"
-                                  ? "/real-time-bookkeeping"
+                                : service.slug === "business-bookkeeping"
+                                  ? "/business-bookkeeping"
                                   : service.slug === "cash-flow-management"
                                     ? "/cash-flow-management"
                                   : `/services#${service.slug}`

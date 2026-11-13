@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { b2bAskFinoraMarkup } from "./content";
-import "./b2b-ask-finora.css";
+import "./business-bookkeeping.css";
 
 const questionContent: Record<
   string,
