@@ -65,7 +65,7 @@ const serviceGroups = [
     category: "Service Business & Food and Beverage Solutions",
     services: [
       { name: "Client Billing", slug: "client-billing" },
-      { name: "Project and Cost Accounting", slug: "project-and-cost-accounting" },
+      { name: "Project and Cost Accounting", slug: "project-cost-accounting" },
       { name: "Key Service Industry KPIs", slug: "key-service-industry-kpis" },
       { name: "POS Reconciliation", slug: "pos-reconciliation" },
       {
@@ -172,6 +172,16 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "pos-reconciliation"
+                                  ? "/pos-reconciliation"
+                                 : service.slug === "key-service-industry-kpis"
+                                  ? "/key-service-industry-kpis"
+                                 : service.slug === "project-cost-accounting"
+                                  ? "/project-cost-accounting"
+                                 : service.slug === "billing-management"
+                                  ? "/billing-management"
+                                : service.slug === "client-billing"
+                                  ? "/client-billing"
                                 : service.slug === "insurance-mortgage-loan-accounting"
                                   ? "/insurance-mortgage-loan-accounting"
                                 : service.slug === "property-management-accounting"
