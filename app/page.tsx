@@ -32,30 +32,21 @@ export default function Home() {
       <main id="top">
         <Hero />
         <Integrations />
-                <Testimonials />
+        <Testimonials />
         <Services />
         <About />
-         <Approach />
-            <CaseStudies />
-                    <Team />
-                          <Calculator />
-
-                           <Insights />
-
-                                   <FAQ />
+        <Approach />
+        <CaseStudies />
+        <Team />
+        <Calculator />
+        <Insights />
+        <FAQ />
         <Mission />
         <Challenges />
         <ResultsSlider />
-       
-
-     
-       
-  
-
-
         <FinalCTA />
-      </main>
-      <Footer />
+        </main>
+        <Footer />
     </>
   );
 }

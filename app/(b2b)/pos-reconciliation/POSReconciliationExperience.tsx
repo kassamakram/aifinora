@@ -219,22 +219,54 @@ export default function POSReconciliation() {
       cleanups.push(() => b.removeEventListener("click", handler));
     });
 
-    /* exceptions */
+    /* exceptions (click + scroll driven) */
+    const exKeys = Object.keys(EXCEPTIONS) as ExceptionKey[];
+    let lastExIdx = -1;
+
+    const showException = (key: ExceptionKey) => {
+      const d = EXCEPTIONS[key];
+      $$("[data-exception]").forEach(v =>
+        v.classList.toggle("pos-active", (v as HTMLElement).dataset.exception === key)
+      );
+      setText("caseCode", d.code);
+      setText("caseTitle", d.title);
+      setText("caseDesc", d.desc);
+      setText("caseExpected", d.expected);
+      setText("caseActual", d.actual);
+      setText("caseAction", d.action);
+      setText("caseStatus", d.status);
+    };
+
     $$("[data-exception]").forEach(b => {
       const handler = () => {
-        const d = EXCEPTIONS[(b as HTMLElement).dataset.exception as ExceptionKey];
-        $$("[data-exception]").forEach(v => v.classList.toggle("pos-active", v === b));
-        setText("caseCode", d.code);
-        setText("caseTitle", d.title);
-        setText("caseDesc", d.desc);
-        setText("caseExpected", d.expected);
-        setText("caseActual", d.actual);
-        setText("caseAction", d.action);
-        setText("caseStatus", d.status);
+        const key = (b as HTMLElement).dataset.exception as ExceptionKey;
+        lastExIdx = exKeys.indexOf(key);
+        showException(key);
       };
       b.addEventListener("click", handler);
       cleanups.push(() => b.removeEventListener("click", handler));
     });
+
+    const exSection = $<HTMLElement>("#exceptions");
+    const onExScroll = () => {
+      if (!exSection || window.innerWidth <= 900) return;
+      const r = exSection.getBoundingClientRect();
+      const total = r.height - window.innerHeight;
+      if (total <= 0) return;
+      const p = Math.min(0.999, Math.max(0, -r.top / total));
+      const idx = Math.floor(p * exKeys.length);
+      if (idx !== lastExIdx) {
+        lastExIdx = idx;
+        showException(exKeys[idx]);
+      }
+    };
+    window.addEventListener("scroll", onExScroll, { passive: true });
+    window.addEventListener("resize", onExScroll);
+    cleanups.push(() => {
+      window.removeEventListener("scroll", onExScroll);
+      window.removeEventListener("resize", onExScroll);
+    });
+    onExScroll();
 
     /* location report */
     let currentLoc: LocationKey = "downtown";
@@ -545,7 +577,7 @@ export default function POSReconciliation() {
           </div>
         </section>
 
-        {/* EXCEPTIONS */}
+        {/* EXCEPTIONS (scroll-pinned) */}
         <section className="pos-section pos-exceptions" id="exceptions">
           <div className="pos-container pos-exception-grid">
             <div className="pos-reveal">

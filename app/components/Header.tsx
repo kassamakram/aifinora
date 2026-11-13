@@ -56,7 +56,7 @@ const serviceGroups = [
         slug: "insurance-mortgage-loan-accounting",
       },
       {
-        name: "Real Estate Business Wealth Management",
+        name: "Wealth Management",
         slug: "real-estate-business-wealth-management",
       },
     ],
@@ -69,7 +69,7 @@ const serviceGroups = [
       { name: "Key Service Industry KPIs", slug: "key-service-industry-kpis" },
       { name: "POS Reconciliation", slug: "pos-reconciliation" },
       {
-        name: "Food & Beverage Inventory Management",
+        name: "Inventory Management",
         slug: "food-and-beverage-inventory-management",
       },
       { name: "Item Margin Analyzer", slug: "item-margin-analyzer" },

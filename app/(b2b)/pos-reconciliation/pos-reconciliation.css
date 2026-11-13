@@ -2202,3 +2202,78 @@ p {
     animation: none !important;
   }
 }
+/* ── Exception review panel – reveal on scroll ── */
+
+.pos-exception-pane {
+  position: relative;
+  will-change: transform, opacity;
+}
+
+/* initial hidden state only until revealed */
+.pos-exception-pane.pos-reveal {
+  opacity: 0;
+  transform: translateY(40px) scale(.97);
+  transition:
+    opacity .8s cubic-bezier(.22, 1, .36, 1),
+    transform .8s cubic-bezier(.22, 1, .36, 1);
+}
+
+.pos-exception-pane.pos-reveal.pos-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* stagger the inner content slightly for a nice cascade */
+.pos-exception-pane .pos-case-body {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity .6s ease .15s,
+    transform .6s ease .15s;
+}
+
+.pos-exception-pane.pos-visible .pos-case-body {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .pos-exception-pane.pos-reveal,
+  .pos-exception-pane .pos-case-body {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── Exceptions: scroll-driven ── */
+.pos-exceptions {
+  overflow: clip;          /* hidden sticky ko tora deta hai, clip nahi */
+  padding: 0;
+  height: 380vh;           /* ~95vh per exception */
+}
+
+.pos-exceptions .pos-exception-grid {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  align-items: center;
+  padding: 84px 0 40px;    /* navbar ke liye jagah */
+}
+
+@media (max-width: 900px) {
+  /* mobile par normal layout, sirf click se change */
+  .pos-exceptions {
+    height: auto;
+    padding: 93px 0;
+  }
+  .pos-exceptions .pos-exception-grid {
+    position: static;
+    min-height: 0;
+    padding: 0;
+  }
+}
+
+
+
