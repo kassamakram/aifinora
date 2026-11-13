@@ -22,7 +22,7 @@ export default function About() {
               accurate books, actionable insights, and strategic support — all
               in one place.
             </p>
-            <a className="btn btn-primary" href="#contact">
+            <a className="btn btn-primary" href="/about">
               Learn More About Us <span className="arrow">→</span>
             </a>
           </div>

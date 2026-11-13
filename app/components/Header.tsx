@@ -70,7 +70,7 @@ const serviceGroups = [
       { name: "POS Reconciliation", slug: "pos-reconciliation" },
       {
         name: "Inventory Management",
-        slug: "food-and-beverage-inventory-management",
+        slug: "inventory-management",
       },
       { name: "Item Margin Analyzer", slug: "item-margin-analyzer" },
     ],
@@ -172,6 +172,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "item-margin-analyzer"
+                                  ? "/item-margin-analyzer"
                                 : service.slug === "pos-reconciliation"
                                   ? "/pos-reconciliation"
                                  : service.slug === "key-service-industry-kpis"
@@ -188,8 +190,8 @@ export default function Header() {
                                   ? "/property-management-accounting"
                                  : service.slug === "insurance-reconciliation"
                                   ? "/insurance-reconciliation"
-                                  : service.slug === "e-commerce-inventory-management"
-                                  ? "/e-commerce-inventory-management"
+                                  : service.slug === "inventory-management"
+                                  ? "/inventory-management"
                                    : service.slug === "sales-tax-filing"
                                   ? "/sales-tax-filing"
                                 : service.slug === "amazon-reconciliation"

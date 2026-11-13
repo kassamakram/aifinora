@@ -15,7 +15,7 @@ export default function Hero() {
           <div className="hero-actions">
             <a
               className="btn btn-primary"
-              href="mailto:info@aifinora.com?subject=Free%20Financial%20Review%20Request"
+              href="/contact-us"
             >
               Get My Free Financial Review <span className="arrow">↗</span>
             </a>

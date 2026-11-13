@@ -15,7 +15,7 @@ export default function Services() {
           </p>
           <a
             className="btn btn-primary"
-            href="mailto:info@aifinora.com?subject=AI%20Finora%20Services%20Inquiry"
+            href="/service"
           >
             Explore Your Options <span className="arrow">↗</span>
           </a>

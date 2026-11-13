@@ -59,7 +59,7 @@ export default function ContactPage() {
               <p className="lead">Whether you&apos;re exploring AI-powered financial solutions, looking for support, or considering a business partnership, there&apos;s a conversation worth having. We&apos;d love to hear from you.</p>
               <div className="hero-actions">
                 <a href="#inquiry" className="btn btn-dark">Send an Inquiry <ArrowRight size={14} /></a>
-                <Link href="/solutions" className="btn btn-ghost">Explore Our Solutions <ArrowUpRight size={14} /></Link>
+                <Link href="/service" className="btn btn-ghost">Explore Our Solutions <ArrowUpRight size={14} /></Link>
               </div>
               <div className="hero-meta">
                 <span><MessageCircle size={12} /> Real conversations</span>

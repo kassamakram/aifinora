@@ -16,7 +16,7 @@ export default function FinalCTA() {
             organized and ready for your next stage of growth.
           </p>
           <div className="buttons">
-            <a className="btn btn-light" href="tel:+18283670905">
+            <a className="btn btn-light" href="/contact-us">
               Talk to Our Team ↗
             </a>
           </div>

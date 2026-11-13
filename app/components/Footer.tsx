@@ -36,7 +36,7 @@ export default function Footer() {
             <a href="tel:+8283670905">(828) 367-0905</a>
             <a href="mailto:sales@aifinora.com">sales@aifinora.com</a>
             <a
-              href="#"
+              href="/"
               target="_blank"
               rel="noopener noreferrer"
             >
