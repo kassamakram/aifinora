@@ -382,7 +382,7 @@ export default function InsuranceMortgageLoanAccounting() {
               <div className="imla-hero-actions">
                 <a
                   className="imla-btn imla-btn-primary"
-                  href="https://www.aifinora.com/contact-us/"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -1090,7 +1090,7 @@ export default function InsuranceMortgageLoanAccounting() {
             </div>
             <div className="imla-proof-bottom">
               Need a verified reference for your industry?{" "}
-              <a href="https://www.aifinora.com/contact-us/" target="_blank" rel="noopener noreferrer">
+              <a href="#" target="_blank" rel="noopener noreferrer">
                 Ask our team what is available {icon("imla-ic-arrow")}
               </a>
             </div>
@@ -1112,7 +1112,7 @@ export default function InsuranceMortgageLoanAccounting() {
               <p>Review a few common considerations before discussing your specific portfolio and data sources.</p>
               <a
                 className="imla-inline-link"
-                href="https://www.aifinora.com/contact-us/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -1154,7 +1154,7 @@ export default function InsuranceMortgageLoanAccounting() {
               </p>
               <div className="imla-cta-buttons">
                 <a
-                  href="https://www.aifinora.com/contact-us/"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="imla-btn imla-btn-primary"

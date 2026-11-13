@@ -149,7 +149,7 @@ export default function EcommerceInventoryManagementExperience() {
             <div className="hero-actions">
               <a
                 className="button button-primary"
-                href="https://www.aifinora.com/contact-us/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -563,7 +563,7 @@ export default function EcommerceInventoryManagementExperience() {
             <div className="scenario-links">
               <a
                 className="text-link"
-                href="https://www.aifinora.com/b2b/amazon-reconciliation/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -571,7 +571,7 @@ export default function EcommerceInventoryManagementExperience() {
               </a>
               <a
                 className="text-link"
-                href="https://www.aifinora.com/b2b/financials/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -579,7 +579,7 @@ export default function EcommerceInventoryManagementExperience() {
               </a>
               <a
                 className="text-link"
-                href="https://www.aifinora.com/b2b/bookkeeping/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -633,7 +633,7 @@ export default function EcommerceInventoryManagementExperience() {
               </p>
               <a
                 className="button button-dark"
-                href="https://www.aifinora.com/contact-us/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -691,7 +691,7 @@ export default function EcommerceInventoryManagementExperience() {
             </div>
             <a
               className="button button-white"
-              href="https://www.aifinora.com/contact-us/"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
             >

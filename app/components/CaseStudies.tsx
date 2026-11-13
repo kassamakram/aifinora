@@ -7,7 +7,7 @@ const caseData = [
     tag: "SaaS Company | B2B Software",
     title: "From messy books to confident decision-making.",
     desc: "A fast-growing SaaS company came to AI Finora with inconsistent books and no clear financial visibility. We cleaned up their records, implemented scalable reporting, and gave them real-time insights to make faster, smarter decisions.",
-    url: "https://www.aifinora.com/test-cases/service-business/",
+    url: "#",
     image: "/assets/case-studies-main-card-img.webp",
     metrics: [
       { val: "+340%", label: "Visibility into cash flow" },
@@ -20,7 +20,7 @@ const caseData = [
     tag: "E-Commerce",
     title: "Scaled with confidence and control.",
     desc: "Helped a DTC brand streamline bookkeeping and gain real-time profitability insights.",
-    url: "https://www.aifinora.com/test-cases/cpa-firm/",
+    url: "#",
     image: "/assets/case-studies-main-card-img.webp",
     metrics: [
       { val: "3.6x", label: "Revenue clarity" },
@@ -33,7 +33,7 @@ const caseData = [
     tag: "Professional Services",
     title: "More time for clients, less time on books.",
     desc: "Built a streamlined financial system for a growing agency, reducing manual work and improving accuracy.",
-    url: "https://www.aifinora.com/test-cases/hospital/",
+    url: "#",
     image: "/assets/case-studies-main-card-img.webp",
     metrics: [
       { val: "85%", label: "Less manual work" },

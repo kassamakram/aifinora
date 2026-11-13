@@ -1075,7 +1075,7 @@ export default function KeyServiceIndustryKPIs() {
                 </h2>
                 <p>Bring your service model, reporting questions and data sources to the conversation.</p>
               </div>
-              <a className="ksi-btn ksi-btn-primary" href="https://www.aifinora.com/contact-us/">
+              <a className="ksi-btn ksi-btn-primary" href="#">
                 Build Your KPI Dashboard ↗
               </a>
             </div>

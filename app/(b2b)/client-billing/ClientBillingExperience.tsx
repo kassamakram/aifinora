@@ -265,7 +265,7 @@ export default function ClientBilling() {
                 picture—so the work you deliver becomes revenue you can track.
               </p>
               <div className="cb-actions">
-                <a className="cb-btn cb-primary" href="https://www.aifinora.com/contact-us/" target="_blank" rel="noopener noreferrer">
+                <a className="cb-btn cb-primary" href="#" target="_blank" rel="noopener noreferrer">
                   Book a Demo <span className="cb-arrow">→</span>
                 </a>
                 <a className="cb-btn cb-ghost" href="#cb-models">
@@ -745,7 +745,7 @@ export default function ClientBilling() {
                 outcome.
               </p>
               <a
-                href="https://www.aifinora.com/test-cases/service-business/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ display: "inline-block", marginTop: 15, color: "#0d9fc1", fontWeight: 700, fontSize: 13 }}
@@ -806,7 +806,7 @@ export default function ClientBilling() {
                 <h2>Better billing begins<br />with a clearer client view.</h2>
                 <p>Review your engagements, invoices and receivables with the AI Finora team.</p>
               </div>
-              <a href="https://www.aifinora.com/contact-us/" target="_blank" rel="noopener noreferrer" className="cb-btn cb-primary">
+              <a href="#" target="_blank" rel="noopener noreferrer" className="cb-btn cb-primary">
                 Improve Client Billing <span className="cb-arrow">→</span>
               </a>
             </div>

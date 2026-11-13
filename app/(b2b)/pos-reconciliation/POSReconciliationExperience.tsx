@@ -740,7 +740,7 @@ export default function POSReconciliation() {
                 <h2>Make every restaurant sale <span className="pos-accent">easier to account for.</span></h2>
                 <p>Discuss your locations, POS systems and the reports your finance team needs.</p>
               </div>
-              <a className="pos-btn pos-btn-primary" href="https://www.aifinora.com/contact-us/" target="_blank" rel="noopener">Request a POS Reconciliation Demo ↗</a>
+              <a className="pos-btn pos-btn-primary" href="#" target="_blank" rel="noopener">Request a POS Reconciliation Demo ↗</a>
             </div>
           </div>
         </section>

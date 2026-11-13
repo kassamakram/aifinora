@@ -154,7 +154,7 @@ const relatedSolutions = [
     title: "Personal Bookkeeping",
     description:
       "Keep everyday records organized and understand income, expenses, and personal financial activity.",
-    href: "https://www.aifinora.com/b2c/bookkeeping/",
+    href: "#",
     link: "Explore bookkeeping",
   },
   {
@@ -162,7 +162,7 @@ const relatedSolutions = [
     title: "Cash Flow Management",
     description:
       "Understand how money moves in and out, so you can plan around your day-to-day financial needs.",
-    href: "https://www.aifinora.com/b2c/cash-flow-management/",
+    href: "#",
     link: "Explore cash flow",
   },
   {
@@ -170,7 +170,7 @@ const relatedSolutions = [
     title: "Wealth Management",
     description:
       "Explore a broader financial planning conversation and ways to organize your long-term goals.",
-    href: "https://www.aifinora.com/b2c/wealth-management/",
+    href: "#",
     link: "Explore wealth solutions",
   },
 ];
@@ -608,7 +608,7 @@ export default function AskFinoraExperience() {
               before using it with your own information.
             </p>
             <a
-              href="https://www.aifinora.com/b2c/ask-finora/"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               className="af-button af-button-secondary af-official-link"
@@ -645,7 +645,7 @@ export default function AskFinoraExperience() {
               </a>
               <a
                 className="af-button af-button-ghost"
-                href="https://www.aifinora.com/b2c/ask-finora/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >

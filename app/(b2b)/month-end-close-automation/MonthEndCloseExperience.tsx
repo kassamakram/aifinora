@@ -698,7 +698,7 @@ export default function MonthEndCloseExperience() {
                         <>
                           Yes. Read the{" "}
                           <a
-                            href="https://www.aifinora.com/blogs/month-end-close-process-guide"
+                            href="#"
                             target="_blank"
                             rel="noopener noreferrer"
                           >

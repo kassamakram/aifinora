@@ -7,7 +7,7 @@ const studies = [
     tag: "SERVICE BUSINESS / CASE STUDY 01",
     title: "From delayed invoices to predictable cash flow.",
     desc: "Automated invoicing, improved follow-up and clearer reporting helped a consulting business recover time and revenue visibility.",
-    url: "https://www.aifinora.com/test-cases/service-business/",
+    url: "#",
     metrics: [
       { value: "40%", label: "Receivables reduction" },
       { value: "12%", label: "Revenue increase" },
@@ -19,7 +19,7 @@ const studies = [
     tag: "E-COMMERCE BRAND / CASE STUDY 02",
     title: "Scaled with confidence and inventory control.",
     desc: "Helped a DTC brand streamline multi-channel bookkeeping and gain real-time profitability insights.",
-    url: "https://www.aifinora.com/test-cases/cpa-firm/",
+    url: "#",
     metrics: [
       { value: "3.6x", label: "Revenue clarity" },
       { value: "Real-time", label: "Profitability insights" },
@@ -31,7 +31,7 @@ const studies = [
     tag: "PROFESSIONAL AGENCY / CASE STUDY 03",
     title: "More time for clients, less time on messy books.",
     desc: "Built a streamlined financial system for a growing agency, reducing manual work and improving invoice accuracy.",
-    url: "https://www.aifinora.com/test-cases/hospital/",
+    url: "#",
     metrics: [
       { value: "85%", label: "Less manual work" },
       { value: "More", label: "Time for clients" },

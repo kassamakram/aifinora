@@ -786,7 +786,7 @@ export default function PropertyManagementAccounting() {
                 and across your entire portfolio.
               </p>
               <div className="pma-actions">
-                <a className="pma-button pma-button-gradient" href="https://www.aifinora.com/contact-us/">
+                <a className="pma-button pma-button-gradient" href="#">
                   Book a Consultation <Icon name="arrow" />
                 </a>
                 <a className="pma-button pma-button-outline" href="#portfolio">
@@ -1689,7 +1689,7 @@ export default function PropertyManagementAccounting() {
                   Bring your rent, costs and portfolio reporting into a more organized workflow with AI Finora.
                 </p>
               </div>
-              <a className="pma-button pma-button-gradient" href="https://www.aifinora.com/contact-us/">
+              <a className="pma-button pma-button-gradient" href="#">
                 Book a Consultation <Icon name="arrow" />
               </a>
             </div>

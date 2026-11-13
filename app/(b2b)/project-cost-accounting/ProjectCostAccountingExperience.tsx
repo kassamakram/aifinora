@@ -305,7 +305,7 @@ export default function ProjectCostAccounting() {
                 <div className="pca-hero-actions">
                   <a
                     className="pca-btn pca-btn-primary"
-                    href="https://www.aifinora.com/book-a-meeting.html"
+                    href="#"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -1052,7 +1052,7 @@ export default function ProjectCostAccounting() {
               <p>Explore a project accounting approach shaped around your team, reporting needs and growth.</p>
               <div className="pca-cta-buttons">
                 <a
-                  href="https://www.aifinora.com/book-a-meeting.html"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="pca-btn pca-btn-primary"

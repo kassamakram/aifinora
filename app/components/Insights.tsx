@@ -10,7 +10,7 @@ export default function Insights() {
           <p>Actionable resources to accelerate your growth.</p>
           <a
             className="insights-all"
-            href="https://www.aifinora.com"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -37,7 +37,7 @@ export default function Insights() {
               <div className="insight-feature-action">
                 <a
                   className="insight-feature-link"
-                  href="https://www.aifinora.com"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

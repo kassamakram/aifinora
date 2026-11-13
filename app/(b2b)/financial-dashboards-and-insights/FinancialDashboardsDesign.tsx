@@ -550,9 +550,9 @@ export default function FinancialDashboardsDesign() {
           </div>
           <div className="related-list">
             {[
-              ["ic-doc", "01 / FINANCIAL REPORTING", "Turn numbers into a narrative.", "Statements, periods, and reporting context.", "https://www.aifinora.com/b2b/financials/"],
-              ["ic-search", "02 / ASK FINORA", "Ask deeper questions.", "Explore accounting answers with supporting detail.", "https://www.aifinora.com/b2b/ask-finora/"],
-              ["ic-layers", "03 / BOOKKEEPING", "Start with organized books.", "Build a more reliable foundation for reporting.", "https://www.aifinora.com/b2b/bookkeeping/"],
+              ["ic-doc", "01 / FINANCIAL REPORTING", "Turn numbers into a narrative.", "Statements, periods, and reporting context.", "#"],
+              ["ic-search", "02 / ASK FINORA", "Ask deeper questions.", "Explore accounting answers with supporting detail.", "#"],
+              ["ic-layers", "03 / BOOKKEEPING", "Start with organized books.", "Build a more reliable foundation for reporting.", "#"],
             ].map(([icon, label, title, copy, href]) => (
               <a className="related-card" href={href} key={label}>
                 <span className="related-icon"><Icon name={icon as IconName} /></span>
@@ -569,7 +569,7 @@ export default function FinancialDashboardsDesign() {
               <h3>Want to see the bigger picture?</h3>
               <p>Explore the company&apos;s published examples and business stories. Verify the documented results in each case study.</p>
             </div>
-            <a className="button button-outline" href="https://www.aifinora.com/test-cases/">
+            <a className="button button-outline" href="#">
               Explore Case Studies <Icon name="ic-arrow" />
             </a>
           </div>
@@ -603,10 +603,10 @@ export default function FinancialDashboardsDesign() {
             <h2 id="closingTitle">Your next decision deserves <span>better visibility.</span></h2>
             <p>See what a more connected financial picture could look like for your business.</p>
             <div className="closing-actions">
-              <a className="button button-primary" href="https://www.aifinora.com/contact-us/">
+              <a className="button button-primary" href="#">
                 Get a Dashboard Demo <Icon name="ic-arrow" />
               </a>
-              <a className="button button-ghost" href="https://www.aifinora.com/b2b/dashboards/">
+              <a className="button button-ghost" href="#">
                 Visit Current Service Page <Icon name="ic-arrow-up" />
               </a>
             </div>

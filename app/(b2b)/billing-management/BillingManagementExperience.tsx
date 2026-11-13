@@ -236,7 +236,7 @@ export default function BillingManagement() {
                 your billing process.
               </p>
               <div className="bm-hero-cta">
-                <a className="bm-btn bm-primary" href="https://www.aifinora.com/contact-us/">
+                <a className="bm-btn bm-primary" href="#">
                   Book a Demo {icon("bm-i-arrow")}
                 </a>
                 <a className="bm-btn bm-ghost" href="#bm-covered">
@@ -744,7 +744,7 @@ export default function BillingManagement() {
                     practical next step.
                   </p>
                 </div>
-                <a className="bm-btn bm-primary" href="https://www.aifinora.com/contact-us/">
+                <a className="bm-btn bm-primary" href="#">
                   Improve Your Billing Process {icon("bm-i-arrow")}
                 </a>
               </aside>
