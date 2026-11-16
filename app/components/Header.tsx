@@ -230,7 +230,7 @@ export default function Header() {
               </div>
               <div className="services-mega-menu__footer">
                 <span>Have a different kind of opportunity?</span>
-                <Link href="/services#become-our-partner" onClick={closeMobileMenu}>
+                <Link href="/become-our-partner" onClick={closeMobileMenu}>
                   Become Our Partner <span aria-hidden="true">↗</span>
                 </Link>
               </div>
