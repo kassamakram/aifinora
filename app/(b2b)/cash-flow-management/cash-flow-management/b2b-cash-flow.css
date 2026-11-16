@@ -203,7 +203,7 @@
 .cf-hero-actions,
 .cf-hero-chips {
   display: flex;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   gap: 12px;
 }
 
@@ -1453,9 +1453,13 @@
   .cf-floating-label {
     display: none;
   }
+  .cf-button{
+    padding: 14px 19px;
+    font-size: 11px;
+  }
 
   .cf-section {
-    padding: 90px 0;
+    padding: 50px 0;
   }
 
   .cf-section.cf-forecast {

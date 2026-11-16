@@ -109,6 +109,7 @@
   width: 30px;
   height: 2px;
   background: linear-gradient(90deg, #07c6de, #2d87f8);
+  display:none;
 }
 
 .financialInsights .eyebrow-light {
@@ -224,7 +225,21 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
+
+}
+
+@media (max-width: 768px) {
+
+.financialInsights .hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
   pointer-events: none;
+  display: none
+}
 }
 
 .financialInsights .hero-grid {
@@ -1722,7 +1737,7 @@
   }
 
   .financialInsights .section {
-    padding: 62px 0;
+    padding: 50px 0;
   }
 
   .financialInsights .eyebrow {
@@ -1761,7 +1776,8 @@
   }
 
   .financialInsights .hero-proof {
-    flex-direction: column;
+    flex-direction: row;
+    justify-content: space-between;
     gap: 10px;
   }
 
@@ -1821,17 +1837,17 @@
     margin-bottom: 36px;
   }
 
-  .financialInsights .cap-grid-cards {
-    grid-template-columns: 1fr;
-    grid-template-rows: none;
-  }
+
+.financialInsights .cap-card{
+  padding:18px;
+}
 
   .financialInsights .cap-card:not(.cap-feature) {
     min-height: 170px;
   }
 
   .financialInsights .cap-feature {
-    height: 320px;
+    height: 280px;
   }
 
   .financialInsights .industry-tabs {
@@ -1982,6 +1998,20 @@
   .financialInsights .accordion details p {
     font-size: 11px;
   }
+  .financialInsights .cap-card h3{
+    font-size: 16px;
+  }
+  .financialInsights .cap-card p{
+    font-size: 13px;
+  }
+  .financialInsights .cap-icon{
+    width: 35px;
+    height: 35px;
+  }
+  .financialInsights .cap-icon svg{
+    width: 22px;
+    height: 22px;
+  }
 
   .financialInsights .closing-inner {
     min-height: 0;
@@ -2016,4 +2046,24 @@
     transition: none !important;
     animation: none !important;
   }
+}
+  @media (max-width: 800px) {
+
+  .financialInsights .cap-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 16px;
+  }
+
+  .financialInsights .cap-feature-wrap {
+    grid-column: 1 / -1;
+  }
+
+  .financialInsights .cap-grid-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
 }

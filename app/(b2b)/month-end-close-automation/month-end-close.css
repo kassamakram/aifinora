@@ -106,7 +106,7 @@
         max-width: 520px;
       }
       .monthEndPage .section {
-        padding: 128px 0;
+        padding: 100px 0;
         position: relative;
         overflow: hidden;
       }
@@ -567,7 +567,7 @@
       }
       .monthEndPage .anatomy-points {
         display: flex;
-        flex-wrap: wrap;
+        /* flex-wrap: wrap; */
         gap: 9px;
         margin-top: 28px;
       }
@@ -839,6 +839,10 @@
         color: #9ee6ed;
         font-weight: 800;
       }
+      .grid{
+        display:none
+      }
+    
       .monthEndPage .flow-mini {
         border: 1px solid #325e86;
         border-radius: 13px;
@@ -1574,13 +1578,28 @@
       }
       @media (max-width: 520px) {
         .monthEndPage .wrap {
-          width: calc(100% - 34px);
+          width: 100%;
         }
         .monthEndPage .section {
-          padding: 78px 0;
+          padding: 50px 0;
+        }
+        .hide{
+          display:none;
+        }
+        .monthEndPage .bentocard{
+          padding:20px
+        }
+        .grid{
+          display:grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 15px;
         }
         .monthEndPage .hero h1 {
           font-size: 43px;
+        }
+        .monthEndPage .anatomy-points{
+          display: grid;
+          grid-template-columns: 1fr 1fr;
         }
         .monthEndPage .hero {
           padding-top: 45px;
@@ -1721,6 +1740,10 @@
         .monthEndPage .dashkpis {
           grid-template-columns: 1fr 1fr;
         }
+        .monthEndPage .faq-q{
+          font-size:15x;
+          font-weight:700;
+        }
         .monthEndPage .dashkpi {
           padding: 12px;
         }
@@ -1771,7 +1794,7 @@
         }
         .monthEndPage .cta {
           padding: 40px 27px;
-          margin-top: 70px;
+          margin-top: 65px;
         }
         .monthEndPage .cta h2 {
           font-size: 29px;

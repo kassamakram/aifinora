@@ -4697,3 +4697,9 @@
     margin-top: 0 !important;
     padding-bottom: 0px;
 }
+
+@media (max-width: 768px) {
+  .b2b-ask-finora .conversation-background {
+    display: none !important;
+  }
+}

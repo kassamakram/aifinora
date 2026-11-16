@@ -409,6 +409,27 @@ export default function MonthEndCloseExperience() {
               </div>
               <div className="cap-num">01</div>
             </article>
+            <article className="bentocard hide">
+              <div className="iconpad">↻</div><h3>Reconciliation tracking</h3>
+              <p>See matched balances, unresolved differences, and items waiting on documentation.</p>
+              <div className="cap-num">02</div>
+            </article>
+            <article className="bentocard tinted hide">
+              <div className="iconpad">☷</div><h3>Task assignment</h3>
+              <p>Give each close activity an owner, deadline and review status.</p>
+              <div className="cap-num">03</div>
+            </article>
+            <article className="bentocard tinted hide">
+              <div className="iconpad">✎</div><h3>Journal entry workflows</h3>
+              <p>Organize adjustments and supporting documents for review and approval.</p>
+              <div className="cap-num">04</div>
+            </article>
+            <article className="bentocard hide">
+              <div className="iconpad">▥</div><h3>Reporting readiness</h3>
+              <p>Bring reconciliations and approvals together before reports are finalized.</p>
+              <div className="cap-num">05</div>
+            </article>
+            <div className="grid">
             <article className="bentocard">
               <div className="iconpad">↻</div><h3>Reconciliation tracking</h3>
               <p>See matched balances, unresolved differences, and items waiting on documentation.</p>
@@ -429,6 +450,7 @@ export default function MonthEndCloseExperience() {
               <p>Bring reconciliations and approvals together before reports are finalized.</p>
               <div className="cap-num">05</div>
             </article>
+            </div>
           </div>
           <p className="illustrative" style={{ textAlign: "center", marginTop: 20 }}>
             Illustrative workflow concepts. Confirm available modules and

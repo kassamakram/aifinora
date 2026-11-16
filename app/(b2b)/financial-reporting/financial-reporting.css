@@ -2049,9 +2049,13 @@
                 transform-origin: top left;
                 width: 600px;
                 height: 324px;
-                margin-left: -43px;
+                /* margin-left: -43px; */
                 margin-bottom: 10px
             }
+            .financialReporting .hero-stat{
+                justify-content: space-between;
+            }
+            
 
             .financialReporting .hero-stat {
                 gap: 13px
@@ -2139,6 +2143,13 @@
             .financialReporting .review-board {
                 padding: 22px
             }
+            .financialReporting .pack-controls{
+                display: flex;
+              justify-content: space-between;
+            }
+            .amazonReconciliation .dash{
+                display:none;
+            }
 
             .financialReporting .industry-content {
                 padding: 24px
@@ -2176,4 +2187,15 @@
                 translate: none !important
             }
         }
+        @media (max-width: 800px) {
+  .caps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .caps-grid .cap.large {
+    grid-column: 1 / -1;
+  }
+}
     
