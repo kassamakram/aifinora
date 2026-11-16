@@ -717,7 +717,12 @@ button:disabled {
   gap: 110px;
   align-items: center
 }
-
+.bp-audience-grids {
+  display: grid;
+  /* grid-template-columns: .91fr 1.09fr; */
+  gap: 110px;
+  align-items: center
+}
 .bp-audience .bp-lead {
   color: #adc5d8
 }

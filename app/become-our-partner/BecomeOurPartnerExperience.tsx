@@ -567,7 +567,7 @@ See How It Works              </a>
       </section>
 
       {/* ========== BENEFITS ========== */}
-         <div className="bp-container bp-audience-grid br-ma" >
+         <div className="bp-container bp-audience-grids br-ma" >
           <div>
             <span className="bp-eyebrow bp-scroll-in is-visible" >
               Who It&apos;s For
