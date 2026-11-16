@@ -168,7 +168,7 @@
         }
 
         .sales-tax-page .section {
-            padding: 135px 0;
+            padding: 100px 0;
             position: relative;
             overflow: hidden
         }
@@ -1986,7 +1986,7 @@
             }
 
             .sales-tax-page .section {
-                padding: 89px 0
+                padding: 50px 0
             }
 
             .sales-tax-page .hero-main {
@@ -1998,12 +1998,20 @@
 
             .sales-tax-page .hero {
                 min-height: 700px;
-                background-size: auto 480px;
-                background-position: 72% bottom
+                background-color: #f8fcff;
+                background-image: linear-gradient(180deg, #f8fcff 0%, rgba(248, 252, 255, .97) 45%, rgba(248, 252, 255, .88) 69%, rgba(248, 252, 255, .62) 100%), url("/assets/sales-tax-filing-ui-banner.png");
+                background-size: 100% 100%, auto 480px;
+                background-position: center, 72% bottom;
+                background-repeat: no-repeat
             }
 
             .sales-tax-page .hero:before {
-                background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, .97) 48%, rgba(255, 255, 255, .78) 70%, rgba(255, 255, 255, 0) 100%)
+                display: none
+            }
+
+            .sales-tax-page .hero-main {
+                position: relative;
+                z-index: 1
             }
 
             .sales-tax-page .hero h1 {
@@ -2254,6 +2262,16 @@
 
             .sales-tax-page .challenge-tile:nth-child(5) {
                 grid-column: auto
+            }
+            .sales-tax-page .challenges-list{
+                grid-template-columns: 1fr 1fr;
+            }
+            .sales-tax-page .challenge-tile h3{
+                font-size: 16px;
+            }
+
+            .sales-tax-page .challenge-tile{
+                padding: 18px;
             }
 
             .sales-tax-page .cap-card.feature {

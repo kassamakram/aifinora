@@ -57,7 +57,7 @@ const serviceGroups = [
       },
       {
         name: "Wealth Management",
-        slug: "real-estate-business-wealth-management",
+        slug: "wealth-management",
       },
     ],
   },
@@ -172,6 +172,8 @@ export default function Header() {
                             href={
                               service.slug === "ask-finora"
                                 ? "/ask-finora"
+                                : service.slug === "wealth-management"
+                                  ? "/wealth-management"
                                   : service.slug === "revenue-recognition"
                                   ? "/revenue-recognition"
                                  : service.slug === "e-commerce-inventory-management"

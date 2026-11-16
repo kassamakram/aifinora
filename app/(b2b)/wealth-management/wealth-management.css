@@ -26,10 +26,6 @@
   box-sizing: border-box;
 }
 
-.rwm-root {
-  scroll-behavior: smooth;
-}
-
 .rwm-root button,
 .rwm-root input,
 .rwm-root select {
@@ -178,12 +174,10 @@
   font-size: 13px;
   font-weight: 800;
   line-height: 1.1;
-  transition: 0.23s;
   white-space: nowrap;
   border: 1px solid transparent;
 }
 .rwm-btn:hover {
-  transform: translateY(-3px);
   box-shadow: 0 14px 24px rgba(8, 65, 117, 0.12);
 }
 .rwm-btn.rwm-primary {
@@ -242,7 +236,7 @@
   max-width: 940px;
   font-weight: 800;
   margin: 5px auto 24px;
-  font-size: clamp(46px, 5.25vw, 77px);
+  font-size: clamp(46px, 5.25vw, 68px);
 }
 .rwm-hero .rwm-lead {
   max-width: 730px;
@@ -336,12 +330,10 @@
   border-radius: 17px;
   padding: 23px;
   background: linear-gradient(155deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.025));
-  transition: transform 0.32s, background 0.32s, border-color 0.32s;
   position: relative;
   overflow: hidden;
 }
 .rwm-asset:hover {
-  transform: translateY(-9px);
   border-color: rgba(37, 226, 240, 0.65);
   background: rgba(255, 255, 255, 0.12);
 }
@@ -451,7 +443,6 @@
   background: #fff;
   border-radius: 18px;
   padding: 22px 24px;
-  transition: background 0.25s, transform 0.25s, border 0.25s, box-shadow 0.25s;
   display: grid;
   grid-template-columns: 42px 1fr 30px;
   gap: 17px;
@@ -462,7 +453,6 @@
   background: #f1fbfd;
   border-color: #a7eaf2;
   box-shadow: var(--rwm-shadow);
-  transform: translateX(-3px);
 }
 .rwm-num {
   display: grid;
@@ -540,11 +530,9 @@
   padding: 30px 26px;
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.045);
-  transition: background 0.3s, transform 0.3s;
 }
 .rwm-bridge-node:hover {
   background: rgba(255, 255, 255, 0.095);
-  transform: translateY(-6px);
 }
 .rwm-bridge-node .rwm-step-mini {
   width: 48px;
@@ -703,12 +691,10 @@
   color: #0e5a82;
   border-radius: 50%;
   font-weight: 900;
-  transition: 0.2s;
 }
 .rwm-circle-btn:hover {
   background: #09284e;
   color: white;
-  transform: translateY(-2px);
 }
 .rwm-cap-track {
   display: flex;
@@ -729,12 +715,10 @@
   border: 1px solid #deebf3;
   border-radius: 22px;
   padding: 30px;
-  transition: 0.3s;
   position: relative;
   overflow: hidden;
 }
 .rwm-cap-card:hover {
-  transform: translateY(-5px);
   border-color: #8cdaea;
   box-shadow: 0 25px 40px rgba(20, 85, 130, 0.1);
 }
@@ -837,7 +821,6 @@
   font-size: 12px;
   color: #47708b;
   font-weight: 750;
-  transition: 0.25s;
 }
 .rwm-metric-tab:hover {
   background: #eaf9fc;
@@ -1158,6 +1141,8 @@
   display: grid;
   grid-template-columns: 0.82fr 1.18fr;
   gap: 70px;
+      margin-bottom: 40px;
+    margin-top: 40px;
 }
 .rwm-faq-layout h2 {
   max-width: 410px;
@@ -1247,19 +1232,6 @@
   gap: 12px;
   justify-content: center;
   flex-wrap: wrap;
-}
-
-/* ---------------- REVEAL ---------------- */
-.rwm-fadein {
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-.rwm-fadein:not(.rwm-visible) {
-  opacity: 0;
-  transform: translateY(23px);
-}
-.rwm-fadein.rwm-visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 /* ---------------- RESPONSIVE ---------------- */
@@ -1539,21 +1511,5 @@
     grid-template-columns: 37px 1fr 15px;
     gap: 11px;
     padding: 19px 15px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .rwm-root {
-    scroll-behavior: auto;
-  }
-  .rwm-root *,
-  .rwm-root *::before,
-  .rwm-root *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
-  .rwm-fadein:not(.rwm-visible) {
-    opacity: 1;
-    transform: none;
   }
 }

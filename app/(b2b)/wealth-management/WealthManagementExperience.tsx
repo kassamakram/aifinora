@@ -31,41 +31,41 @@ const CHALLENGES = [
 const BRIDGE = [
   {
     step: "01",
-    title: "Collect",
-    desc: "Bring property statements, rent rolls, mortgage data and bank records into one reconciliation queue.",
+    title: "Individual properties",
+    desc: "Rental income, operating costs, financing obligations, and supporting records for each location.",
   },
   {
     step: "02",
-    title: "Consolidate",
-    desc: "Map properties, entities and ownership structures to a consistent chart of accounts.",
+    title: "Comparable metrics",
+    desc: "Consistent reporting periods, documented calculations, and like-for-like portfolio comparisons.",
   },
   {
     step: "03",
-    title: "Report",
-    desc: "Produce portfolio-level reporting with drill-down into individual properties and metrics.",
+    title: "Portfolio decisions",
+    desc: "Cash flow planning, financing review, business objectives, and management conversations.",
   },
 ];
 
 const CAPABILITIES = [
   {
-    title: "Portfolio consolidation",
-    desc: "Aggregate property, entity and loan data into a single portfolio view — with documented elimination rules.",
+    title: "Cash flow planning",
+    desc: "Review projected rental receipts, operating costs, financing commitments, and liquidity.",
   },
   {
-    title: "Asset-level reporting",
-    desc: "Track NOI, cash flow, occupancy and yield for each property, side-by-side.",
+    title: "Financing overview",
+    desc: "Put property liabilities, interest commitments, and debt service into financial context.",
   },
   {
-    title: "Debt & covenant tracking",
-    desc: "Monitor loan balances, rate schedules and covenant thresholds across the portfolio.",
+    title: "Portfolio reporting",
+    desc: "Present property-level results, consolidated summaries, and transparent KPI definitions.",
   },
   {
     title: "Budget vs actual",
     desc: "Compare approved property budgets with recorded activity and identify material variances.",
   },
   {
-    title: "Scenario planning",
-    desc: "Model the portfolio impact of rate changes, vacancy and capital events with illustrative assumptions.",
+    title: "Exposure review",
+    desc: "Examine asset concentration, assumptions, and the financial dependencies worth monitoring.",
   },
   {
     title: "Investor reporting",
@@ -252,10 +252,10 @@ export default function WealthManagement() {
               </p>
               <div className="rwm-hero-actions">
                 <a className="rwm-btn rwm-primary" href="#rwm-assessment">
-                  Explore a sample portfolio <span>↗</span>
+                 Discuss Your Portfolio  <span>↗</span>
                 </a>
                 <a className="rwm-btn rwm-outline" href="#rwm-capabilities">
-                  See capabilities <span>→</span>
+             Explore Sample Portfolio   <span>→</span>
                 </a>
               </div>
               <div className="rwm-hero-trust">
@@ -323,7 +323,7 @@ export default function WealthManagement() {
             <div className="rwm-sticky-intro rwm-fadein">
               <div className="rwm-overline">02 / Where portfolio visibility breaks down</div>
               <h2>
-                Five properties. <span className="rwm-accent">One story that&apos;s hard to tell.</span>
+                One portfolio. <span className="rwm-accent">Too many moving parts.</span>
               </h2>
               <p className="rwm-lead">
                 When property, entity and loan data sit in different systems, portfolio-level reporting becomes slow
@@ -356,11 +356,13 @@ export default function WealthManagement() {
               <div>
                 <div className="rwm-overline">03 / Building portfolio visibility</div>
                 <h2>
-                  From scattered records to <span className="rwm-accent">a portfolio view.</span>
+                  Not just a list of assets.<span className="rwm-accent">A connected financial story.</span>
                 </h2>
               </div>
               <p className="rwm-lead">
-                Bring source records into a reconciliation flow that supports review and clearer reporting.
+                A portfolio view links the property records you maintain to the wider financial decisions your business needs to make.
+
+
               </p>
             </div>
             <div className="rwm-flow-bridge rwm-fadein">
@@ -376,8 +378,7 @@ export default function WealthManagement() {
               ))}
             </div>
             <p className="rwm-bridge-footnote">
-              Illustrative workflow. Actual source systems, mapping rules and review steps are agreed at
-              implementation.
+              Reporting and financial analysis support business decision-making; investment recommendations, valuations, and regulated advisory services require separate qualified review.
             </p>
           </div>
         </section>
@@ -388,21 +389,23 @@ export default function WealthManagement() {
             <aside className="rwm-fadein">
               <div className="rwm-overline">04 / Interactive scenario</div>
               <h2>
-                Test the math <span className="rwm-accent">before making decisions.</span>
+                See the position. <span className="rwm-accent">Test the assumptions.</span>
               </h2>
               <p className="rwm-lead">
-                Adjust the sample assumptions. The values below are illustrative only and not a substitute for
-                accounting or investment advice.
+          A useful review starts with assets, debt, income, expenses, and the objectives you are working toward—not a single headline number.
               </p>
               <div className="rwm-review-list">
-                <span><i className="rwm-tick">✓</i> NOI recalculates with vacancy</span>
-                <span><i className="rwm-tick">✓</i> Cash flow after debt service</span>
-                <span><i className="rwm-tick">✓</i> Portfolio cap rate estimate</span>
+                <span><i className="rwm-tick">✓</i> Property assets and estimated liabilities</span>
+                <span><i className="rwm-tick">✓</i> Rental and operating cash flow</span>
+                <span><i className="rwm-tick">✓</i> Annual financing commitments</span>
+                 <span><i className="rwm-tick">✓</i> Investment priorities and time horizons</span>
               </div>
             </aside>
             <div className="rwm-scenario rwm-fadein">
+              <span className="rwm-accent">An illustrative scenario studio</span>
               <div className="rwm-scenario-head">
-                <h3>Portfolio scenario</h3>
+                
+                <h3>What changes when assumptions move?</h3>
                 <span className="rwm-pill">Illustrative only</span>
               </div>
               <p className="rwm-small">
@@ -457,8 +460,8 @@ export default function WealthManagement() {
               <p className="rwm-scenario-note">
                 Illustrative calculations only. Do not represent underwriting, valuation or guaranteed returns.
               </p>
-              <a className="rwm-btn rwm-primary" href="#rwm-report">
-                See sample portfolio report →
+              <a className="rwm-btn rwm-primary" href="#">
+                ↺ Reset assumptions
               </a>
             </div>
           </div>
@@ -469,10 +472,14 @@ export default function WealthManagement() {
           <div className="rwm-wrap">
             <div className="rwm-intro-row rwm-fadein">
               <div className="rwm-section-head">
-                <div className="rwm-overline">05 / Capabilities</div>
+                <div className="rwm-overline">05 /  Financial planning capabilities</div>
                 <h2>
-                  Build a portfolio view <span className="rwm-accent">with evidence.</span>
+              Choose the view <span className="rwm-accent">that matters today.</span>
                 </h2>
+                  <p className="rwm-lead">
+Explore the financial planning and reporting lenses that help an asset-focused business stay organized.
+
+              </p>
               </div>
               <div className="rwm-scroll-arrows">
                 <button className="rwm-circle-btn" onClick={() => scrollCaps(-1)} aria-label="Scroll left">←</button>
@@ -500,10 +507,15 @@ export default function WealthManagement() {
         <section className="rwm-section rwm-analytics" id="rwm-analytics">
           <div className="rwm-wrap">
             <div className="rwm-section-head rwm-fadein">
-              <div className="rwm-overline">06 / Performance analytics</div>
+              <div className="rwm-overline">06 / performance analysis</div>
               <h2>
-                Compare property performance <span className="rwm-accent">on a common basis.</span>
+              Know the metrics. <span className="rwm-accent">Know what they mean.</span>
               </h2>
+               <p className="rwm-lead">
+                A portfolio view links the property records you maintain to the wider financial decisions your business needs to make.
+
+
+              </p>
             </div>
             <div className="rwm-analytics-shell rwm-fadein">
               <div className="rwm-analytics-head">
@@ -585,15 +597,20 @@ export default function WealthManagement() {
             <div className="rwm-report-side rwm-fadein">
               <div className="rwm-overline">07 / Sample report</div>
               <h2>
-                Property-by-property <span className="rwm-accent">performance.</span>
+            One report.
+<span className="rwm-accent">Every property in view.</span>
               </h2>
               <p className="rwm-lead">
-                A sample view of asset-level reporting with values that can be mapped back to source records.
+             Review a clear annual statement of operating income, expenses, property liabilities, and the cash position after scheduled debt service.
+
+
               </p>
               <div className="rwm-mini-list">
-                <span><i className="rwm-tick">✓</i> Property-level NOI, occupancy and cap rate</span>
-                <span><i className="rwm-tick">✓</i> Debt service snapshot per property</span>
-                <span><i className="rwm-tick">✓</i> Consistent with portfolio-level reporting</span>
+                <span><i className="rwm-tick">✓</i> Property and combined portfolio views</span>
+                <span><i className="rwm-tick">✓</i> Annual income, expenses and NOI</span>
+                <span><i className="rwm-tick">✓</i> Debt service and simplified cash flow</span>
+                                <span><i className="rwm-tick">✓</i> Downloadable illustrative CSV</span>
+
               </div>
             </div>
             <div className="rwm-report-paper rwm-fadein">
@@ -667,15 +684,15 @@ export default function WealthManagement() {
         <section className="rwm-section rwm-risk" id="rwm-risk">
           <div className="rwm-wrap rwm-risk-row">
             <div className="rwm-fadein">
-              <div className="rwm-overline">08 / Reporting considerations</div>
+              <div className="rwm-overline">08 / Professional oversight & risk</div>
               <h2>
-                Transparent assumptions. <span className="rwm-accent">Reviewable data.</span>
+               Useful intelligence.<span className="rwm-accent"> <br/>Responsible decisions.</span>
               </h2>
               <p className="rwm-lead">
-                Portfolio reporting requires clear methodology, source documentation and human review.
+Financial information only becomes helpful when assumptions are visible, source data is reviewed, and qualified people remain accountable for decisions.
               </p>
               <div className="rwm-risk-tag">
-                This demo is an illustrative UI. No values or scenarios should be relied upon for investment decisions.
+Professional advisory services, regulated investment advice, valuations, and legal/tax opinions are outside this illustrative demo unless separately confirmed in a written engagement.
               </div>
             </div>
             <div className="rwm-risk-list">
@@ -701,14 +718,23 @@ export default function WealthManagement() {
             <div className="rwm-fadein">
               <div className="rwm-overline">09 / Sample portfolio at a glance</div>
               <h2>
-                What a portfolio view <span className="rwm-accent">can look like.</span>
+                Show the analysis.<span className="rwm-accent">Not an invented success story.</span>
               </h2>
               <p className="rwm-lead">
-                An illustrative consolidated snapshot. Actual values depend on the properties, entities and records
-                involved.
+           A real client case study should be published only with documented facts, approved permissions, and credible before-and-after evidence. Until then, this section demonstrates the kind of review clients can expect to discuss.
+
               </p>
-              {/* <p className="rwm-case-kicker">FICTIONAL DEMO · NOT A CUSTOMER CASE STUDY</p> */}
-            </div>
+      {/* <div className="rwm-risk-tag">
+Potential evidence: financial reporting consistency, reconciliation coverage, review timeliness, documented property-level KPIs, and access to source records.
+
+              </div>       */}
+              
+               <div className="rwm-hero-actionss">
+             
+                <a className="rwm-btn rwm-outline" href="#rwm-capabilities">
+Discuss a relevant portfolio example    <span>→</span>
+                </a>
+              </div>      </div>
             <div className="rwm-case-panel rwm-fadein">
                               <p className="rwm-case-kicker">FICTIONAL DEMO · NOT A CUSTOMER CASE STUDY</p>
 
@@ -732,10 +758,11 @@ export default function WealthManagement() {
             <div className="rwm-fadein">
               <div className="rwm-overline">10 / FAQ</div>
               <h2>
-                Good questions. <span className="rwm-accent">Straightforward answers.</span>
+     A more complete picture <span className="rwm-accent">starts with the right questions.</span>
               </h2>
               <p className="rwm-lead">
-                A few questions portfolio owners often ask before discussing scope with the AI Finora team.
+Ask about the data you have, the report you need, and the decisions your property team is preparing for.
+
               </p>
             </div>
             <div className="rwm-faq-items rwm-fadein">
@@ -762,12 +789,11 @@ export default function WealthManagement() {
                   team.
                 </p>
                 <div className="rwm-btns">
-                  <a className="rwm-btn rwm-primary" href="https://www.aifinora.com/contact-us/">
+                  <a className="rwm-btn rwm-primary" href="/contact-us">
                     Request a Consultation <span>↗</span>
                   </a>
-                  <a className="rwm-btn rwm-ghost" href="#rwm-assessment">
-                    Try the scenario tool
-                  </a>
+                  <a className="rwm-btn rwm-ghost" href="/property-management-accounting">
+Explore Property Accounting                   </a>
                 </div>
               </div>
             </div>
