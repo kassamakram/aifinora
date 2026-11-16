@@ -237,8 +237,8 @@ export default function Header() {
           <Link href="/about" onClick={closeMobileMenu}>
             About
           </Link>
-          <Link href="/#approach" onClick={closeMobileMenu}>
-            Our Approach
+          <Link href="/become-our-partner" onClick={closeMobileMenu}>
+            Become Our Partner
           </Link>
           <Link href="/#team" onClick={closeMobileMenu}>
             Team
