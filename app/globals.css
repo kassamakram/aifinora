@@ -3767,6 +3767,7 @@
           gap: 8px;
           margin-top: 6px;
           padding: 13px 8px 15px;
+          display: none;
         }
         .header-cta {
           display: none;
@@ -4463,4 +4464,10 @@
 @media (max-width: 720px) {
   .review-badges { flex-direction: row; }
   .review-badge { width: auto; }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    margin-top: 70px;
+  }
 }

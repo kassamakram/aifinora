@@ -3158,6 +3158,7 @@ box-shadow: 0 10px 25px #0082e04d;
 @media (max-width: 768px) {
     .about-hero {
         isolation: isolate;
+        margin-top: 70px;
     }
 
     .about-hero::before {

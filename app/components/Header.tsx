@@ -244,7 +244,7 @@ export default function Header() {
           <Link href="/become-our-partner" onClick={closeMobileMenu}>
             Become Our Partner
           </Link>
-          <Link href="/#team" onClick={closeMobileMenu}>
+          <Link href="/teams" onClick={closeMobileMenu}>
             Team
           </Link>
           <Link href="/contact-us" onClick={closeMobileMenu}>

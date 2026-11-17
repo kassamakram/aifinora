@@ -24,8 +24,8 @@ export default function Hero() {
             </a>
           </div>
           <div className="micro-proof">
-            <i></i>
-            <span>Human expertise + smarter financial systems</span>
+            {/* <i></i> */}
+            {/* <span>Human expertise + smarter financial systems</span> */}
           </div>
            <div className="review-badges">
       {/* Google */}
