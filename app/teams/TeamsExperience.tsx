@@ -737,7 +737,7 @@ export default function Team() {
             <div className="team-cta-actions">
               <a
                 className="team-btn team-btn-cyan"
-                href="mailto:info@accountechstudio.com?subject=Get%20to%20know%20AI%20Finora"
+                href="/contact-us"
               >
                 Let&apos;s Connect <ArrowIcon />
               </a>
