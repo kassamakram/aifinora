@@ -1526,6 +1526,7 @@
   .team-stats {
     grid-template-columns: 1fr;
     gap: 14px;
+            margin-top: 25px;
   }
   .team-stat {
     justify-content: flex-start;
