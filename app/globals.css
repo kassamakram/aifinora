@@ -2945,9 +2945,7 @@
         }
       }
       @media (max-width: 780px) {
-        body {
-          padding-bottom: 48px;
-        }
+      
         .side-nav {
           top: auto;
           left: 0;
