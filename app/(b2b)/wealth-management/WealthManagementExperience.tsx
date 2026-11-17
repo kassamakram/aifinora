@@ -242,7 +242,7 @@ export default function WealthManagement() {
         <section className="rwm-hero">
           <div className="rwm-wrap">
             <div className="rwm-hero-copy">
-              <div className="rwm-overline"> wealth management</div>
+              <div className="rwm-overlines"> wealth management</div>
               <h1>
                 Make more informed decisions. <span className="rwm-accent">across your real estate portfolio.</span>
               </h1>

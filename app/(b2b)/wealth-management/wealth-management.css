@@ -1289,13 +1289,13 @@
     font-size: 43px;
   }
   .rwm-root h2 {
-    font-size: 37px;
+    font-size: 33px;
   }
   .rwm-hero {
     padding: 64px 0 0;
   }
   .rwm-hero h1 {
-    font-size: clamp(42px, 10vw, 61px);
+    font-size: clamp(37px, 7vw, 61px);
   }
   .rwm-hero .rwm-lead {
     font-size: 15px;
@@ -1511,5 +1511,31 @@
     grid-template-columns: 37px 1fr 15px;
     gap: 11px;
     padding: 19px 15px;
+  }
+}
+
+
+.rwm-overlines {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #217eb0;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  margin-bottom: 19px;
+}
+.rwm-overlines::before {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--rwm-cyan), #68e5ee);
+}
+
+@media (max-width: 768px) {
+  .rwm-overlines {
+    margin-top: 23px;
   }
 }
