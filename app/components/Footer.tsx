@@ -18,8 +18,8 @@ export default function Footer() {
           <div>
             <h4>Explore</h4>
             <Link href="/service">Our Services</Link>
-            <Link href="/#approach">The Finora Method</Link>
-            <Link href="/#results">Client Results</Link>
+            <Link href="/become-our-partner">Become Our Partner</Link>
+            <Link href="/#results">FAQS</Link>
             <Link href="/teams">Team</Link>
             <Link href="/contact-us">Contact</Link>
           </div>
