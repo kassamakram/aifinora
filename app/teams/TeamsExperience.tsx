@@ -719,10 +719,10 @@ export default function Team() {
         </section>
 
         {/* CTA */}
-        <section className="team-cta" id="contact">
+        <section className="team-ctas" id="contact">
           <div className="team-wrap team-cta-inner">
             <div>
-              <div className="team-eyebrow" style={{ color: '#56e1ef' }}>
+              <div className="team-eyebrow" style={{ color: '#157cc3' }}>
                 LET&apos;S TALK
               </div>
               <h2>
@@ -741,7 +741,7 @@ export default function Team() {
               >
                 Let&apos;s Connect <ArrowIcon />
               </a>
-              <a className="team-btn team-btn-light" href="tel:+8283670905">
+              <a className="team-btns team-btns-light" href="tel:+8283670905">
                 Call Our Team
               </a>
             </div>

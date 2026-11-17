@@ -1604,3 +1604,45 @@
     transform: none;
   }
 }
+.team-ctas{
+
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+.team-btns {
+  height: 48px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  transition: transform 0.25s, box-shadow 0.25s;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+}
+
+.team-btns:hover {
+  transform: translateY(-4px);
+}
+
+
+.team-btns-light {
+  color: #092653;
+    border: 1px solid #000;
+  background: #fff;
+  border-color: #d0e3f2;
+  border-radius: 8px;
+  min-height: 48px;
+}
+
+.team-btns-light:hover {
+  border-color: #000;
+  background: #000;
+  color: #fff;
+}
