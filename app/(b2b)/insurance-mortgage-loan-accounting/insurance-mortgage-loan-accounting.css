@@ -2182,7 +2182,8 @@
     width: calc(100% - 30px);
   }
   .imla-hero-top h1 {
-    font-size: 36px;
+    font-size: 34px;
+    margin-top: 50px;
   }
   .imla-hero-actions {
     flex-direction: column;
