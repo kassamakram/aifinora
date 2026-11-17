@@ -416,7 +416,7 @@
 
 .fbi-challenge-copy h2 {
   max-width: 450px;
-  font-size: clamp(62px, 4.3vw, 80px);
+  font-size: clamp(62px, 4.3vw, 60px);
   line-height: .88;
   letter-spacing: -.07em;
   margin: 0 0 30px;
@@ -1895,6 +1895,10 @@
 
   .fbi-wrap h2 {
     font-size: 34px;
+    
+ line-height: 1.1;
+    letter-spacing: -1px;
+
   }
 
   .fbi-eyebrow {
@@ -2040,3 +2044,9 @@
     transition: none !important;
   }
 }
+@media (max-width: 768px) {
+  .fbi-hero {
+    background-image: none;
+  }
+}
+

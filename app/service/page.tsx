@@ -887,7 +887,7 @@ export default function ServicePage() {
                 <img
                   className="service-demo__image"
                   alt="Reconciliation preview of a financial workspace"
-                  src="/assets/service-overview(1).png"
+                  src="/assets/Reconsilation.png"
                 />
               </div>
             </div>
@@ -899,7 +899,7 @@ export default function ServicePage() {
                 <img
                   className="service-demo__image"
                   alt="Reports preview of a financial workspace"
-                  src="/assets/service-overview.png"
+                  src="/assets/Reports.png"
                 />
               </div>
             </div>

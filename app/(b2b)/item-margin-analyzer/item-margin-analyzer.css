@@ -876,7 +876,7 @@
 
 @media (max-width: 600px) {
   .ima-root h1 {
-    font-size: 43px;
+    font-size: 39px;
   }
   .ima-hero {
     padding: 60px 0;
@@ -961,5 +961,14 @@
   .ima-reveal {
     opacity: 1;
     transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .ima-eyebrow {
+    line-height: 21px;
+  }
+    .ima-eyebrow:before {
+    display: none;
   }
 }
