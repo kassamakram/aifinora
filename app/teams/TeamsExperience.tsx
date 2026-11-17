@@ -779,7 +779,7 @@ export default function Team() {
                 <p>{selectedPerson.bio}</p>
                 <a
                   className="team-btn team-btn-dark"
-                  href="mailto:info@accountechstudio.com?subject=Connect%20with%20your%20team"
+                  href="/profile"
                 >
                   Connect with Our Team <ArrowIcon />
                 </a>
