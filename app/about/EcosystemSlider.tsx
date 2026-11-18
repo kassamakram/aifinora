@@ -29,7 +29,7 @@ const slides = [
       title: "Bookkeeping & Operations",
       description: "Keep your financial workflows organized and up to date.",
       image:
-        "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80",
+        "/assets/bookkeeping -operations.png",
       imageAlt: "Professional bookkeeping and organized accounting operations",
       icon: "operations",
       linkText: "Explore Bookkeeping",
@@ -39,7 +39,7 @@ const slides = [
       title: "Financial Intelligence",
       description: "Turn financial data into practical, timely insights.",
       image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+        "/assets/financial-intelligence.png",
       imageAlt: "Financial intelligence and data analytics dashboard",
       icon: "insights",
       linkText: "Explore Insights",
@@ -51,7 +51,7 @@ const slides = [
       title: "Financial Clarity for Business",
       description: "Bring reporting, automation, and expert support together.",
       image:
-        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+        "/assets/clarity-business.png",
       imageAlt: "Corporate financial clarity and executive business workspace",
       icon: "business",
       linkText: "Explore Business Solutions",
@@ -61,7 +61,7 @@ const slides = [
       title: "Plan for What Comes Next",
       description: "Make confident financial decisions with a clearer picture.",
       image:
-        "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+        "/assets/plan-for-what.png",
       imageAlt: "Strategic financial planning and confident business growth",
       icon: "personal",
       linkText: "Talk to Our Team",
