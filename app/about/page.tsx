@@ -52,7 +52,7 @@ export default function AboutPage() {
               </a>
               <a
                 className="btn btn-light"
-                href="mailto:info@aifinora.com?subject=Get%20in%20Touch"
+                href="/contact-us"
               >
                 Get in Touch <span className="arrow">↗</span>
               </a>
@@ -538,7 +538,7 @@ export default function AboutPage() {
                 </a>
                 <a
                   className="btn btn-light"
-                  href="mailto:info@aifinora.com?subject=Get%20in%20Touch"
+                  href="/contact-us"
                 >
                   <span className="about-cta__button-icon" aria-hidden="true">
                     <svg viewBox="0 0 20 20">
