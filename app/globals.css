@@ -2776,6 +2776,32 @@
         max-width: 340px;
         color: #aabbd1;
       }
+      .footer-socials {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .footer-social-link.footer-social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        color: #adc0d6;
+        margin-bottom: 0;
+        transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .footer-social-link.footer-social-link:hover {
+        background: rgba(0, 229, 245, 0.14);
+        border-color: rgba(0, 229, 245, 0.55);
+        color: #00e5f5;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 14px rgba(0, 229, 245, 0.25);
+      }
       .footer-grid h4 {
         color: white;
         font-size: 12px;
