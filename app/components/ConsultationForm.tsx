@@ -80,11 +80,17 @@ export default function ConsultationForm() {
             <option value="" disabled>
               Service Interest *
             </option>
-            <option>Monthly Bookkeeping</option>
-            <option>Reconciliations</option>
-            <option>Financial Reporting</option>
-            <option>AP &amp; AR</option>
-            <option>Automation &amp; Advisory</option>
+            <option>Monthly Bookkeeping &amp; Close</option>
+            <option>Bank &amp; Credit Card Reconciliation</option>
+            <option>Financial Reporting &amp; Intelligence</option>
+            <option>AP &amp; AR Management</option>
+            <option>Payroll &amp; 1099 Contractor Support</option>
+            <option>Tax-Ready Books &amp; CPA Collaboration</option>
+            <option>AI-Powered Workflow Automation</option>
+            <option>Cash Flow Forecasting &amp; Budgeting</option>
+            <option>Fractional CFO &amp; Advisory</option>
+            <option>Personal Bookkeeping &amp; Wealth Tracking</option>
+            <option>Custom Enterprise / Multi-Entity Package</option>
             <option>Other</option>
           </select>
           <svg

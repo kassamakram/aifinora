@@ -4,6 +4,7 @@ import { useState } from "react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ConsultationForm from "../components/ConsultationForm";
+import AllServicesSection from "./AllServicesSection";
 import "./service.css";
 
 const processSteps = [
@@ -824,7 +825,7 @@ export default function ServicePage() {
           <div className="service-demo__inner">
             <div className="service-demo__intro">
               <span className="service-demo__eyebrow">
-                07 / PRODUCT DEMONSTRATION
+                06 / PRODUCT DEMONSTRATION
               </span>
               <h2 id="service-demo-title">
                 See your financial world <span>more clearly.</span>
@@ -914,7 +915,7 @@ export default function ServicePage() {
         <section className="service-case" aria-labelledby="service-case-title">
           <div className="service-case__inner">
             <div className="service-section-heading">
-              <span className="eyebrow">06 / REAL CLIENT STORIES</span>
+              <span className="eyebrow">07 / REAL CLIENT STORIES</span>
               <h2 id="service-case-title">
                 Real work. Real progress.{" "}
                 <span className="grad">Better financial habits.</span>
@@ -975,88 +976,8 @@ export default function ServicePage() {
           </div>
         </section>
 
-        {/* HOW WE HELP */}
-        <section
-          className="service-services"
-          aria-labelledby="service-services-title"
-        >
-          <div className="service-services__inner">
-            <div className="service-section-heading">
-              <span className="eyebrow">08 / HOW WE HELP</span>
-              <h2 id="service-services-title">
-                One partner. <span className="grad">More ways to grow.</span>
-              </h2>
-              <p>
-                Flexible financial support that helps keep your operations
-                organized as your business grows.
-              </p>
-            </div>
-            <div className="service-services__grid">
-              <article className="service-service-card">
-                <span className="service-service-card__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 6h14v12H5z" />
-                    <path d="M8 10h8m-8 4h5" />
-                  </svg>
-                </span>
-                <h3>AP &amp; AR management</h3>
-                <p>
-                  Know what is owed, what&apos;s outstanding and what needs
-                  attention.
-                </p>
-                <a href="mailto:info@aifinora.com?subject=AP%20and%20AR%20Management">
-                  Explore service →
-                </a>
-              </article>
-              <article className="service-service-card">
-                <span className="service-service-card__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <circle cx="9" cy="8" r="3" />
-                    <path d="M3.5 19v-1a5.5 5.5 0 0 1 11 0v1h-11Zm12-7a3 3 0 1 0-1-5.8M17 14a5 5 0 0 1 3.5 4.8v.2H18" />
-                  </svg>
-                </span>
-                <h3>Payroll &amp; contractors</h3>
-                <p>
-                  Keep payroll-related entries and contractor records organized.
-                </p>
-                <a href="mailto:info@aifinora.com?subject=Payroll%20and%20Contractor%20Support">
-                  Explore service →
-                </a>
-              </article>
-              <article className="service-service-card">
-                <span className="service-service-card__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M4 19V5m0 14h17" />
-                    <path d="m7 15 4-4 3 2 5-6" />
-                    <path d="M16 7h3v3" />
-                  </svg>
-                </span>
-                <h3>Financial reporting</h3>
-                <p>
-                  Understand your financial position with timely, clear reports.
-                </p>
-                <a href="mailto:info@aifinora.com?subject=Financial%20Reporting">
-                  Explore service →
-                </a>
-              </article>
-              <article className="service-service-card">
-                <span className="service-service-card__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 4h14v17H5z" />
-                    <path d="M8 8h8m-8 4h8m-8 4h5" />
-                  </svg>
-                </span>
-                <h3>Tax-ready books</h3>
-                <p>
-                  Keep your records organized for a smoother tax-time handoff.
-                </p>
-                <a href="mailto:info@aifinora.com?subject=Tax-Ready%20Books">
-                  Explore service →
-                </a>
-              </article>
-            </div>
-          </div>
-        </section>
+        {/* ALL SERVICES & CAPABILITIES */}
+        <AllServicesSection />
 
         {/* FINAL CTA */}
         <section
@@ -1116,13 +1037,20 @@ export default function ServicePage() {
                   <span className="sr-only">Service you need</span>
                   <select name="Service" defaultValue="">
                     <option value="" disabled>
-                      Bookkeeping &amp; Financial Operations
+                      Select the service you need
                     </option>
-                    <option>Monthly bookkeeping</option>
-                    <option>Reconciliations</option>
-                    <option>Financial reporting</option>
-                    <option>AP &amp; AR</option>
-                    <option>Other</option>
+                    <option>Monthly Bookkeeping &amp; Close</option>
+                    <option>Bank &amp; Credit Card Reconciliation</option>
+                    <option>Financial Reporting &amp; Intelligence</option>
+                    <option>AP &amp; AR Management</option>
+                    <option>Payroll &amp; 1099 Contractor Support</option>
+                    <option>Tax-Ready Books &amp; CPA Collaboration</option>
+                    <option>AI-Powered Workflow Automation</option>
+                    <option>Cash Flow Forecasting &amp; Budgeting</option>
+                    <option>Fractional CFO &amp; Advisory</option>
+                    <option>Personal Bookkeeping &amp; Wealth Tracking</option>
+                    <option>Custom Enterprise / Multi-Entity Package</option>
+                    <option>Other / Full Financial Operations</option>
                   </select>
                 </label>
                 <label>
