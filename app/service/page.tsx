@@ -175,16 +175,41 @@ export default function ServicePage() {
           aria-label="Financial operations services"
         >
           <div className="service-ribbon__inner">
-            <span className="service-ribbon__label">
+            {/* <span className="service-ribbon__label">
               Built for modern financial operations
-            </span>
-            <span>QuickBooks workflows</span>
-            <span>Reconciliations</span>
-            <span>Monthly Close</span>
-            <span>Reporting</span>
-            <span>Visibility</span>
+            </span> */}
+            <div className="service-ribbon__logos">
+              <img
+                src="/assets/QuickBooks_idH8urRJxv_0.webp"
+                alt="QuickBooks"
+                className="service-ribbon__logo"
+              />
+              <img
+                src="/assets/Xero_Logo_1.webp"
+                alt="Xero"
+                className="service-ribbon__logo"
+              />
+              <img
+                src="/assets/Zoho_idb7XCQtPE_1.webp"
+                alt="Zoho Books"
+                className="service-ribbon__logo"
+              />
+              <img
+                src="/assets/NetSuite_idNc45xmoe_1.webp"
+                alt="NetSuite"
+                className="service-ribbon__logo"
+              />
+              <img
+                src="/assets/Sage_idtX4CB4y2_1.webp"
+                alt="Sage"
+                className="service-ribbon__logo"
+              />
+            </div>
           </div>
         </section>
+
+        {/* ALL SERVICES & CAPABILITIES */}
+        <AllServicesSection />
 
         {/* CHALLENGES */}
         <section
@@ -976,9 +1001,6 @@ export default function ServicePage() {
           </div>
         </section>
 
-        {/* ALL SERVICES & CAPABILITIES */}
-        <AllServicesSection />
-
         {/* FINAL CTA */}
         <section
           className="service-final-cta"
@@ -1062,10 +1084,10 @@ export default function ServicePage() {
                 </label>
                 <button type="submit">Get started</button>
               </form>
-              <p className="service-final-cta__privacy">
+              {/* <p className="service-final-cta__privacy">
                 Your information stays private and is used only to respond to
                 your request.
-              </p>
+              </p> */}
             </div>
           </div>
         </section>
