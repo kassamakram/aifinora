@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import HeaderSearch from "./HeaderSearch";
 
 const serviceGroups = [
   {
@@ -175,50 +176,50 @@ export default function Header() {
                                 : service.slug === "wealth-management"
                                   ? "/wealth-management"
                                   : service.slug === "revenue-recognition"
-                                  ? "/revenue-recognition"
-                                 : service.slug === "e-commerce-inventory-management"
-                                  ? "/e-commerce-inventory-management"
-                                : service.slug === "item-margin-analyzer"
-                                  ? "/item-margin-analyzer"
-                                : service.slug === "pos-reconciliation"
-                                  ? "/pos-reconciliation"
-                                 : service.slug === "key-service-industry-kpis"
-                                  ? "/key-service-industry-kpis"
-                                 : service.slug === "project-cost-accounting"
-                                  ? "/project-cost-accounting"
-                                 : service.slug === "billing-management"
-                                  ? "/billing-management"
-                                : service.slug === "client-billing"
-                                  ? "/client-billing"
-                                : service.slug === "insurance-mortgage-loan-accounting"
-                                  ? "/insurance-mortgage-loan-accounting"
-                                : service.slug === "property-management-accounting"
-                                  ? "/property-management-accounting"
-                                 : service.slug === "insurance-reconciliation"
-                                  ? "/insurance-reconciliation"
-                                  : service.slug === "inventory-management"
-                                  ? "/inventory-management"
-                                   : service.slug === "sales-tax-filing"
-                                  ? "/sales-tax-filing"
-                                : service.slug === "amazon-reconciliation"
-                                  ? "/amazon-reconciliation"
-                                
-                                : service.slug === "month-end-close-automation"
-                                  ? "/month-end-close-automation"
-                                : service.slug === "financial-dashboards-and-insights"
-                                  ? "/financial-dashboards-and-insights"
-                                : service.slug === "financial-reporting"
-                                  ? "/financial-reporting"
-                                : service.slug === "personal-bookkeeping"
-                                  ? "/personal-bookkeeping"
-                                  : service.slug === "personal-wealth-management"
-                                    ? "/personal-wealth-management"
-                                : service.slug === "business-bookkeeping"
-                                  ? "/business-bookkeeping"
-                                  : service.slug === "cash-flow-management"
-                                    ? "/cash-flow-management"
-                                  : `/services#${service.slug}`
-                                  
+                                    ? "/revenue-recognition"
+                                    : service.slug === "e-commerce-inventory-management"
+                                      ? "/e-commerce-inventory-management"
+                                      : service.slug === "item-margin-analyzer"
+                                        ? "/item-margin-analyzer"
+                                        : service.slug === "pos-reconciliation"
+                                          ? "/pos-reconciliation"
+                                          : service.slug === "key-service-industry-kpis"
+                                            ? "/key-service-industry-kpis"
+                                            : service.slug === "project-cost-accounting"
+                                              ? "/project-cost-accounting"
+                                              : service.slug === "billing-management"
+                                                ? "/billing-management"
+                                                : service.slug === "client-billing"
+                                                  ? "/client-billing"
+                                                  : service.slug === "insurance-mortgage-loan-accounting"
+                                                    ? "/insurance-mortgage-loan-accounting"
+                                                    : service.slug === "property-management-accounting"
+                                                      ? "/property-management-accounting"
+                                                      : service.slug === "insurance-reconciliation"
+                                                        ? "/insurance-reconciliation"
+                                                        : service.slug === "inventory-management"
+                                                          ? "/inventory-management"
+                                                          : service.slug === "sales-tax-filing"
+                                                            ? "/sales-tax-filing"
+                                                            : service.slug === "amazon-reconciliation"
+                                                              ? "/amazon-reconciliation"
+
+                                                              : service.slug === "month-end-close-automation"
+                                                                ? "/month-end-close-automation"
+                                                                : service.slug === "financial-dashboards-and-insights"
+                                                                  ? "/financial-dashboards-and-insights"
+                                                                  : service.slug === "financial-reporting"
+                                                                    ? "/financial-reporting"
+                                                                    : service.slug === "personal-bookkeeping"
+                                                                      ? "/personal-bookkeeping"
+                                                                      : service.slug === "personal-wealth-management"
+                                                                        ? "/personal-wealth-management"
+                                                                        : service.slug === "business-bookkeeping"
+                                                                          ? "/business-bookkeeping"
+                                                                          : service.slug === "cash-flow-management"
+                                                                            ? "/cash-flow-management"
+                                                                            : `/services#${service.slug}`
+
                             }
                             onClick={closeMobileMenu}
                           >
@@ -248,15 +249,18 @@ export default function Header() {
             Team
           </Link>
           <Link href="/contact-us" onClick={closeMobileMenu}>
-            Contact 
+            Contact
           </Link>
         </nav>
-        <a
-          className="btn btn-primary header-cta"
-          href="mailto:info@aifinora.com?subject=Free%20Financial%20Review%20Request"
-        >
-          Book a Free Review <span className="arrow">↗</span>
-        </a>
+        <div className="header-actions">
+          <HeaderSearch />
+          <a
+            className="btn btn-primary header-cta"
+            href="mailto:info@aifinora.com?subject=Free%20Financial%20Review%20Request"
+          >
+            Book a Free Review <span className="arrow">↗</span>
+          </a>
+        </div>
         <button
           className="mobile-toggle"
           id="mobileToggle"
