@@ -60,7 +60,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #15cadb;
+  /* outline: 3px solid #15cadb; */
   outline-offset: 3px
 }
 
