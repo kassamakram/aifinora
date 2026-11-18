@@ -381,6 +381,7 @@ button:disabled {
   min-width: 0;
   min-height: 50px;
   padding: 0 26px;
+      margin-bottom: -30px;
   border-right: 1px solid rgba(164, 202, 231, .22)
 }
 
