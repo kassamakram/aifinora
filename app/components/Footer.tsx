@@ -148,20 +148,36 @@ export default function Footer() {
             <Link href="/financial-reporting">Financial Reporting</Link>
             <Link href="/project-cost-accounting">Project Cost Accounting</Link>
           </div>
-          <div>
+          <div className="footer-contact-col">
             <h4>Get in Touch</h4>
             <a href="tel:+8283670905">(828) 367-0905</a>
             <a href="mailto:sales@aifinora.com">sales@aifinora.com</a>
             <a
-              href="/"
+              href="https://www.aifinora.com"
               target="_blank"
               rel="noopener noreferrer"
             >
               www.aifinora.com
             </a>
-            <span>45 Grant Mercer Drive
-Youngsville,<br/> NC 27525
-United States</span>
+            <div className="footer-map-card">
+              <iframe
+                title="AI Finora Office Location"
+                src="https://maps.google.com/maps?q=45+Grant+Mercer+Drive,+Youngsville,+NC+27596&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                className="footer-map-iframe"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+              <a
+                href="https://maps.google.com/?q=45+Grant+Mercer+Drive,+Youngsville,+NC+27596"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-map-overlay-btn"
+                aria-label="Open location in Google Maps"
+              >
+                <span>Youngsville, NC</span>
+                <span className="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
         </div>
         <div className="footer-bottom">
