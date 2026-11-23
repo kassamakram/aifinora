@@ -159,6 +159,10 @@ export default function Footer() {
             >
               www.aifinora.com
             </a>
+                        <a>45 Grant Mercer Drive
+Youngsville, NC 27525
+United States</a>
+
             <div className="footer-map-card">
               <iframe
                 title="AI Finora Office Location"
@@ -167,16 +171,10 @@ export default function Footer() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
-              <a
-                href="https://maps.google.com/?q=45+Grant+Mercer+Drive,+Youngsville,+NC+27596"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-map-overlay-btn"
-                aria-label="Open location in Google Maps"
-              >
-                <span>Youngsville, NC</span>
-                <span className="arrow" aria-hidden="true">↗</span>
-              </a>
+             
+                <span className="arro">Youngsville, NC</span>
+                {/* <span className="arrow" aria-hidden="true">↗</span> */}
+             
             </div>
           </div>
         </div>
