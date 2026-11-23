@@ -21,7 +21,7 @@ const serviceGroups = [
     ],
   },
   {
-    category: "Core Accounting & Financial Technology",
+    category: "Financial Planning & Analysis (FP&A)",
     services: [
       { name: "Business Bookkeeping", slug: "business-bookkeeping" },
       { name: "Cash Flow Management", slug: "cash-flow-management" },
@@ -37,7 +37,7 @@ const serviceGroups = [
     ],
   },
   {
-    category: "E-commerce & Specialist Accounting",
+    category: "Tax Filing & Advisory",
     services: [
       { name: "Amazon Reconciliation", slug: "amazon-reconciliation" },
       { name: "Sales Tax Filing", slug: "sales-tax-filing" },
@@ -63,7 +63,7 @@ const serviceGroups = [
     ],
   },
   {
-    category: "Service Business & Food and Beverage Solutions",
+    category: "Outsourced CFO Services",
     services: [
       { name: "Client Billing", slug: "client-billing" },
       { name: "Project and Cost Accounting", slug: "project-cost-accounting" },
