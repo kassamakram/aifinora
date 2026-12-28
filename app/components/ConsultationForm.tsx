@@ -9,10 +9,9 @@ export default function ConsultationForm() {
           </svg>
         </span>
         <div>
-          <h2>Get a Free Consultation</h2>
+          <h2>Book your 20-minute discovery call</h2>
           <p>
-            Tell us about your needs and our team will get back to you within 1
-            business day.
+            No obligation and no hard sell. We will reply to arrange a time.
           </p>
         </div>
       </div>
@@ -30,7 +29,7 @@ export default function ConsultationForm() {
           </svg>
           <input
             type="text"
-            name="Full Name"
+            name="Your name"
             placeholder="Full Name *"
             autoComplete="name"
             required
@@ -43,7 +42,7 @@ export default function ConsultationForm() {
           </svg>
           <input
             type="email"
-            name="Business Email"
+            name="Work emai"
             placeholder="Business Email *"
             autoComplete="email"
             required
@@ -56,7 +55,7 @@ export default function ConsultationForm() {
           </svg>
           <input
             type="text"
-            name="Company Name"
+            name="Phone (optional)"
             placeholder="Company Name"
             autoComplete="organization"
           />
@@ -107,12 +106,12 @@ export default function ConsultationForm() {
           </svg>
           <textarea
             name="Requirements"
-            placeholder="Tell us about your requirements..."
+            placeholder=" What would you like help with?"
             rows={3}
           />
         </label>
         <button className="consultation-form__submit" type="submit">
-          Request a Consultation{" "}
+          Book my discovery call{" "}
           <span className="arrow" aria-hidden="true">
             →
           </span>
@@ -126,9 +125,8 @@ export default function ConsultationForm() {
             <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3" />
           </svg>
           <span>
-            Your Information
-            <br />
-            is Secure
+            No obligation
+           
           </span>
         </li>
         <li>
@@ -137,9 +135,7 @@ export default function ConsultationForm() {
             <path d="m8.5 12 2.2 2.2 4.8-5" />
           </svg>
           <span>
-            Confidential
-            <br />
-            &amp; Private
+            Plain-English answers
           </span>
         </li>
         <li>
@@ -147,9 +143,7 @@ export default function ConsultationForm() {
             <path d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z" />
           </svg>
           <span>
-            Quick
-            <br />
-            Response
+            Written price before work begins
           </span>
         </li>
       </ul>

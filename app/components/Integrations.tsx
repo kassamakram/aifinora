@@ -1,32 +1,15 @@
 export default function Integrations() {
   return (
-    <div className="integrations">
+    <div className="integrations" id="integrations">
       <div className="wrap integrations-inner">
-        <p>TRUSTED BY GROWING BUSINESSES</p>
+        <p>Support for the way you do business</p>
         <div className="names">
-          <span>
-            <img src="/assets/Zoho_idb7XCQtPE_1.webp" alt="Zoho" />
-          </span>
-          <span>
-            <img src="/assets/Xero_Logo_1.webp" alt="Xero" />
-          </span>
-          <span>
-            <img src="/assets/Sage_idtX4CB4y2_1.webp" alt="Sage" />
-          </span>
-          <span>
-            <img
-              src="/assets/QuickBooks_idH8urRJxv_0.webp"
-              alt="QuickBooks"
-              className="bigger"
-            />
-          </span>
-          <span>
-            <img
-              src="/assets/NetSuite_idNc45xmoe_1.webp"
-              alt="NetSuite"
-              className="bigger"
-            />
-          </span>
+          <span>Small businesses</span>
+          <span>Growing companies</span>
+          <span>Retail and wholesale</span>
+          <span>E-commerce</span>
+          <span>Multi-company groups</span>
+          <span>Business buyers and sellers</span>
         </div>
       </div>
     </div>

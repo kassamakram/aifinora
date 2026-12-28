@@ -3,18 +3,19 @@ export default function Insights() {
     <section className="section insights-section" id="insights">
       <div className="wrap">
         <div className="section-intro center">
-          <span className="eyebrow">LATEST INSIGHTS</span>
+          <span className="eyebrow">INSIGHTS</span>
           <h2>
-            Featured <span className="grad">Insights</span>
+            Practical answers for  <span className="grad">business owners</span>
           </h2>
-          <p>Actionable resources to accelerate your growth.</p>
+          <p>Publish each card when its article is live. All four topics come from your keyword sheet.
+</p>
           <a
             className="insights-all"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
           >
-            View All Articles <span aria-hidden="true">→</span>
+            Read all articles<span aria-hidden="true">→</span>
           </a>
         </div>
         <div className="insights-layout">
@@ -25,14 +26,10 @@ export default function Insights() {
             <div className="insight-feature-copy">
               <span className="insight-label">MACRO ECONOMY</span>
               <h3>
-                Fed’s <span>2026</span> Rate Hike
-                <br />
-                to <span>2027</span> Rate Cuts
+                How to build a <span>13-week </span> cash flow forecast 
               </h3>
               <p>
-                What the latest Fed signals mean for US businesses, and how to
-                prepare your finances for a higher-for-longer environment before
-                potential rate cuts in 2027.
+                A simple week-by-week method for spotting a cash gap while you still have options
               </p>
               <div className="insight-feature-action">
                 <a
@@ -60,10 +57,9 @@ export default function Insights() {
               </div>
               <div className="insight-card-copy">
                 <span className="insight-label">CASH FLOW</span>
-                <h3>How a 13-Week Cash Flow Forecast Prevents Surprises</h3>
+                <h3>How to clean up messy bookkeeping</h3>
                 <p>
-                  Get ahead of potential cash gaps and make smarter decisions with
-                  a rolling 13-week forecast.
+                  Where to begin, what to gather and when to ask for help
                 </p>
                 <div className="insight-meta">
                   <span>
@@ -89,10 +85,9 @@ export default function Insights() {
               </div>
               <div className="insight-card-copy">
                 <span className="insight-label">BOOKKEEPING</span>
-                <h3>5 Signs Your Books Need a Cleanup Before Tax Season</h3>
+                <h3>Bookkeeping vs. accounting: what is the difference?</h3>
                 <p>
-                  Catch these red flags early to avoid last-minute stress and keep
-                  your financials accurate.
+                  What each one does and why you need the first to trust the second
                 </p>
                 <div className="insight-meta">
                   <span>
@@ -118,10 +113,9 @@ export default function Insights() {
               </div>
               <div className="insight-card-copy">
                 <span className="insight-label">FINANCIAL STRATEGY</span>
-                <h3>Why Monthly Reconciliation Leads to Better Decisions</h3>
+                <h3>What is franchise tax?</h3>
                 <p>
-                  Accurate, up-to-date books give you the clarity to plan, pivot,
-                  and grow with confidence.
+                  Who may need to pay it and what to check in your state [VERIFY CURRENT TAX YEAR/RULE]
                 </p>
                 <div className="insight-meta">
                   <span>

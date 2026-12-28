@@ -5,12 +5,11 @@ export default function Team() {
         <div className="section-intro center">
           <span className="eyebrow">OUR TEAM</span>
           <h2>
-            Meet the team behind your{" "}
-            <span className="grad">financial clarity.</span>
+            Meet the people who {" "}
+            <span className="grad">look after your numbers</span>
           </h2>
           <p>
-            A dedicated team of finance, accounting, and technology experts who
-            genuinely care about your success.
+            Your finances are personal, so the people handling them should be easy to talk to. We ask questions, explain our thinking and tell you when something needs your attention.
           </p>
         </div>
         <div className="team-layout">

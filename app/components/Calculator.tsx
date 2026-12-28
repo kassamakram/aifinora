@@ -16,21 +16,20 @@ export default function Calculator() {
     <section className="section calculator" id="calculator">
       <div className="wrap calc-grid">
         <div>
-          <span className="eyebrow">A QUICK REALITY CHECK</span>
+          <span className="eyebrow">A QUICK CHECK</span>
           <h2>
-            What is manual bookkeeping{" "}
-            <span style={{ color: "#7adbe8" }}>costing your time?</span>
+            What is your time on the {" "}
+            <span style={{ color: "#7adbe8" }}>books worth?</span>
           </h2>
           <p>
-            Small recurring tasks add up. Adjust the sliders for an
-            illustrative estimate of the time value tied up in manual financial
-            admin.
+            An hour here and there adds up over a year. Move the sliders to see the value of the time you spend on financial admin.
+
           </p>
           <a
             href="mailto:info@aifinora.com?subject=I'd%20like%20to%20reduce%20bookkeeping%20time"
             className="btn btn-cyan"
           >
-            Talk About My Workflow <span className="arrow">↗</span>
+            Book a 20-minute discovery call <span className="arrow">↗</span>
           </a>
         </div>
         <div className="calc-card">
@@ -48,7 +47,7 @@ export default function Calculator() {
             onChange={(e) => setHours(Number(e.target.value))}
           />
           <div className="calc-line">
-            <span>Estimated value of your time / hour</span>
+            <span>What an hour of your time is worth</span>
             <b>${rate}</b>
           </div>
           <input
@@ -61,12 +60,11 @@ export default function Calculator() {
             onChange={(e) => setRate(Number(e.target.value))}
           />
           <div className="calc-result">
-            <small>Illustrative annual value of time spent</small>
+            <small>Value of your time over a year</small>
             <strong>{formattedResult}</strong>
           </div>
           <div className="calc-note">
-            Hours × hourly value × 52 weeks. This is an opportunity-cost
-            illustration, not a promise of savings or a quote for services.
+            This shows the value of your time. It is not a promise of savings or a quote.
           </div>
         </div>
       </div>

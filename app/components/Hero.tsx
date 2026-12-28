@@ -3,26 +3,28 @@ export default function Hero() {
     <section className="hero">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <span className="eyebrow">FINANCIAL CLARITY, REIMAGINED</span>
+          <span className="eyebrow">Financial clarity for growing businesses since 2018</span>
           <h1>
-            Make every number <span className="grad">move you forward.</span>
+            Outsourced accounting and <span className="grad">bookkeeping services for growing businesses</span>
           </h1>
           <p>
-            Finally, bookkeeping that does more than keep up. Expert
-            accountants, intelligent workflows, and actionable reporting —
-            built around the way your business grows.
+            Your profit and loss statement may show a healthy month, but will you have enough cash to cover Friday’s payroll? AI Finora keeps your books current and your reports clear, so you can answer that question before Friday arrives.
+
           </p>
           <div className="hero-actions">
             <a
               className="btn btn-primary"
               href="/contact-us"
             >
-              Get My Free Financial Review <span className="arrow">↗</span>
+              Book a 20-minute discovery call<span className="arrow">↗</span>
             </a>
             <a className="btn btn-light" href="#approach">
-              See How It Works <span className="arrow">→</span>
+              Explore our services<span className="arrow">→</span>
             </a>
           </div>
+          <p className="para">
+            No obligation. We listen, look at where things stand and suggest a sensible next step.
+          </p>
           <div className="micro-proof">
             {/* <i></i> */}
             {/* <span>Human expertise + smarter financial systems</span> */}
@@ -30,41 +32,41 @@ export default function Hero() {
            <div className="review-badges">
       {/* Google */}
       <div className="review-badge">
-        <svg className="rb-icon" viewBox="0 0 48 48" aria-hidden="true">
+        {/* <svg className="rb-icon" viewBox="0 0 48 48" aria-hidden="true">
           <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
           <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
           <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
           <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
-        </svg>
+        </svg> */}
         <div className="rb-text">
-          <span className="rb-stars" style={{ color: "#fbbc04" }}>★★★★★</span>
-          <b>Google · 4.9★</b>
-          <small>64+ reviews</small>
+          {/* <span className="rb-stars" style={{ color: "#fbbc04" }}>★★★★★</span> */}
+          <b>Working with business finances since 2018</b>
+          <small></small>
         </div>
       </div>
 
       {/* Trustpilot */}
       <div className="review-badge">
-        <svg className="rb-icon" viewBox="0 0 24 24" aria-hidden="true">
+        {/* <svg className="rb-icon" viewBox="0 0 24 24" aria-hidden="true">
           <path fill="#00b67a" d="M12 1.5l3.1 7.4 8 .6-6.1 5.2 1.9 7.8L12 18.2l-6.9 4.3 1.9-7.8L.9 9.5l8-.6z" />
-        </svg>
+        </svg> */}
         <div className="rb-text">
-          <span className="rb-stars" style={{ color: "#00b67a" }}>★★★★★</span>
-          <b>Trustpilot</b>
-          <small>Excellent rating</small>
+          {/* <span className="rb-stars" style={{ color: "#00b67a" }}>★★★★★</span> */}
+          <b>Scope and price agreed in writing first</b>
+          <small></small>
         </div>
       </div>
 
       {/* Sitejabber */}
       <div className="review-badge">
-        <svg className="rb-icon" viewBox="0 0 24 24" aria-hidden="true">
+        {/* <svg className="rb-icon" viewBox="0 0 24 24" aria-hidden="true">
           <path fill="#ff5a00" d="M12 2C6.5 2 2 5.8 2 10.5c0 2.2 1 4.2 2.6 5.7L3.5 21l4.7-2.2c1.2.4 2.5.6 3.8.6 5.5 0 10-3.8 10-8.4S17.5 2 12 2z" />
           <path fill="#fff" d="M12 6.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1L12 13.6l-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z" />
-        </svg>
+        </svg> */}
         <div className="rb-text">
-          <span className="rb-stars" style={{ color: "#ff5a00" }}>★★★★★</span>
-          <b>Sitejabber</b>
-          <small>Verified reviews</small>
+          {/* <span className="rb-stars" style={{ color: "#ff5a00" }}>★★★★★</span> */}
+          <b>Flagged entries reviewed by a specialist</b>
+          <small></small>
         </div>
       </div>
     </div>
@@ -197,15 +199,15 @@ export default function Hero() {
           <div className="float-chip chip-a">
             <div className="chip-icon">✓</div>
             <div>
-              <b>Reconciliation complete</b>
-              <span>More confidence, less chasing</span>
+              <b>Bills due</b>
+              <span>Invoices to collect</span>
             </div>
           </div>
           <div className="float-chip chip-b">
             <div className="chip-icon">↗</div>
             <div>
-              <b>Know the numbers</b>
-              <span>Make the next move</span>
+              <b>Books up to date</b>
+              <span>Cash this week</span>
             </div>
           </div>
         </div>

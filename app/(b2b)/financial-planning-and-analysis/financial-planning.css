@@ -1,0 +1,2824 @@
+.financialPlanningPage {
+            --navy: #091e3b;
+            --ink: #102544;
+            --muted: #536579;
+            --blue: #0787b7;
+            --cyan: #09add4;
+            --light: #eff9fb;
+            --line: #e0eaf0;
+            --white: #fff;
+            --radius: 18px
+        }
+
+        .financialPlanningPage, .financialPlanningPage * {
+            box-sizing: border-box
+        }
+
+        .financialPlanningPage {
+            scroll-behavior: smooth;
+            scroll-padding-top: 88px
+        }
+
+        .financialPlanningPage {
+            margin: 0;
+            color: var(--ink);
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.65;
+            background: white
+        }
+
+        .financialPlanningPage a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .financialPlanningPage button {
+            font: inherit;
+            cursor: pointer
+        }
+
+        .financialPlanningPage button:focus-visible,
+        .financialPlanningPage a:focus-visible,
+        .financialPlanningPage summary:focus-visible {
+            outline: 3px solid #13b9df;
+            outline-offset: 4px
+        }
+
+        .financialPlanningPage h1,
+        .financialPlanningPage h2,
+        .financialPlanningPage h3,
+        .financialPlanningPage p {
+            margin: 0
+        }
+
+        .financialPlanningPage h1,
+        .financialPlanningPage h2,
+        .financialPlanningPage h3 {
+            line-height: 1.14;
+            letter-spacing: -.045em
+        }
+
+        .financialPlanningPage p {
+            color: var(--muted)
+        }
+
+        .financialPlanningPage h1 {
+            font-size: clamp(2.55rem, 4.1vw, 4.42rem);
+            font-weight: 750
+        }
+
+        .financialPlanningPage h2 {
+            font-size: clamp(2rem, 3.25vw, 3.15rem);
+            font-weight: 740
+        }
+
+        .financialPlanningPage h1 span,
+        .financialPlanningPage h2 span {
+            color: var(--blue)
+        }
+
+        .financialPlanningPage h3 {
+            font-size: 1.23rem;
+            letter-spacing: -.025em;
+            font-weight: 700
+        }
+
+        .financialPlanningPage small {
+            font-size: .78rem
+        }
+
+        .financialPlanningPage .shell {
+            width: min(1200px, calc(100% - 72px));
+            margin-inline: auto
+        }
+
+        .financialPlanningPage .section {
+            padding: 94px 0
+        }
+
+        .financialPlanningPage .section-heading {
+            margin-bottom: 38px
+        }
+
+        .financialPlanningPage .section-heading p {
+            max-width: 665px;
+            margin-top: 16px;
+            font-size: 1.03rem
+        }
+
+        .financialPlanningPage .section-heading.center {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 44px
+        }
+
+        .financialPlanningPage .section-heading.center p {
+            margin-inline: auto
+        }
+
+        .financialPlanningPage .section-heading.split {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            gap: 70px;
+            align-items: end
+        }
+
+        .financialPlanningPage .section-heading.split p {
+            margin-top: 0
+        }
+
+        .financialPlanningPage .site-header {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, .96);
+            backdrop-filter: blur(16px);
+            z-index: 30;
+            border-bottom: 1px solid #e8f1f5
+        }
+
+        .financialPlanningPage .nav {
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 22px
+        }
+
+        .financialPlanningPage .brand {
+            display: flex;
+            gap: 9px;
+            align-items: center;
+            font-family: "Segoe UI", sans-serif;
+            letter-spacing: .09em;
+            font-weight: 400;
+            white-space: nowrap;
+            font-size: 17px;
+            color: #194366
+        }
+
+        .financialPlanningPage .brand b {
+            font-weight: 800
+        }
+
+        .financialPlanningPage .brand-mark {
+            width: 32px;
+            height: 32px;
+            flex: none;
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            transform: skew(-18deg);
+            position: relative;
+            border: 2px solid #27b4db;
+            border-radius: 9px;
+            padding: 5px
+        }
+
+        .financialPlanningPage .brand-mark i {
+            display: block;
+            background: linear-gradient(#05c7e9, #0875ad);
+            width: 4px;
+            height: 12px;
+            border-radius: 2px
+        }
+
+        .financialPlanningPage .brand-mark i:nth-child(2) {
+            height: 19px
+        }
+
+        .financialPlanningPage .brand-mark i:nth-child(3) {
+            height: 15px
+        }
+
+        .financialPlanningPage .nav nav {
+            display: flex;
+            gap: 26px;
+            font-size: 13px;
+            font-weight: 600;
+            align-items: center
+        }
+
+        .financialPlanningPage .nav nav a:hover {
+            color: var(--blue)
+        }
+
+        .financialPlanningPage .nav-cta {
+            background: var(--navy);
+            padding: 10px 18px;
+            border-radius: 8px;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            white-space: nowrap
+        }
+
+        .financialPlanningPage .nav-cta span {
+            margin-left: 9px;
+            color: #55e2f5
+        }
+
+        .financialPlanningPage .hamburger {
+            display: none;
+            background: transparent;
+            border: 0;
+            font-size: 24px;
+            color: var(--navy)
+        }
+
+        .financialPlanningPage .hero {
+            overflow: hidden;
+            position: relative;
+            background: radial-gradient(ellipse at 77% 43%, #c6ecfa 0, #eaf8fd 34%, #fff 70%);
+            padding: 82px 0 106px
+        }
+
+        .financialPlanningPage .hero-grid {
+            display: grid;
+            grid-template-columns: 1.04fr .96fr;
+            gap: 45px;
+            align-items: center;
+            position: relative;
+            z-index: 2
+        }
+
+        .financialPlanningPage .eyebrow {
+            font-size: 12px;
+            font-weight: 700;
+            background: #eaf6fa;
+            border: 1px solid #dcebf3;
+            padding: 6px 11px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 25px;
+            margin-bottom: 21px;
+            color: #245b79
+        }
+
+        .financialPlanningPage .eyebrow i,
+        .financialPlanningPage .dash-top i {
+            width: 7px;
+            height: 7px;
+            display: inline-block;
+            background: #05b4d8;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px #0ab1d421
+        }
+
+        .financialPlanningPage .hero-copy>p {
+            max-width: 610px;
+            margin: 22px 0 26px;
+            font-size: 1.04rem
+        }
+
+        .financialPlanningPage .actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap
+        }
+
+        .financialPlanningPage .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 14px 19px;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.35;
+            border-radius: 9px;
+            transition: transform .2s, box-shadow .2s;
+            min-height: 49px
+        }
+
+        .financialPlanningPage .btn:hover {
+            transform: translateY(-2px)
+        }
+
+        .financialPlanningPage .btn.primary {
+            background: linear-gradient(100deg, #0487c9, #11b8d7);
+            color: white;
+            box-shadow: 0 7px 21px #078dc32c
+        }
+
+        .financialPlanningPage .btn.secondary {
+            background: #fff;
+            border: 1px solid #dbe8ee;
+            color: #133a5b
+        }
+
+        .financialPlanningPage .btn.secondary span {
+            color: #0b8eb7
+        }
+
+        .financialPlanningPage .proof {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 22px;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #335572
+        }
+
+        .financialPlanningPage .proof span::first-letter {
+            color: #0caac7
+        }
+
+        .financialPlanningPage .hero-art {
+            position: relative;
+            min-height: 500px;
+            display: grid;
+            place-items: center;
+            isolation: isolate
+        }
+
+        .financialPlanningPage .orbit {
+            position: absolute;
+            border: 1px solid #fff9;
+            border-radius: 50%;
+            z-index: -1
+        }
+
+        .financialPlanningPage .orbit-a {
+            width: 96%;
+            height: 82%;
+            transform: rotate(-26deg);
+            box-shadow: 0 0 100px #8acfeb65
+        }
+
+        .financialPlanningPage .orbit-b {
+            width: 115%;
+            height: 90%;
+            transform: rotate(20deg);
+            border-color: #b4e3f1;
+            opacity: .65
+        }
+
+        .financialPlanningPage .dashboard {
+            width: 90%;
+            max-width: 485px;
+            background: #fff;
+            border: 10px solid #123b61;
+            border-radius: 20px;
+            box-shadow: 0 26px 60px #0b4f793d;
+            transform: rotate(-3deg);
+            overflow: hidden
+        }
+
+        .financialPlanningPage .dash-top {
+            background: #e8f3f9;
+            display: flex;
+            justify-content: space-between;
+            padding: 13px 17px;
+            font-size: 11px;
+            font-weight: 700;
+            color: #2b5a75
+        }
+
+        .financialPlanningPage .dash-top i {
+            margin-right: 6px
+        }
+
+        .financialPlanningPage .dots {
+            letter-spacing: 3px;
+            color: #7296b1
+        }
+
+        .financialPlanningPage .dash-body {
+            padding: 22px 22px 17px
+        }
+
+        .financialPlanningPage .dash-title {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            gap: 10px
+        }
+
+        .financialPlanningPage .dash-title small,
+        .financialPlanningPage .dash-title div>span {
+            display: block;
+            color: #6b7b8b;
+            font-size: 11px
+        }
+
+        .financialPlanningPage .dash-title strong {
+            display: block;
+            line-height: 1.15;
+            font-size: 32px;
+            letter-spacing: -.04em;
+            color: #173a60;
+            margin: 4px 0
+        }
+
+        .financialPlanningPage .dash-status {
+            white-space: nowrap;
+            border-radius: 7px;
+            padding: 6px 8px;
+            background: #ecf9f1;
+            color: #197e61;
+            font-size: 10px;
+            font-weight: 700
+        }
+
+        .financialPlanningPage .mini-chart {
+            height: 164px;
+            display: flex;
+            margin: 20px 0 9px;
+            gap: 10px
+        }
+
+        .financialPlanningPage .chart-grid {
+            height: 135px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            font-size: 9px;
+            color: #718396;
+            flex: none
+        }
+
+        .financialPlanningPage .bars {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            background: repeating-linear-gradient(to top, transparent 0, transparent calc(50% - 1px), #e7eef3 calc(50% - 1px), #e7eef3 50%);
+            height: 135px
+        }
+
+        .financialPlanningPage .bars>div {
+            position: relative;
+            display: flex;
+            align-items: end;
+            justify-content: center
+        }
+
+        .financialPlanningPage .bars b {
+            display: block;
+            height: var(--h);
+            width: 60%;
+            background: linear-gradient(0deg, #0886bf, #60d9ee);
+            border-radius: 6px 6px 0 0
+        }
+
+        .financialPlanningPage .bars>div:nth-child(2) b {
+            background: linear-gradient(0deg, #f0a35b, #f6ce9c)
+        }
+
+        .financialPlanningPage .bars small {
+            position: absolute;
+            top: 100%;
+            font-size: 8.5px;
+            white-space: nowrap;
+            color: #60748a
+        }
+
+        .financialPlanningPage .dash-bottom {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px
+        }
+
+        .financialPlanningPage .dash-bottom span {
+            background: #f2f7fa;
+            padding: 9px;
+            border-radius: 7px;
+            font-size: 9px;
+            color: #61778a
+        }
+
+        .financialPlanningPage .dash-bottom b {
+            display: block;
+            font-size: 15px;
+            color: #1b3e61
+        }
+
+        .financialPlanningPage .float-card {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: #ffffffec;
+            border: 1px solid white;
+            box-shadow: 0 9px 27px #0859911e;
+            border-radius: 13px;
+            padding: 11px 15px;
+            backdrop-filter: blur(10px);
+            white-space: nowrap
+        }
+
+        .financialPlanningPage .float-card small,
+        .financialPlanningPage .float-card strong {
+            display: block;
+            line-height: 1.4
+        }
+
+        .financialPlanningPage .float-card small {
+            font-size: 10px;
+            color: #64788a
+        }
+
+        .financialPlanningPage .float-card strong {
+            font-size: 17px;
+            color: #103957
+        }
+
+        .financialPlanningPage .mini-icon {
+            display: grid;
+            place-items: center;
+            width: 33px;
+            height: 33px;
+            border-radius: 8px;
+            background: #e2f8fc;
+            color: #078fbc;
+            font-weight: 800;
+            flex: none
+        }
+
+        .financialPlanningPage .mini-icon.green {
+            background: #e6f8ee;
+            color: #109c6e
+        }
+
+        .financialPlanningPage .mini-icon.violet {
+            background: #eeedfc;
+            color: #7276bc
+        }
+
+        .financialPlanningPage .revenue {
+            top: 11%;
+            left: -1%
+        }
+
+        .financialPlanningPage .margin {
+            top: 7%;
+            right: -3%
+        }
+
+        .financialPlanningPage .model {
+            bottom: 9%;
+            right: 0
+        }
+
+        .financialPlanningPage .art-caption {
+            position: absolute;
+            bottom: 0;
+            color: #4b6f85;
+            font-size: 10px
+        }
+
+        .financialPlanningPage .hero-wave {
+            height: 100px;
+            width: 125%;
+            position: absolute;
+            bottom: -70px;
+            left: -10%;
+            border-radius: 50% 50% 0 0;
+            background: white;
+            box-shadow: 0 -12px 40px #b4e5f652;
+            transform: rotate(-2deg)
+        }
+
+        .financialPlanningPage .challenge-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px
+        }
+
+        .financialPlanningPage .challenge {
+            padding: 27px;
+            border: 1px solid #e2edf1;
+            border-radius: var(--radius);
+            background: linear-gradient(145deg, #fff, #f7fbfd);
+            box-shadow: 0 8px 25px #18395506
+        }
+
+        .financialPlanningPage .challenge.c0 {
+            grid-column: span 2;
+            grid-row: span 2;
+            background: linear-gradient(145deg, #e7f7fb, #f7fcff);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 40px
+        }
+
+        .financialPlanningPage .challenge.c0 h3 {
+            font-size: 1.9rem;
+            max-width: 310px
+        }
+
+        .financialPlanningPage .challenge.c0 .glyph {
+            width: 68px;
+            height: 68px;
+            font-size: 32px;
+            margin-bottom: 26px
+        }
+
+        .financialPlanningPage .glyph,
+        .financialPlanningPage .service-icon {
+            display: grid;
+            place-items: center;
+            width: 43px;
+            height: 43px;
+            border-radius: 12px;
+            background: #e2f5fb;
+            color: #0789bb;
+            font-size: 23px;
+            line-height: 1;
+            flex: none;
+            font-weight: 750
+        }
+
+        .financialPlanningPage .g1 {
+            background: #e8f8ed;
+            color: #299e77
+        }
+
+        .financialPlanningPage .g2 {
+            background: #efeffb;
+            color: #7774ba
+        }
+
+        .financialPlanningPage .g3 {
+            background: #fff1df;
+            color: #c28a41
+        }
+
+        .financialPlanningPage .g4 {
+            background: #e4f5fb;
+            color: #2389ad
+        }
+
+        .financialPlanningPage .challenge h3,
+        .financialPlanningPage .standards-grid h3 {
+            margin: 17px 0 10px
+        }
+
+        .financialPlanningPage .challenge p,
+        .financialPlanningPage .standards-grid p {
+            font-size: .91rem
+        }
+
+        .financialPlanningPage .services {
+            background: radial-gradient(ellipse at 76% 0, #163c67 0, #0b2545 50%, #081c36 100%);
+            color: #fff
+        }
+
+        .financialPlanningPage .services h2 span,
+        .financialPlanningPage .closing h2 span {
+            color: #5bd9ef
+        }
+
+        .financialPlanningPage .services .section-heading p,
+        .financialPlanningPage .services p {
+            color: #c2d0df
+        }
+
+        .financialPlanningPage .service-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 16px
+        }
+
+        .financialPlanningPage .service-card {
+            grid-column: span 2;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 17px;
+            border: 1px solid #305476;
+            border-radius: 16px;
+            background: linear-gradient(150deg, #153b60b0, #0e2848);
+            transition: transform .2s, border-color .2s
+        }
+
+        .financialPlanningPage .service-card:hover {
+            transform: translateY(-4px);
+            border-color: #54d7e6
+        }
+
+        .financialPlanningPage .service-card.s0,
+        .financialPlanningPage .service-card.s1 {
+            grid-column: span 3;
+            flex-direction: row
+        }
+
+        .financialPlanningPage .service-card.s6 {
+            grid-column: span 6;
+            flex-direction: row
+        }
+
+        .financialPlanningPage .service-icon {
+            background: #134969;
+            color: #67e1f1;
+            box-shadow: inset 0 0 0 1px #2b6482
+        }
+
+        .financialPlanningPage .service-card h3 {
+            margin-bottom: 10px;
+            color: white
+        }
+
+        .financialPlanningPage .service-card p {
+            font-size: .93rem
+        }
+
+        .financialPlanningPage .inline-link {
+            color: #087fa9;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+            font-weight: 600
+        }
+
+        .financialPlanningPage .services .inline-link {
+            color: #7fe6f3
+        }
+
+        .financialPlanningPage .example {
+            background: #f0f9fc
+        }
+
+        .financialPlanningPage .scenario-panel {
+            background: #fff;
+            border: 1px solid #dcecf1;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 14px 38px #123c5510;
+            padding: 26px
+        }
+
+        .financialPlanningPage .scenario-head {
+            padding-bottom: 22px;
+            border-bottom: 1px solid #e3ecf2
+        }
+
+        .financialPlanningPage .scenario-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px
+        }
+
+        .financialPlanningPage .scenario-tabs button {
+            border: 1px solid #dbe8ef;
+            border-radius: 9px;
+            background: #f8fbfd;
+            padding: 12px 10px;
+            font-size: 13px;
+            color: #455b71;
+            font-weight: 650;
+            line-height: 1.3;
+            transition: .2s
+        }
+
+        .financialPlanningPage .scenario-tabs button[aria-pressed=true] {
+            background: #123c61;
+            color: #fff;
+            border-color: #123c61;
+            box-shadow: 0 5px 14px #133b6224
+        }
+
+        .financialPlanningPage .scenario-visual {
+            display: grid;
+            grid-template-columns: 1fr 1.65fr;
+            gap: 32px;
+            padding: 26px 0
+        }
+
+        .financialPlanningPage .selected-metric {
+            background: linear-gradient(132deg, #0b2443, #12416a);
+            padding: 26px;
+            border-radius: 12px;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center
+        }
+
+        .financialPlanningPage .selected-metric small {
+            color: #8edff2;
+            font-weight: 700;
+            min-height: 28px
+        }
+
+        .financialPlanningPage .selected-metric>span {
+            font-size: 12px;
+            color: #bdd3e5
+        }
+
+        .financialPlanningPage .selected-metric strong {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            letter-spacing: -.07em;
+            line-height: 1.3
+        }
+
+        .financialPlanningPage .selected-metric>div {
+            color: #7ce1f2;
+            font-size: 12px;
+            margin-top: 10px
+        }
+
+        .financialPlanningPage .scenario-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            justify-content: center
+        }
+
+        .financialPlanningPage .scenario-bar {
+            display: grid;
+            grid-template-columns: minmax(120px, 1.1fr) minmax(85px, 1.2fr) 83px;
+            align-items: center;
+            gap: 12px;
+            opacity: .59
+        }
+
+        .financialPlanningPage .scenario-bar.active {
+            opacity: 1
+        }
+
+        .financialPlanningPage .scenario-bar span {
+            font-size: 11px;
+            line-height: 1.3;
+            color: #4c6072
+        }
+
+        .financialPlanningPage .track {
+            height: 15px;
+            background: #edf4f7;
+            border-radius: 5px;
+            overflow: hidden
+        }
+
+        .financialPlanningPage .track i {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, #087bad, #16bfd6);
+            border-radius: 5px
+        }
+
+        .financialPlanningPage .scenario-bar:nth-child(2) .track i {
+            background: #e9a36a
+        }
+
+        .financialPlanningPage .scenario-bar b {
+            text-align: right;
+            font-size: 13px;
+            font-variant-numeric: tabular-nums
+        }
+
+        .financialPlanningPage .table-wrap {
+            overflow-x: auto;
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid #dfebf1
+        }
+
+        .financialPlanningPage table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 14px
+        }
+
+        .financialPlanningPage th,
+        .financialPlanningPage td {
+            padding: 15px 17px;
+            vertical-align: top;
+            border-bottom: 1px solid #e8f0f4
+        }
+
+        .financialPlanningPage thead {
+            background: #0d3458;
+            color: #fff
+        }
+
+        .financialPlanningPage thead th {
+            font-size: 12px;
+            letter-spacing: .015em
+        }
+
+        .financialPlanningPage tbody th {
+            font-weight: 650
+        }
+
+        .financialPlanningPage tbody tr:last-child>* {
+            border-bottom: 0
+        }
+
+        .financialPlanningPage .scenario-table {
+            min-width: 660px
+        }
+
+        .financialPlanningPage .scenario-table td {
+            text-align: right;
+            font-variant-numeric: tabular-nums
+        }
+
+        .financialPlanningPage .scenario-table thead th:not(:first-child) {
+            text-align: right
+        }
+
+        .financialPlanningPage .scenario-table tr.highlight th,
+        .financialPlanningPage .scenario-table tr.highlight td {
+            background: #e4f7fc
+        }
+
+        .financialPlanningPage .scenario-panel>p {
+            margin: 20px 0 12px
+        }
+
+        .financialPlanningPage .fine {
+            display: block;
+            color: #65798c;
+            margin-bottom: 18px
+        }
+
+        .financialPlanningPage .deliverable-panel {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 12px 38px #1039570b
+        }
+
+        .financialPlanningPage .deliverable-table {
+            min-width: 650px
+        }
+
+        .financialPlanningPage .deliverable-table tbody tr:nth-child(even) {
+            background: #f8fbfd
+        }
+
+        .financialPlanningPage .deliverable-table tbody td:last-child {
+            color: #087ba5;
+            font-weight: 620
+        }
+
+        .financialPlanningPage .table-note {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 19px 22px;
+            background: #eef9fb;
+            border-radius: 12px;
+            margin-top: 14px;
+            font-size: 14px
+        }
+
+        .financialPlanningPage .table-note p {
+            color: #46627a
+        }
+
+        .financialPlanningPage .process {
+            background: linear-gradient(120deg, #edf8fa, #f7fbfd)
+        }
+
+        .financialPlanningPage .process-flow {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            position: relative
+        }
+
+        .financialPlanningPage .process-flow:before {
+            content: "";
+            position: absolute;
+            left: 10%;
+            right: 10%;
+            height: 2px;
+            top: 29px;
+            background: linear-gradient(90deg, #06a7d3, #c4e1e9)
+        }
+
+        .financialPlanningPage .process-flow article {
+            position: relative;
+            background: white;
+            padding: 24px;
+            border: 1px solid #e1edf1;
+            border-radius: 15px;
+            margin-top: 28px;
+            box-shadow: 0 8px 20px #163b5310
+        }
+
+        .financialPlanningPage .step {
+            display: grid;
+            place-items: center;
+            width: 54px;
+            height: 54px;
+            margin-top: -53px;
+            margin-bottom: 20px;
+            border: 4px solid #edf8fa;
+            border-radius: 50%;
+            font-size: 15px;
+            font-weight: 800;
+            background: #078bb8;
+            color: white
+        }
+
+        .financialPlanningPage .process-flow article:nth-child(2) .step {
+            background: #31a4c0
+        }
+
+        .financialPlanningPage .process-flow article:nth-child(3) .step {
+            background: #14557e
+        }
+
+        .financialPlanningPage .process-flow h3 {
+            margin-bottom: 11px
+        }
+
+        .financialPlanningPage .process-flow p {
+            font-size: .94rem
+        }
+
+        .financialPlanningPage .process-note {
+            margin-top: 22px;
+            text-align: center
+        }
+
+        .financialPlanningPage .standards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px
+        }
+
+        .financialPlanningPage .standards-grid article {
+            padding: 25px;
+            border: 1px solid #deedf1;
+            border-radius: 16px;
+            background: #f2fbfd
+        }
+
+        .financialPlanningPage .standards-grid article:nth-child(2) {
+            background: #f5f3fb
+        }
+
+        .financialPlanningPage .standards-grid article:nth-child(3) {
+            background: #effaf5
+        }
+
+        .financialPlanningPage .standards-grid article:nth-child(4) {
+            background: #fdf8f0
+        }
+
+        .financialPlanningPage .learn {
+            margin-top: 20px;
+            font-size: .95rem
+        }
+
+        .financialPlanningPage .reviews {
+            background: #f6f9fb
+        }
+
+        .financialPlanningPage .review-warning {
+            max-width: 880px;
+            margin: -15px auto 26px;
+            padding: 11px 16px;
+            background: #fff2d9;
+            border: 1px solid #f1dbac;
+            border-radius: 8px;
+            color: #745528;
+            font-size: 13px;
+            text-align: center
+        }
+
+        .financialPlanningPage .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px
+        }
+
+        .financialPlanningPage .reviews-grid article {
+            display: flex;
+            flex-direction: column;
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 15px;
+            background: #fff
+        }
+
+        .financialPlanningPage .sample {
+            font-size: 11px;
+            font-weight: 750;
+            color: #9e6522
+        }
+
+        .financialPlanningPage .reviews-grid blockquote {
+            margin: 16px 0 20px;
+            color: #183757;
+            font-size: 1.07rem;
+            line-height: 1.55;
+            flex: 1
+        }
+
+        .financialPlanningPage .reviews-grid p {
+            font-size: 13px;
+            color: #4a667d;
+            font-weight: 600
+        }
+
+        .financialPlanningPage .audience-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px
+        }
+
+        .financialPlanningPage .audience-grid article {
+            display: flex;
+            gap: 16px;
+            align-items: start;
+            padding: 23px;
+            border: 1px solid #dce9ef;
+            background: linear-gradient(135deg, #fff, #f9fcfe);
+            border-radius: 15px
+        }
+
+        .financialPlanningPage .audience-grid article:last-child {
+            grid-column: span 2
+        }
+
+        .financialPlanningPage .audience-grid h3 {
+            margin: 0 0 8px
+        }
+
+        .financialPlanningPage .audience-grid p {
+            font-size: .94rem
+        }
+
+        .financialPlanningPage .nationwide {
+            background: linear-gradient(110deg, #e7f7fa, #f9fcff)
+        }
+
+        .financialPlanningPage .nationwide-grid {
+            display: grid;
+            grid-template-columns: .65fr 1fr;
+            gap: 70px;
+            align-items: center
+        }
+
+        .financialPlanningPage .nationwide .section-heading {
+            margin-bottom: 21px
+        }
+
+        .financialPlanningPage .nationwide p+p {
+            margin-top: 12px
+        }
+
+        .financialPlanningPage .nation-stat {
+            min-height: 278px;
+            border-radius: 20px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(130deg, #0b2443, #135278);
+            box-shadow: 0 15px 35px #123c6124;
+            color: #fff
+        }
+
+        .financialPlanningPage .nation-stat>span {
+            display: block;
+            font-size: 100px;
+            line-height: .95;
+            letter-spacing: -.09em;
+            font-weight: 800;
+            color: #6ee2ef
+        }
+
+        .financialPlanningPage .nation-stat b {
+            font-size: 22px;
+            letter-spacing: .02em
+        }
+
+        .financialPlanningPage .state-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 5px;
+            margin-top: 21px;
+            max-width: 300px
+        }
+
+        .financialPlanningPage .state-grid i {
+            height: 12px;
+            border-radius: 3px;
+            background: hsl(calc(188 + mod(var(--i), 4)*3) 70% 53%);
+            background: #41bfdd;
+            opacity: calc(.35 + var(--i)*.011)
+        }
+
+        .financialPlanningPage .faq-grid {
+            display: grid;
+            grid-template-columns: .72fr 1.28fr;
+            gap: 60px
+        }
+
+        .financialPlanningPage .faq-list {
+            border-top: 1px solid #dde8ef
+        }
+
+        .financialPlanningPage .faq-list details {
+            border-bottom: 1px solid #dde8ef
+        }
+
+        .financialPlanningPage .faq-list summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            cursor: pointer;
+            list-style: none;
+            padding: 18px 0;
+            font-size: 15px;
+            font-weight: 650;
+            color: #193553
+        }
+
+        .financialPlanningPage .faq-list summary::-webkit-details-marker {
+            display: none
+        }
+
+        .financialPlanningPage .faq-list summary i {
+            height: 23px;
+            width: 23px;
+            flex: none;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: #eef8fc;
+            color: #0789b5
+        }
+
+        .financialPlanningPage .faq-list summary i:before {
+            content: "+";
+            font-style: normal;
+            font-size: 18px
+        }
+
+        .financialPlanningPage .faq-list details[open] summary i:before {
+            content: "−"
+        }
+
+        .financialPlanningPage .faq-list details p {
+            font-size: .95rem;
+            padding: 0 28px 18px 0
+        }
+
+        .financialPlanningPage .closing {
+            background: radial-gradient(ellipse at 90% 60%, #164b76, #091d39 65%);
+            color: white;
+            padding-bottom: 46px
+        }
+
+        .financialPlanningPage .close-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .7fr;
+            gap: 70px;
+            align-items: center
+        }
+
+        .financialPlanningPage .closing .section-heading {
+            margin-bottom: 15px
+        }
+
+        .financialPlanningPage .closing p {
+            color: #becfe0
+        }
+
+        .financialPlanningPage .closing .btn {
+            width: 100%;
+            max-width: 360px
+        }
+
+        .financialPlanningPage .security {
+            font-size: 12px;
+            max-width: 360px;
+            margin-top: 12px
+        }
+
+        .financialPlanningPage .disclaimer {
+            border-top: 1px solid #2d4764;
+            font-size: 12px;
+            color: #9eb6cd;
+            padding-top: 19px;
+            margin-top: 32px
+        }
+
+        .financialPlanningPage footer {
+            background: #07172b;
+            color: #bed1e1;
+            padding: 42px 0
+        }
+
+        .financialPlanningPage .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 24px
+        }
+
+        .financialPlanningPage .footer-grid .brand {
+            color: #fff
+        }
+
+        .financialPlanningPage .footer-grid>div {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 13px
+        }
+
+        .financialPlanningPage .footer-grid a:hover {
+            color: #6ee5f3
+        }
+
+        @media(max-width:1050px) {
+            .financialPlanningPage .nav nav {
+                gap: 15px;
+                font-size: 12px
+            }
+
+            .financialPlanningPage .hero-grid {
+                gap: 23px
+            }
+
+            .financialPlanningPage .hero-art {
+                min-height: 440px
+            }
+
+            .financialPlanningPage .float-card {
+                padding: 8px 10px
+            }
+
+            .financialPlanningPage .float-card strong {
+                font-size: 14px
+            }
+
+            .financialPlanningPage .challenge-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .financialPlanningPage .challenge.c0 {
+                grid-row: auto;
+                grid-column: span 2;
+                min-height: 200px
+            }
+
+            .financialPlanningPage .challenge.c0 h3 {
+                max-width: none
+            }
+
+            .financialPlanningPage .challenge.c0 .glyph {
+                width: 48px;
+                height: 48px;
+                margin-bottom: 12px;
+                font-size: 25px
+            }
+
+            .financialPlanningPage .standards-grid {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:780px) {
+            .financialPlanningPage .shell {
+                width: calc(100% - 36px)
+            }
+
+            .financialPlanningPage .nav {
+                height: 64px
+            }
+
+            .financialPlanningPage .nav nav {
+                display: none;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 20px;
+                flex-direction: column;
+                align-items: stretch;
+                box-shadow: 0 10px 18px #12395713
+            }
+
+            .financialPlanningPage .nav nav.open {
+                display: flex
+            }
+
+            .financialPlanningPage .hamburger {
+                display: block
+            }
+
+            .financialPlanningPage .nav-cta {
+                margin-left: auto;
+                font-size: 12px;
+                padding: 8px 11px
+            }
+
+            .financialPlanningPage .hero {
+                padding: 44px 0 65px
+            }
+
+            .financialPlanningPage .hero-grid {
+                grid-template-columns: 1fr
+            }
+
+            .financialPlanningPage .hero-art {
+                min-height: 430px
+            }
+
+            .financialPlanningPage .section {
+                padding: 64px 0
+            }
+
+            .financialPlanningPage .section-heading.split {
+                grid-template-columns: 1fr;
+                gap: 14px
+            }
+
+            .financialPlanningPage .section-heading {
+                margin-bottom: 25px
+            }
+
+            .financialPlanningPage .section-heading.center {
+                margin-bottom: 30px
+            }
+
+            .financialPlanningPage .service-card,
+            .financialPlanningPage .service-card.s0,
+            .financialPlanningPage .service-card.s1 {
+                grid-column: span 3;
+                flex-direction: column
+            }
+
+            .financialPlanningPage .service-card.s6 {
+                grid-column: span 6
+            }
+
+            .financialPlanningPage .scenario-tabs {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .financialPlanningPage .scenario-visual {
+                grid-template-columns: 1fr;
+                gap: 22px
+            }
+
+            .financialPlanningPage .selected-metric {
+                min-height: 145px
+            }
+
+            .financialPlanningPage .process-flow {
+                grid-template-columns: 1fr;
+                gap: 24px
+            }
+
+            .financialPlanningPage .process-flow:before {
+                display: none
+            }
+
+            .financialPlanningPage .process-flow article {
+                margin-top: 15px
+            }
+
+            .financialPlanningPage .step {
+                margin-top: -44px
+            }
+
+            .financialPlanningPage .reviews-grid {
+                grid-template-columns: 1fr
+            }
+
+            .financialPlanningPage .nationwide-grid,
+            .financialPlanningPage .faq-grid,
+            .financialPlanningPage .close-grid {
+                grid-template-columns: 1fr;
+                gap: 25px
+            }
+
+            .financialPlanningPage .nation-stat {
+                min-height: 230px
+            }
+
+            .financialPlanningPage .footer-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .financialPlanningPage .challenge.c0 {
+                padding: 25px
+            }
+
+            .financialPlanningPage .challenge {
+                padding: 20px
+            }
+        }
+
+        @media(max-width:480px) {
+            .financialPlanningPage h1 {
+                font-size: 2.55rem
+            }
+
+            .financialPlanningPage .hero-art {
+                min-height: 340px
+            }
+
+            .financialPlanningPage .dashboard {
+                border-width: 7px;
+                width: 95%
+            }
+
+            .financialPlanningPage .dash-body {
+                padding: 15px 12px
+            }
+
+            .financialPlanningPage .dash-title strong {
+                font-size: 24px
+            }
+
+            .financialPlanningPage .mini-chart {
+                height: 135px
+            }
+
+            .financialPlanningPage .chart-grid,
+            .financialPlanningPage .bars {
+                height: 106px
+            }
+
+            .financialPlanningPage .float-card {
+                padding: 6px 8px;
+                gap: 6px
+            }
+
+            .financialPlanningPage .float-card .mini-icon {
+                width: 24px;
+                height: 24px;
+                font-size: 12px
+            }
+
+            .financialPlanningPage .float-card small {
+                font-size: 8px
+            }
+
+            .financialPlanningPage .float-card strong {
+                font-size: 12px
+            }
+
+            .financialPlanningPage .revenue {
+                top: 3%
+            }
+
+            .financialPlanningPage .margin {
+                top: 0;
+                right: -1%
+            }
+
+            .financialPlanningPage .model {
+                bottom: 3%
+            }
+
+            .financialPlanningPage .art-caption {
+                bottom: -14px
+            }
+
+            .financialPlanningPage .proof {
+                gap: 8px;
+                font-size: 10px
+            }
+
+            .financialPlanningPage .actions .btn {
+                width: 100%
+            }
+
+            .financialPlanningPage .challenge-grid,
+            .financialPlanningPage .standards-grid,
+            .financialPlanningPage .audience-grid {
+                grid-template-columns: 1fr
+            }
+
+            .financialPlanningPage .challenge.c0,
+            .financialPlanningPage .audience-grid article:last-child {
+                grid-column: span 1
+            }
+
+            .financialPlanningPage .challenge.c0 h3 {
+                font-size: 1.45rem
+            }
+
+            .financialPlanningPage .service-card,
+            .financialPlanningPage .service-card.s0,
+            .financialPlanningPage .service-card.s1,
+            .financialPlanningPage .service-card.s6 {
+                grid-column: span 6;
+                flex-direction: row;
+                padding: 20px
+            }
+
+            .financialPlanningPage .scenario-panel {
+                padding: 15px
+            }
+
+            .financialPlanningPage .scenario-bar {
+                grid-template-columns: 1.1fr .9fr 70px;
+                gap: 7px
+            }
+
+            .financialPlanningPage .scenario-bar b {
+                font-size: 11px
+            }
+
+            .financialPlanningPage .scenario-bar span {
+                font-size: 10px
+            }
+
+            .financialPlanningPage .scenario-tabs button {
+                font-size: 11px;
+                padding: 10px 6px
+            }
+
+            .financialPlanningPage .section {
+                padding: 54px 0
+            }
+
+            .financialPlanningPage .nav .brand {
+                font-size: 14px
+            }
+
+            .financialPlanningPage .brand-mark {
+                width: 27px;
+                height: 27px
+            }
+
+            .financialPlanningPage .nav {
+                gap: 10px
+            }
+
+            .financialPlanningPage .table-note {
+                padding: 14px
+            }
+
+            .financialPlanningPage .footer-grid {
+                gap: 18px
+            }
+
+            .financialPlanningPage .footer-grid .brand {
+                grid-column: span 2
+            }
+
+            .financialPlanningPage .nation-stat>span {
+                font-size: 82px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .financialPlanningPage, .financialPlanningPage * {
+                scroll-behavior: auto !important;
+                transition: none !important
+            }
+        }
+
+        .financialPlanningPage .audience-label {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 650;
+            color: #56758a;
+            margin: -24px 0 18px
+        }
+
+        .financialPlanningPage .audience-label span+span:before {
+            content: "·";
+            margin-right: 8px;
+            color: #0d91b6
+        }
+
+        /* Image-led hero and accessible FP&A service explorer */
+        .financialPlanningPage .hero {
+            background: linear-gradient(115deg, #fff 17%, #f3fbfe 62%, #dff3fb 100%);
+            padding: 76px 0 87px
+        }
+
+        .financialPlanningPage .hero-grid {
+            grid-template-columns: 1.03fr .97fr;
+            gap: 63px
+        }
+
+        .financialPlanningPage .hero-copy h1 {
+            font-size: clamp(2.65rem, 3.75vw, 4.15rem);
+            letter-spacing: -.055em
+        }
+
+        .financialPlanningPage .hero-copy>p {
+            font-size: 1.06rem;
+            max-width: 565px
+        }
+
+        .financialPlanningPage .hero-photo {
+            position: relative;
+            isolation: isolate;
+            min-width: 0;
+            padding: 21px 19px 26px 6px;
+            align-self: center
+        }
+
+        .financialPlanningPage .photo-halo {
+            position: absolute;
+            inset: 0 0 0 25%;
+            background: linear-gradient(150deg, #b2e5f1, #80cdeb 55%, #188bbd);
+            border-radius: 44px 15px 46px 46px;
+            z-index: -2;
+            transform: rotate(3deg);
+            opacity: .62
+        }
+
+        .financialPlanningPage .photo-frame {
+            position: relative;
+            border: 7px solid #fff;
+            border-radius: 28px 28px 28px 80px;
+            overflow: hidden;
+            box-shadow: 0 24px 55px #174b7430;
+            aspect-ratio: 1.12
+        }
+
+        .financialPlanningPage .photo-frame img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: 50% 47%
+        }
+
+        .financialPlanningPage .photo-edge {
+            position: absolute;
+            left: -9px;
+            bottom: 17px;
+            height: 110px;
+            width: 95px;
+            border-bottom: 5px solid #119ad1;
+            border-left: 5px solid #119ad1;
+            border-radius: 0 0 0 50px;
+            pointer-events: none;
+            z-index: 1
+        }
+
+        .financialPlanningPage .hero-wave {
+            height: 70px;
+            bottom: -55px
+        }
+
+        .financialPlanningPage .services {
+            background: linear-gradient(155deg, #f2fbfd 0, #e9f6f9 55%, #fff 100%);
+            color: var(--ink);
+            position: relative;
+            overflow: hidden
+        }
+
+        .financialPlanningPage .services .section-heading h2 {
+            color: var(--ink)
+        }
+
+        .financialPlanningPage .services h2 span {
+            color: var(--blue)
+        }
+
+        .financialPlanningPage .services .section-heading p,
+        .financialPlanningPage .services p {
+            color: var(--muted)
+        }
+
+        .financialPlanningPage .services .inline-link {
+            color: #087fa9
+        }
+
+        .financialPlanningPage .service-browser {
+            display: grid;
+            grid-template-columns: minmax(275px, .76fr) minmax(0, 1.24fr);
+            gap: 0;
+            align-items: stretch;
+            border: 1px solid #dcecf2;
+            border-radius: 24px;
+            background: white;
+            overflow: hidden;
+            box-shadow: 0 20px 48px #0b476411
+        }
+
+        .financialPlanningPage .service-list {
+            background: linear-gradient(145deg, #102c4f, #081f3a);
+            padding: 18px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px
+        }
+
+        .financialPlanningPage .service-tab {
+            position: relative;
+            display: grid;
+            grid-template-columns: 42px minmax(0, 1fr) 20px;
+            align-items: center;
+            gap: 13px;
+            min-height: 62px;
+            text-align: left;
+            color: #deedf7;
+            border: none;
+            background: transparent;
+            font: inherit;
+            font-size: 14.5px;
+            font-weight: 650;
+            line-height: 1.4;
+            padding: 11px 22px 11px 19px;
+            transition: background .2s, color .2s
+        }
+
+        .financialPlanningPage .service-tab:hover {
+            background: #234a67
+        }
+
+        .financialPlanningPage .service-tab[aria-selected=true] {
+            background: #edfafd;
+            color: #103a58
+        }
+
+        .financialPlanningPage .service-tab[aria-selected=true]:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: #11b5db
+        }
+
+        .financialPlanningPage .service-tab:focus-visible {
+            outline: 2px solid #67dfef;
+            outline-offset: -3px
+        }
+
+        .financialPlanningPage .service-list-icon {
+            display: grid;
+            place-items: center;
+            background: #214663;
+            border-radius: 10px;
+            color: #76dff0;
+            width: 40px;
+            height: 40px;
+            font-size: 19px;
+            font-weight: 750;
+            flex: none
+        }
+
+        .financialPlanningPage .service-tab[aria-selected=true] .service-list-icon {
+            background: #d2eff8;
+            color: #0082b1
+        }
+
+        .financialPlanningPage .service-arrow {
+            justify-self: end;
+            font-size: 19px;
+            color: #80b8ca;
+            transition: transform .2s
+        }
+
+        .financialPlanningPage .service-tab[aria-selected=true] .service-arrow {
+            transform: translateX(3px);
+            color: #078bb9
+        }
+
+        .financialPlanningPage .service-panels {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            padding: 14px 0
+        }
+
+        .financialPlanningPage .service-detail {
+            padding: 30px 37px;
+            display: grid;
+            align-content: center;
+            gap: 24px;
+            flex: 1
+        }
+
+        .financialPlanningPage .service-detail[hidden] {
+            display: none !important
+        }
+
+        .financialPlanningPage .service-detail-content {
+            min-height: 138px
+        }
+
+        .financialPlanningPage .service-detail h3 {
+            font-size: clamp(1.6rem, 2.4vw, 2.3rem);
+            color: #103859;
+            margin: 0 0 14px;
+            letter-spacing: -.045em
+        }
+
+        .financialPlanningPage .service-detail p {
+            font-size: 1rem;
+            line-height: 1.65;
+            max-width: 670px
+        }
+
+        .financialPlanningPage .service-diagram {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 7px;
+            padding: 23px 17px;
+            background: radial-gradient(circle at 12% 0, #e2f3fa, #f6fbfd 62%);
+            border: 1px solid #e0edf2;
+            border-radius: 16px
+        }
+
+        .financialPlanningPage .flow-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            width: 100%
+        }
+
+        .financialPlanningPage .flow-row>span {
+            display: grid;
+            place-items: center;
+            min-height: 38px;
+            padding: 7px 12px;
+            background: #fff;
+            color: #43617b;
+            font-size: 12px;
+            font-weight: 650;
+            text-align: center;
+            line-height: 1.3;
+            border: 1px solid #dbeaf0;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px #164a6408
+        }
+
+        .financialPlanningPage .flow-connector {
+            font-size: 20px;
+            line-height: 1;
+            color: #63a4b9;
+            font-weight: 600
+        }
+
+        .financialPlanningPage .flow-core {
+            min-height: 48px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 18px;
+            color: #fff;
+            border-radius: 10px;
+            background: linear-gradient(110deg, #0d4368, #0794b5);
+            box-shadow: 0 8px 19px #1684a626;
+            font-size: 14px;
+            font-weight: 700;
+            text-align: center
+        }
+
+        .financialPlanningPage .flow-core span {
+            color: #97edf7;
+            font-size: 20px
+        }
+
+        @media(max-width:1050px) {
+            .financialPlanningPage .hero-grid {
+                gap: 35px
+            }
+
+            .financialPlanningPage .hero-copy h1 {
+                font-size: clamp(2.3rem, 4.5vw, 3.5rem)
+            }
+
+            .financialPlanningPage .service-detail {
+                padding: 26px
+            }
+
+            .financialPlanningPage .service-tab {
+                padding-left: 15px;
+                padding-right: 14px;
+                gap: 9px
+            }
+        }
+
+        @media(max-width:780px) {
+            .financialPlanningPage .hero {
+                padding: 40px 0 54px
+            }
+
+            .financialPlanningPage .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 24px
+            }
+
+            .financialPlanningPage .hero-copy h1 {
+                font-size: clamp(2.3rem, 6.1vw, 3.3rem)
+            }
+
+            .financialPlanningPage .hero-photo {
+                padding: 10px 15px 18px 5px;
+                max-width: 650px;
+                width: 100%;
+                justify-self: center
+            }
+
+            .financialPlanningPage .photo-frame {
+                aspect-ratio: 1.4;
+                border-radius: 22px 22px 22px 55px;
+                border: 5px solid white
+            }
+
+            .financialPlanningPage .photo-halo {
+                border-radius: 30px
+            }
+
+            .financialPlanningPage .photo-edge {
+                left: -3px;
+                bottom: 13px;
+                width: 75px;
+                height: 70px;
+                border-width: 4px;
+                border-radius: 0 0 0 35px
+            }
+
+            .financialPlanningPage .service-browser {
+                grid-template-columns: 1fr;
+                border-radius: 15px
+            }
+
+            .financialPlanningPage .service-list {
+                flex-direction: row;
+                overflow: auto;
+                scroll-snap-type: x proximity;
+                padding: 9px;
+                gap: 6px;
+                border-radius: 0;
+                scrollbar-color: #52839c #102c4f;
+                scrollbar-width: thin
+            }
+
+            .financialPlanningPage .service-tab {
+                flex: 0 0 auto;
+                min-height: 45px;
+                display: flex;
+                gap: 8px;
+                padding: 8px 12px;
+                font-size: 13px;
+                border-radius: 8px;
+                scroll-snap-align: start
+            }
+
+            .financialPlanningPage .service-list-icon {
+                width: 29px;
+                height: 29px;
+                font-size: 15px;
+                border-radius: 7px
+            }
+
+            .financialPlanningPage .service-arrow {
+                display: none
+            }
+
+            .financialPlanningPage .service-tab[aria-selected=true]:before {
+                display: none
+            }
+
+            .financialPlanningPage .service-detail {
+                padding: 24px;
+                gap: 19px
+            }
+
+            .financialPlanningPage .service-detail-content {
+                min-height: 0
+            }
+
+            .financialPlanningPage .service-panels {
+                padding: 0
+            }
+
+            .financialPlanningPage .service-detail h3 {
+                font-size: 1.65rem
+            }
+
+            .financialPlanningPage .service-diagram {
+                padding: 19px 12px
+            }
+        }
+
+        @media(max-width:480px) {
+            .financialPlanningPage .hero-copy h1 {
+                font-size: 2.5rem
+            }
+
+            .financialPlanningPage .hero-photo {
+                padding-right: 10px
+            }
+
+            .financialPlanningPage .photo-frame {
+                aspect-ratio: 1.18
+            }
+
+            .financialPlanningPage .service-detail {
+                padding: 18px
+            }
+
+            .financialPlanningPage .service-detail p {
+                font-size: .95rem
+            }
+
+            .financialPlanningPage .flow-row>span {
+                font-size: 11px;
+                padding: 7px 9px
+            }
+
+            .financialPlanningPage .flow-core {
+                font-size: 13px;
+                padding: 9px 12px
+            }
+        }
+
+        /* Financial blind spots: expandable problem-to-response diagnostics */
+        .financialPlanningPage .diagnostic-section {
+            padding-top: 88px;
+            padding-bottom: 88px
+        }
+
+        .financialPlanningPage .diagnostic-heading {
+            margin-bottom: 38px
+        }
+
+        .financialPlanningPage .diagnostic-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 1150px;
+            margin-inline: auto
+        }
+
+        .financialPlanningPage .diagnostic-item {
+            margin: 0;
+            background: #fff;
+            border: 1px solid #dfeaf1;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px #15375707;
+            transition: border-color .22s, box-shadow .22s
+        }
+
+        .financialPlanningPage .diagnostic-item[open] {
+            border-color: #a8deed;
+            box-shadow: 0 14px 35px #154e7510
+        }
+
+        .financialPlanningPage .diagnostic-item summary {
+            padding: 17px 24px;
+            display: grid;
+            grid-template-columns: 45px minmax(0, 1fr) 35px;
+            gap: 18px;
+            align-items: center;
+            cursor: pointer;
+            list-style: none;
+            transition: background .2s
+        }
+
+        .financialPlanningPage .diagnostic-item summary::-webkit-details-marker {
+            display: none
+        }
+
+        .financialPlanningPage .diagnostic-item summary::marker {
+            content: ""
+        }
+
+        .financialPlanningPage .diagnostic-item summary:hover {
+            background: #f4fafc
+        }
+
+        .financialPlanningPage .diagnostic-item summary:focus-visible {
+            outline: 2px solid #0a9aca;
+            outline-offset: -3px;
+            border-radius: 14px
+        }
+
+        .financialPlanningPage .diagnostic-item[open] summary {
+            background: linear-gradient(100deg, #effafd, #fff)
+        }
+
+        .financialPlanningPage .diagnostic-item h3 {
+            margin: 0;
+            font-size: clamp(1.03rem, 1.7vw, 1.25rem);
+            letter-spacing: -.025em;
+            color: #173b59
+        }
+
+        .financialPlanningPage .diagnostic-icon {
+            display: grid;
+            place-items: center;
+            width: 45px;
+            height: 45px;
+            background: #eef7fb;
+            color: #077fa9;
+            font-size: 23px;
+            font-weight: 750;
+            line-height: 1;
+            border: 1px solid #dbedf4;
+            border-radius: 12px
+        }
+
+        .financialPlanningPage .diagnostic-item[open] .diagnostic-icon {
+            background: linear-gradient(135deg, #1481ae, #0cabc6);
+            border-color: transparent;
+            color: white;
+            box-shadow: 0 4px 12px #118dbd25
+        }
+
+        .financialPlanningPage .diagnostic-toggle {
+            display: grid;
+            place-items: center;
+            width: 35px;
+            height: 35px;
+            background: #f1f6f9;
+            border: 1px solid #dfebf1;
+            color: #38647c;
+            border-radius: 50%;
+            font-size: 21px;
+            font-weight: 500
+        }
+
+        .financialPlanningPage .diagnostic-toggle::before {
+            content: "+"
+        }
+
+        .financialPlanningPage .diagnostic-item[open] .diagnostic-toggle {
+            background: #0c8fb7;
+            color: #fff;
+            border-color: #0c8fb7
+        }
+
+        .financialPlanningPage .diagnostic-item[open] .diagnostic-toggle::before {
+            content: "−"
+        }
+
+        .financialPlanningPage .diagnostic-content {
+            padding: 0 24px 24px;
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) 40px minmax(0, 1fr);
+            align-items: stretch;
+            gap: 12px
+        }
+
+        .financialPlanningPage .diagnostic-problem,
+        .financialPlanningPage .diagnostic-response {
+            padding: 22px 24px;
+            border-radius: 13px;
+            border: 1px solid #e7edf1;
+            min-width: 0
+        }
+
+        .financialPlanningPage .diagnostic-problem {
+            background: #f6f8fa
+        }
+
+        .financialPlanningPage .diagnostic-response {
+            background: linear-gradient(135deg, #e8f8fc, #f7fcfd);
+            border-color: #d6ebf2
+        }
+
+        .financialPlanningPage .diagnostic-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            font-weight: 750;
+            color: #34546d
+        }
+
+        .financialPlanningPage .diagnostic-label span {
+            width: 23px;
+            height: 23px;
+            display: grid;
+            place-items: center;
+            background: #e7edf2;
+            border-radius: 50%;
+            color: #536d80;
+            font-size: 13px;
+            line-height: 1
+        }
+
+        .financialPlanningPage .diagnostic-response .diagnostic-label {
+            color: #087da6
+        }
+
+        .financialPlanningPage .diagnostic-response .diagnostic-label span {
+            background: #d6f0f6;
+            color: #087da6
+        }
+
+        .financialPlanningPage .diagnostic-content p {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: #52667a
+        }
+
+        .financialPlanningPage .diagnostic-response p {
+            color: #25495d
+        }
+
+        .financialPlanningPage .diagnostic-connection {
+            align-self: center;
+            display: grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            color: #0c99bc;
+            font-size: 25px;
+            line-height: 1;
+            background: #f2fafc;
+            border: 1px solid #e0f0f4
+        }
+
+        @media(max-width:780px) {
+            .financialPlanningPage .diagnostic-section {
+                padding-top: 58px;
+                padding-bottom: 58px
+            }
+
+            .financialPlanningPage .diagnostic-heading {
+                margin-bottom: 28px
+            }
+
+            .financialPlanningPage .diagnostic-item summary {
+                grid-template-columns: 40px minmax(0, 1fr) 31px;
+                gap: 11px;
+                padding: 14px
+            }
+
+            .financialPlanningPage .diagnostic-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 21px
+            }
+
+            .financialPlanningPage .diagnostic-toggle {
+                width: 31px;
+                height: 31px;
+                font-size: 19px
+            }
+
+            .financialPlanningPage .diagnostic-content {
+                grid-template-columns: 1fr;
+                gap: 9px;
+                padding: 0 14px 14px
+            }
+
+            .financialPlanningPage .diagnostic-problem,
+            .financialPlanningPage .diagnostic-response {
+                padding: 17px 18px
+            }
+
+            .financialPlanningPage .diagnostic-connection {
+                transform: rotate(90deg);
+                margin: auto;
+                width: 30px;
+                height: 30px;
+                font-size: 20px
+            }
+
+            .financialPlanningPage .diagnostic-content p {
+                font-size: .95rem
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            .financialPlanningPage .diagnostic-item,
+            .financialPlanningPage .diagnostic-item summary {
+                transition: none
+            }
+        }
+
+        /* Editorial client perspectives, with unmistakable preview labels */
+        .financialPlanningPage .perspective-section {
+            background: linear-gradient(125deg, #f5fbfd 0, #eaf7fa 65%, #f9fcfd 100%);
+            overflow: hidden
+        }
+
+        .financialPlanningPage .perspective-heading {
+            display: grid;
+            grid-template-columns: 1fr minmax(0, 1fr);
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 30px
+        }
+
+        .financialPlanningPage .perspective-heading .section-heading {
+            margin: 0
+        }
+
+        .financialPlanningPage .perspective-heading .review-warning {
+            margin: 0;
+            max-width: none;
+            text-align: left;
+            background: #fff9eb;
+            border: 1px solid #f1dfb6;
+            border-radius: 10px;
+            padding: 13px 16px;
+            font-size: 12px;
+            line-height: 1.6;
+            color: #795620
+        }
+
+        .financialPlanningPage .perspective-showcase {
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid #d5e8ef;
+            box-shadow: 0 18px 46px #0e3c6519;
+            background: #fff
+        }
+
+        .financialPlanningPage .perspective-slide {
+            color: white;
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) minmax(0, .8fr);
+            min-height: 345px;
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: linear-gradient(125deg, #0b2546 0%, #103f65 65%, #0d5675 100%)
+        }
+
+        .financialPlanningPage .perspective-slide[hidden] {
+            display: none !important
+        }
+
+        .financialPlanningPage .perspective-slide.tone-1 {
+            background: linear-gradient(125deg, #0b2546 0%, #234461 65%, #0c6278 100%)
+        }
+
+        .financialPlanningPage .perspective-slide.tone-2 {
+            background: linear-gradient(125deg, #0b2546 0%, #14435c 65%, #106d7a 100%)
+        }
+
+        .financialPlanningPage .perspective-slide:focus-visible {
+            outline: 3px solid #54d9ef;
+            outline-offset: -5px
+        }
+
+        .financialPlanningPage .perspective-main {
+            padding: 37px 45px 39px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            z-index: 1
+        }
+
+        .financialPlanningPage .perspective-main .sample {
+            color: #ffe5a8;
+            border: 1px solid #ffe5a860;
+            background: #fff9db12;
+            border-radius: 6px;
+            padding: 5px 8px;
+            font-size: 10px;
+            letter-spacing: .025em
+        }
+
+        .financialPlanningPage .perspective-mark {
+            color: #5bd9ed;
+            font-family: Georgia, serif;
+            font-size: 77px;
+            height: 56px;
+            line-height: 1;
+            margin: 9px 0 -1px;
+            font-weight: 700
+        }
+
+        .financialPlanningPage .perspective-main blockquote {
+            font-size: clamp(1.25rem, 2.05vw, 1.85rem);
+            font-weight: 530;
+            line-height: 1.52;
+            letter-spacing: -.02em;
+            color: #fff;
+            margin: 0 0 24px;
+            max-width: 690px
+        }
+
+        .financialPlanningPage .perspective-main .perspective-author {
+            color: #a9dcea;
+            font-weight: 650;
+            font-size: 13px;
+            border-top: 1px solid #ffffff28;
+            padding-top: 15px;
+            line-height: 1.5
+        }
+
+        .financialPlanningPage .perspective-visual {
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 24px;
+            min-width: 0;
+            background: radial-gradient(circle at center, #1ca5bc40 0%, transparent 70%)
+        }
+
+        .financialPlanningPage .perspective-ring {
+            width: 260px;
+            height: 260px;
+            border: 1px solid #6fe7f140;
+            position: absolute;
+            border-radius: 50%;
+            z-index: -1
+        }
+
+        .financialPlanningPage .perspective-ring.ring-two {
+            width: 340px;
+            height: 340px;
+            border-color: #74ddf321
+        }
+
+        .financialPlanningPage .perspective-ring.ring-three {
+            width: 420px;
+            height: 420px;
+            border-color: #89e7f418
+        }
+
+        .financialPlanningPage .perspective-symbol {
+            display: grid;
+            place-items: center;
+            width: 100px;
+            height: 100px;
+            border-radius: 28px;
+            background: linear-gradient(145deg, #53d9e5, #0b8cb4);
+            box-shadow: 0 15px 35px #061d323d, inset 0 1px 1px #ffffff90;
+            color: #fff;
+            font-size: 47px;
+            font-weight: 700;
+            margin-bottom: 22px;
+            transform: rotate(-5deg)
+        }
+
+        .financialPlanningPage .perspective-sector {
+            color: #fff;
+            font-weight: 750;
+            font-size: 1.08rem;
+            letter-spacing: -.012em;
+            line-height: 1.3
+        }
+
+        .financialPlanningPage .perspective-state {
+            color: #9bdce6;
+            font-size: 13px;
+            margin-top: 8px
+        }
+
+        .financialPlanningPage .perspective-bottom {
+            display: flex;
+            align-items: center;
+            padding: 17px 19px;
+            gap: 18px;
+            background: white
+        }
+
+        .financialPlanningPage .perspective-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            flex: 1;
+            min-width: 0;
+            gap: 8px
+        }
+
+        .financialPlanningPage .perspective-tab {
+            position: relative;
+            border: 1px solid transparent;
+            background: #f4f9fb;
+            border-radius: 11px;
+            display: flex;
+            align-items: center;
+            text-align: left;
+            gap: 11px;
+            padding: 13px 12px;
+            color: #214660;
+            min-width: 0;
+            transition: .2s
+        }
+
+        .financialPlanningPage .perspective-tab:hover {
+            background: #eaf7fa
+        }
+
+        .financialPlanningPage .perspective-tab[aria-selected=true] {
+            border-color: #a2dae9;
+            background: #e8f8fc;
+            box-shadow: inset 0 -3px 0 #0f9ec0
+        }
+
+        .financialPlanningPage .perspective-tab-icon {
+            flex: none;
+            display: grid;
+            place-items: center;
+            width: 35px;
+            height: 35px;
+            border-radius: 8px;
+            background: white;
+            border: 1px solid #dcecf2;
+            color: #0a87b2;
+            font-weight: 800;
+            font-size: 19px
+        }
+
+        .financialPlanningPage .perspective-tab[aria-selected=true] .perspective-tab-icon {
+            background: #0e90b8;
+            color: #fff;
+            border-color: #0e90b8
+        }
+
+        .financialPlanningPage .perspective-tab-copy {
+            display: block;
+            min-width: 0
+        }
+
+        .financialPlanningPage .perspective-tab-copy strong,
+        .financialPlanningPage .perspective-tab-copy small {
+            display: block;
+            line-height: 1.35
+        }
+
+        .financialPlanningPage .perspective-tab-copy strong {
+            font-size: 12px;
+            font-weight: 750;
+            letter-spacing: -.01em
+        }
+
+        .financialPlanningPage .perspective-tab-copy small {
+            font-size: 11px;
+            margin-top: 3px;
+            color: #607d90
+        }
+
+        .financialPlanningPage .perspective-controls {
+            display: flex;
+            gap: 8px;
+            flex: none
+        }
+
+        .financialPlanningPage .perspective-controls button {
+            width: 41px;
+            height: 41px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: white;
+            border: 1px solid #d8e9f0;
+            color: #1a6489;
+            font-size: 19px;
+            line-height: 1;
+            transition: .2s
+        }
+
+        .financialPlanningPage .perspective-controls button:hover,
+        .financialPlanningPage .perspective-controls .perspective-next {
+            background: #103e60;
+            border-color: #103e60;
+            color: #fff
+        }
+
+        .financialPlanningPage .perspective-controls .perspective-next:hover {
+            background: #0a8db4;
+            border-color: #0a8db4
+        }
+
+        @media(max-width:900px) {
+            .financialPlanningPage .perspective-main {
+                padding: 30px
+            }
+
+            .financialPlanningPage .perspective-bottom {
+                gap: 12px
+            }
+
+            .financialPlanningPage .perspective-tab {
+                gap: 8px;
+                padding: 12px 8px
+            }
+
+            .financialPlanningPage .perspective-tab-icon {
+                width: 29px;
+                height: 29px;
+                font-size: 16px
+            }
+        }
+
+        @media(max-width:780px) {
+            .financialPlanningPage .perspective-heading {
+                grid-template-columns: 1fr;
+                gap: 14px
+            }
+
+            .financialPlanningPage .perspective-showcase {
+                border-radius: 16px
+            }
+
+            .financialPlanningPage .perspective-slide {
+                grid-template-columns: 1fr;
+                min-height: 0
+            }
+
+            .financialPlanningPage .perspective-main {
+                padding: 26px 24px 13px
+            }
+
+            .financialPlanningPage .perspective-main blockquote {
+                margin-bottom: 18px
+            }
+
+            .financialPlanningPage .perspective-mark {
+                height: 44px;
+                font-size: 64px
+            }
+
+            .financialPlanningPage .perspective-visual {
+                flex-direction: row;
+                gap: 10px;
+                justify-content: flex-start;
+                text-align: left;
+                min-height: 80px;
+                padding: 12px 24px 24px;
+                background: none
+            }
+
+            .financialPlanningPage .perspective-symbol {
+                width: 42px;
+                height: 42px;
+                border-radius: 12px;
+                font-size: 22px;
+                margin: 0;
+                transform: none
+            }
+
+            .financialPlanningPage .perspective-sector {
+                font-size: .87rem;
+                max-width: 60%
+            }
+
+            .financialPlanningPage .perspective-state {
+                font-size: 11px;
+                margin: 0
+            }
+
+            .financialPlanningPage .perspective-ring {
+                display: none
+            }
+
+            .financialPlanningPage .perspective-bottom {
+                display: block;
+                padding: 10px
+            }
+
+            .financialPlanningPage .perspective-tabs {
+                gap: 5px
+            }
+
+            .financialPlanningPage .perspective-tab {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 9px 7px;
+                gap: 4px
+            }
+
+            .financialPlanningPage .perspective-tab-copy strong {
+                font-size: 11px
+            }
+
+            .financialPlanningPage .perspective-tab-copy small {
+                font-size: 10px
+            }
+
+            .financialPlanningPage .perspective-controls {
+                justify-content: flex-end;
+                margin-top: 10px
+            }
+
+            .financialPlanningPage .perspective-controls button {
+                width: 35px;
+                height: 35px;
+                font-size: 17px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            .financialPlanningPage .perspective-controls button,
+            .financialPlanningPage .perspective-tab {
+                transition: none
+            }
+        }

@@ -4,16 +4,16 @@ import { useState } from "react";
 
 const caseData = [
   {
-    tag: "SaaS Company | B2B Software",
-    title: "From messy books to confident decision-making.",
-    desc: "A fast-growing SaaS company came to AI Finora with inconsistent books and no clear financial visibility. We cleaned up their records, implemented scalable reporting, and gave them real-time insights to make faster, smarter decisions.",
+    tag: "",
+    title: "Can you afford the next stock order?",
+    desc: "You have $24,000 in the bank. Payroll and rent take $15,000 this week, and a supplier needs $12,000 by Friday. A customer is due to pay you $10,000 next Tuesday.",
     url: "#",
     image: "/assets/case-studies-main-card-img.webp",
     metrics: [
-      { val: "+340%", label: "Visibility into cash flow" },
-      { val: "77%", label: "Faster month-end close" },
-      { val: "$125K", label: "Recovered from unreconciled accounts" },
-      { val: "2.8x", label: "Faster reporting speed" },
+      { val: "$24,000", label: "In the bank today" },
+      { val: "$27,000", label: "Due out by Friday" },
+      { val: "−$3,000", label: "Projected Friday balance" },
+      { val: "$7,000", label: "Projected balance after Tuesday’s payment, if the gap is covered" },
     ],
   },
   {
@@ -61,16 +61,14 @@ export default function CaseStudies() {
     <section className="section case-section" id="case-studies">
       <div className="wrap">
         <div className="section-intro center">
-          <span className="eyebrow">CASE STUDIES</span>
+          <span className="eyebrow">Worked examples</span>
           <h2>
-            Results that move
+            RWhat clear numbers
             <br />
-            <span className="grad">businesses forward.</span>
+            <span className="grad">can show you</span>
           </h2>
           <p>
-            Real businesses. Real challenges. Real results. See how AI Finora
-            helps founders and growing companies gain control, save time, and
-            grow faster.
+            Three everyday situations, with simple figures, that show why the details matter.
           </p>
         </div>
         <div className="case-area">
@@ -101,7 +99,7 @@ export default function CaseStudies() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Read Full Case Study
+              See how a 13-week cash flow forecast works
             </a>
           </div>
           <div className="case-highlights">
@@ -112,11 +110,10 @@ export default function CaseStudies() {
               onClick={() => setCurrentIdx(1)}
             >
               <div className="case-highlight-content">
-                <span className="case-tag">E-Commerce</span>
-                <h3>Scaled with confidence and control.</h3>
+                <span className="case-tag"></span>
+                <h3>The stock that was not there</h3>
                 <p>
-                  Helped a DTC brand streamline bookkeeping and gain real-time
-                  profitability insights.
+                  Your system shows 500 units. The shelf holds 460. At $18 each, your records overstate stock by $720, and your profit may be overstated too.
                 </p>
               </div>
               <span className="case-highlight-bottom">
@@ -127,8 +124,8 @@ export default function CaseStudies() {
                   <span></span>
                 </span>
                 <span className="case-highlight-stat">
-                  <strong>3.6x</strong>
-                  <span>Revenue clarity</span>
+                  <strong>$720</strong>
+                  <span></span>
                 </span>
                 <span className="case-highlight-arrow" aria-hidden="true">
                   →
@@ -142,11 +139,10 @@ export default function CaseStudies() {
               onClick={() => setCurrentIdx(2)}
             >
               <div className="case-highlight-content">
-                <span className="case-tag">Professional Services</span>
-                <h3>More time for clients, less time on books.</h3>
+                <span className="case-tag"></span>
+                <h3>Two companies, one true total</h3>
                 <p>
-                  Built a streamlined financial system for a growing agency,
-                  reducing manual work and improving accuracy.
+                  One company reports $80,000 in sales and the other $50,000. But $10,000 of that was one company billing the other. Real group sales are $120,000, not $130,000.
                 </p>
               </div>
               <span className="case-highlight-bottom">
@@ -157,8 +153,8 @@ export default function CaseStudies() {
                   <span></span>
                 </span>
                 <span className="case-highlight-stat">
-                  <strong>85%</strong>
-                  <span>Less manual work</span>
+                  <strong>$120,000</strong>
+                  <span></span>
                 </span>
                 <span className="case-highlight-arrow" aria-hidden="true">
                   →

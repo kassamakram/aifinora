@@ -5,15 +5,15 @@ export default function FinalCTA() {
     <section className="final-cta" id="contact">
       <div className="wrap cta-inner">
         <div className="cta-copy">
-          <span className="eyebrow">YOUR NEXT CHAPTER STARTS WITH CLARITY</span>
+          <span className="eyebrow">Ready when you are</span>
           <h2>
-            Spend less time fixing the numbers.
+            Let’s look at your 
             <br />
-            <span>More time building what&apos;s next.</span>
+            <span>numbers together</span>
           </h2>
           <p>
-            Let&apos;s make your financial operations feel lighter, more
-            organized and ready for your next stage of growth.
+            You do not need to tidy anything up first. Tell us what is happening in your business, and we will help you work out the next step.
+
           </p>
           <div className="buttons">
             <a className="btn btn-light" href="/contact-us">

@@ -58,14 +58,12 @@ export default function ResultsSlider() {
     <section className="section cs-section" id="results">
       <div className="cs-wrap">
         <div className="cs-intro center">
-          <span className="eyebrow">REAL WORK. REAL PROGRESS.</span>
+          <span className="eyebrow">Try this yourself</span>
           <h2>
-            Clarity that creates <span className="grad">room to grow.</span>
+             Six checks that tell <span className="grad">you a lot about your books</span>
           </h2>
           <p>
-            A look at business challenges we&apos;ve helped solve. Explore
-            published client examples and the outcomes documented in their case
-            studies.
+            You can use this list even if you never hire us.
           </p>
         </div>
         <div className="cs-area">

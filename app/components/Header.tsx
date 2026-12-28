@@ -34,6 +34,10 @@ const serviceGroups = [
         slug: "financial-dashboards-and-insights",
       },
       { name: "Financial Reporting", slug: "financial-reporting" },
+      {
+        name: "Financial Planning and Analysis",
+        slug: "financial-planning-and-analysis",
+      },
     ],
   },
   {
@@ -218,7 +222,9 @@ export default function Header() {
                                                                           ? "/business-bookkeeping"
                                                                           : service.slug === "cash-flow-management"
                                                                             ? "/cash-flow-management"
-                                                                            : `/services#${service.slug}`
+                                                                            : service.slug === "financial-planning-and-analysis"
+                                                                              ? "/financial-planning-and-analysis"
+                                                                              : `/services#${service.slug}`
 
                             }
                             onClick={closeMobileMenu}

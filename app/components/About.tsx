@@ -5,25 +5,20 @@ export default function About() {
         <div className="section-intro center">
           <span className="eyebrow">ABOUT AI FINORA</span>
           <h2>
-            We turn accounting chaos <br /> into{" "}
-            <span className="grad">clarity, confidence, and growth.</span>
+            Working with business finances <br /> into{" "}
+            <span className="grad">since 2018</span>
           </h2>
         </div>
         <div className="about-main">
           <div className="about-copy">
             <p>
-              AI Finora helps founders and growing businesses simplify
-              bookkeeping, reporting, reconciliations, and financial operations
-              so they can focus on what matters most — building a bigger,
-              brighter future.
+              AI Finora has been doing this work since 2018. Accounting software has changed a great deal in that time. The questions owners ask have not. Are we really making money? Can we afford this hire? What is due next?
             </p>
             <p>
-              We combine financial expertise with modern technology to deliver
-              accurate books, actionable insights, and strategic support — all
-              in one place.
+              The work has taught us to fix the foundation first, because a forecast built on unchecked books is only a guess. It has also taught us to deal with small problems early. A question about last week’s payment takes minutes. The same question a year later can take days.
             </p>
             <a className="btn btn-primary" href="/about">
-              Learn More About Us <span className="arrow">→</span>
+              Learn more about AI Finora<span className="arrow">→</span>
             </a>
           </div>
           <div className="about-visual">
@@ -38,8 +33,7 @@ export default function About() {
               </div>
               <div>
                 <strong>
-                  Our Mission To give every business the financial clarity to
-                  grow with confidence.
+                  Our Mission <br /> To help every client understand their numbers well enough to act on them
                 </strong>
               </div>
             </div>
@@ -49,8 +43,10 @@ export default function About() {
               </div>
               <div>
                 <strong>
-                  Built for modern businesses That need more than basic
-                  bookkeeping.
+                  Built for owners <br />
+Plain answers to business questions, with the figures to support them
+
+
                 </strong>
               </div>
             </div>
@@ -63,7 +59,7 @@ export default function About() {
             </div>
             <div>
               <h3>Clarity</h3>
-              <p>Clear, easy-to-understand financial insights.</p>
+              <p>Reports that explain what changed and why</p>
             </div>
           </article>
           <article className="about-value">
@@ -71,8 +67,8 @@ export default function About() {
               <img src="/assets/target.png" alt="Accuracy" />
             </div>
             <div>
-              <h3>Accuracy</h3>
-              <p>Reliable, error-free books you can trust.</p>
+              <h3>Care</h3>
+              <p>Differences investigated, not ignored</p>
             </div>
           </article>
           <article className="about-value">
@@ -80,8 +76,8 @@ export default function About() {
               <img src="/assets/profit-growth.png" alt="Growth" />
             </div>
             <div>
-              <h3>Growth</h3>
-              <p>Strategic support to help you scale.</p>
+              <h3>Partnership</h3>
+              <p>Advice shaped around where you want to go</p>
             </div>
           </article>
         </div>

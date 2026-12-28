@@ -4,8 +4,8 @@ export default function Mission() {
       <div className="wrap center">
         <span className="eyebrow">OUR PHILOSOPHY</span>
         <p>
-          &ldquo;Good bookkeeping tells you where you&apos;ve been.{" "}
-          <span>Great financial clarity shows you where to go next.</span>&rdquo;
+          If you cannot explain your report to a business partner,{" "}
+          <span>the report has not done its job.</span>&rdquo;
         </p>
       </div>
     </section>

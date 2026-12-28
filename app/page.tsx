@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import SideNav from "./components/SideNav";
 import Hero from "./components/Hero";
 import Integrations from "./components/Integrations";
+import WhoWeHelp from "./components/WhoWeHelp";
 import About from "./components/About";
 import Services from "./components/Services";
 import Mission from "./components/Mission";
@@ -34,6 +35,7 @@ export default function Home() {
         <Integrations />
         <Testimonials />
         <Services />
+        <WhoWeHelp />
         <About />
         <Approach />
         <CaseStudies />

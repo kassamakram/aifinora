@@ -5,21 +5,21 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "“AI Finora transformed our messy books into clear, accurate reports. Their attention to detail and proactive communication saved us hours every month.”",
+      "“We were seven months behind and embarrassed to show anyone our books. The team worked through it month by month and never made us feel bad about it.”",
     author: "Sarah M.",
-    role: "E-commerce Business Owner",
+    role: "Owner, home services business · Catch-up bookkeeping",
   },
   {
     quote:
-      "“Professional, responsive, and incredibly knowledgeable. AI Finora helped us set up a solid financial system that gives us real-time insights into our business.”",
+      "“I knew we were selling plenty, but I could never work out where the money went. Seeing our cash week by week changed how we plan supplier orders.”",
     author: "David K.",
-    role: "SaaS Founder",
+    role: "Founder, online retail store · 13-week cash flow",
   },
   {
     quote:
-      "“Their bookkeeping and reporting services give us complete financial clarity. We can now make smarter decisions and focus on growing our business.”",
+      "“We run three companies. Now each one has clean books, and I can finally see the whole group together.”",
     author: "Priya S.",
-    role: "Real Estate Investor",
+    role: "Managing partner, property group · Multi-entity accounting",
   },
 ];
 
@@ -46,11 +46,10 @@ export default function Testimonials() {
         <div className="section-intro center">
           <span className="eyebrow">CLIENT REVIEWS</span>
           <h2>
-            Businesses That <span>Trust AI Finora</span>
+            What it feels like to <span>know your numbers</span>
           </h2>
           <p>
-            Real words from business owners who simplified their finances,
-            gained clarity, and scaled with confidence.
+            Good accounting should leave you calmer and better prepared. Here is what clients tell us.
           </p>
         </div>
         <div className="testimonial-carousel">
@@ -111,8 +110,8 @@ export default function Testimonials() {
               </svg>
             </span>
             <div>
-              <strong>250+</strong>
-              <span>Happy Clients</span>
+              <strong>2018</strong>
+              <span>The year we started</span>
             </div>
           </div>
           <div className="testimonial-stat">
@@ -122,8 +121,8 @@ export default function Testimonials() {
               </svg>
             </span>
             <div>
-              <strong>4.9/5</strong>
-              <span>Average Rating</span>
+              <strong>5</strong>
+              <span>Service areas under one roof</span>
             </div>
           </div>
           <div className="testimonial-stat">
@@ -134,8 +133,8 @@ export default function Testimonials() {
               </svg>
             </span>
             <div>
-              <strong>10,000+</strong>
-              <span>Transactions Managed</span>
+              <strong>23</strong>
+              <span>Services to choose from</span>
             </div>
           </div>
           <div className="testimonial-stat">
@@ -146,8 +145,8 @@ export default function Testimonials() {
               </svg>
             </span>
             <div>
-              <strong>98%</strong>
-              <span>Client Retention</span>
+              <strong>13</strong>
+              <span>Weeks ahead in our cash flow forecast</span>
             </div>
           </div>
         </div>
