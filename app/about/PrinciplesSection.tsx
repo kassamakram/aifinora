@@ -14,11 +14,11 @@ const principles = [
     name: "Innovation",
     Icon: Lightbulb,
     description:
-      "Continuously improving financial technology to deliver smarter, more efficient solutions.",
+      "We use new tools where they make the work faster or more accurate.",
     details: [
-      "AI-driven financial tools",
-      "Continuous product improvement",
-      "Solutions for real business needs",
+      "Automation with a clear purpose",
+      "Human review",
+      "Methods that improve over time",
     ],
     image: "/assets/about-img-2.png",
     imageAlt: "AI-powered financial insights and business growth visualization",
@@ -27,11 +27,11 @@ const principles = [
     name: "Transparency",
     Icon: Layers3,
     description:
-      "Making financial information clear, understandable, and easy to explore.",
+      "Clients know what we are doing, what it costs and what we need from them.",
     details: [
-      "Clear financial reporting",
-      "Understandable insights and recommendations",
-      "Open, consistent communication",
+      "Scope agreed first",
+      "Fees agreed first",
+      "Clear responsibilities",
     ],
     image: "/assets/service-overview(1).png",
     imageAlt: "Illustrative financial workspace with transparent reporting",
@@ -40,11 +40,11 @@ const principles = [
     name: "Trust",
     Icon: ShieldCheck,
     description:
-      "Treating financial information with care and building confidence through responsible practices.",
+      "Financial records are sensitive, and we treat access to them as a responsibility.",
     details: [
-      "Respect for data privacy",
-      "Responsible use of AI",
-      "Reliable financial processes",
+      "Access explained in advance",
+      "Honest answers",
+      "Problems raised early",
     ],
     image: "/assets/trust-and-security-bg.png",
     imageAlt: "Glowing shield and lock representing financial security",
@@ -53,11 +53,11 @@ const principles = [
     name: "Simplicity",
     Icon: Zap,
     description:
-      "Turning complicated financial work into straightforward, approachable experiences.",
+      "A report is useful only when its reader understands it.",
     details: [
-      "Simpler financial workflows",
-      "Less manual effort",
-      "Clear next steps for every team",
+      "Plain English",
+      "Relevant figures",
+      "Clear next steps",
     ],
     image: "/assets/About image 5.png",
     imageAlt: "Illustration of financial information flowing through AI tools",
@@ -66,11 +66,11 @@ const principles = [
     name: "Excellence",
     Icon: Star,
     description:
-      "Striving for thoughtful, dependable solutions that help people make better decisions.",
+      "Small differences are investigated, because they often point to larger ones.",
     details: [
-      "Attention to detail",
-      "Dependable service and technology",
-      "A commitment to continuous improvement",
+      "Accounts reconciled",
+      "Differences traced",
+      "Corrections explained",
     ],
     image: "/assets/profit-growth.png",
     imageAlt: "Rising chart representing progress and business growth",
@@ -120,7 +120,7 @@ export default function PrinciplesSection() {
         <header className="about-principles__heading">
           <span className="about-section-label">Our Values</span>
           <h2 id="about-principles-title">
-            The Principles Behind Everything <span>We Do</span>
+            The principles behind<span>our work</span>
           </h2>
           <p>
             Our values shape how we build, innovate, and support your financial

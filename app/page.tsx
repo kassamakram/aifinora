@@ -20,9 +20,9 @@ import FAQ from "./components/FAQ";
 import FinalCTA from "./components/FinalCTA";
 
 export const metadata: Metadata = {
-  title: "AI Finora | AI-Powered Financial Clarity",
+  title: "Outsourced Accounting & Bookkeeping Services | AI Finora",
   description:
-    "Get expert bookkeeping, financial reporting, and intelligent automation with AI Finora. Make every number move your business forward.",
+    "Outsourced accounting and bookkeeping for growing businesses since 2018. Clear reports, cash flow forecasts and tax support. Book a discovery call.",
 };
 
 export default function Home() {

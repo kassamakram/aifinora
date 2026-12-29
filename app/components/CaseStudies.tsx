@@ -63,7 +63,7 @@ export default function CaseStudies() {
         <div className="section-intro center">
           <span className="eyebrow">Worked examples</span>
           <h2>
-            RWhat clear numbers
+            What clear numbers
             <br />
             <span className="grad">can show you</span>
           </h2>

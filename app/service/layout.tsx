@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Financial Services | AI Finora",
+  title: "Accounting & Financial Services | AI Finora",
   description:
-    "Simplify bookkeeping, reconciliations, and financial reporting with AI Finora's expert support and intelligent financial workflows.",
+    "Explore AI Finora's bookkeeping, reconciliation, and financial reporting services, supported by expert guidance and streamlined workflows.",
 };
 
 export default function ServiceLayout({

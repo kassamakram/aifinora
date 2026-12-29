@@ -110,8 +110,7 @@ export default function Footer() {
               <img alt="AI Finora" src="/assets/finora-logo.webp" />
             </Link>
             <p>
-              Expert-led accounting, smarter workflows and meaningful financial
-              clarity for US businesses.
+              AI Finora provides accounting, planning, tax, inventory and personal finance services to clients across the United States.
             </p>
             <div className="footer-socials">
               {socialLinks.map((item) => {
@@ -180,9 +179,9 @@ United States</a>
         </div>
         <div className="footer-bottom">
           <span>
-            AI Finora is a brand operated by Accountech Studio LLC, a North Carolina registered LLC.
+            AI Finora is a brand operated by Accountech Studio LLC, a North Carolina limited liability company.
           </span>
-          <span>Designed for clarity. Built for growth.</span>
+          <span>The information on this website is for general educational purposes and is not formal tax, legal or accounting advice.</span>
         </div>
       </div>
     </footer>

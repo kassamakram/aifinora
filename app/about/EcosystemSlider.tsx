@@ -5,66 +5,72 @@ import { useState } from "react";
 const slides = [
   [
     {
-      eyebrow: "For growing businesses",
-      title: "Business Financial Solutions",
-      description: "Manage, automate, and grow your business finances.",
+      eyebrow: "Clear books, better decisions",
+      title: "Accounting and bookkeeping",
+      description:
+        "Accurate monthly records, managed payables and receivables, and overdue books brought up to date.",
       image: "/assets/about-img.webp",
-      imageAlt: "AI Finora business offices",
+      imageAlt: "Accurate accounting and bookkeeping records",
       icon: "business",
-      linkText: "Explore for Business",
-    },
-    {
-      eyebrow: "For your financial future",
-      title: "Personal Financial Solutions",
-      description: "Plan, track, and achieve your personal financial goals.",
-      image: "/assets/about-img-2.png",
-      imageAlt: "AI-powered personal financial growth",
-      icon: "personal",
-      linkText: "Explore for Personal",
-    },
-  ],
-  [
-    {
-      eyebrow: "Clear books. Better decisions.",
-      title: "Bookkeeping & Operations",
-      description: "Keep your financial workflows organized and up to date.",
-      image:
-        "/assets/bookkeeping -operations.png",
-      imageAlt: "Professional bookkeeping and organized accounting operations",
-      icon: "operations",
-      linkText: "Explore Bookkeeping",
+      linkText: "Explore accounting and bookkeeping",
     },
     {
       eyebrow: "Understand your numbers",
-      title: "Financial Intelligence",
-      description: "Turn financial data into practical, timely insights.",
-      image:
-        "/assets/financial-intelligence.png",
-      imageAlt: "Financial intelligence and data analytics dashboard",
-      icon: "insights",
-      linkText: "Explore Insights",
+      title: "Financial planning and analysis",
+      description:
+        "Budgets, forecasts and dashboards that test a decision before money is committed.",
+      image: "/assets/about-img-2.png",
+      imageAlt: "Financial planning and analysis dashboards",
+      icon: "personal",
+      linkText: "Explore financial planning and analysis",
     },
   ],
   [
     {
-      eyebrow: "Solutions built around you",
-      title: "Financial Clarity for Business",
-      description: "Bring reporting, automation, and expert support together.",
+      eyebrow: "Ready before the deadline",
+      title: "Tax filing and preparation",
+      description:
+        "Organized records and early questions for business, sales, franchise and property tax.",
       image:
-        "/assets/clarity-business.png",
-      imageAlt: "Corporate financial clarity and executive business workspace",
-      icon: "business",
-      linkText: "Explore Business Solutions",
+        "/assets/bookkeeping -operations.png",
+      imageAlt: "Tax filing and preparation records",
+      icon: "operations",
+      linkText: "Explore tax filing and preparation",
     },
     {
-      eyebrow: "Move forward with confidence",
-      title: "Plan for What Comes Next",
-      description: "Make confident financial decisions with a clearer picture.",
+      eyebrow: "Stock you can trust",
+      title: "Inventory management",
+      description:
+        "Better reorder decisions, stronger controls and records that agree with the shelf.",
+      image:
+        "/assets/financial-intelligence.png",
+      imageAlt: "Inventory management and stock controls",
+      icon: "insights",
+      linkText: "Explore inventory management",
+    },
+  ],
+  [
+    {
+      eyebrow: "For your own finances",
+      title: "Personal finance",
+      description:
+        "Personal accounting, budgets, and a clear view of what you own and owe.",
+      image:
+        "/assets/clarity-business.png",
+      imageAlt: "Personal finance accounting and budgeting",
+      icon: "business",
+      linkText: "Explore personal finance",
+    },
+    {
+      eyebrow: "Not sure where to begin?",
+      title: "Talk to our team",
+      description:
+        "Describe the problem, and we will recommend a sensible starting point.",
       image:
         "/assets/plan-for-what.png",
-      imageAlt: "Strategic financial planning and confident business growth",
+      imageAlt: "AI Finora team consultation",
       icon: "personal",
-      linkText: "Talk to Our Team",
+      linkText: "Book a discovery call",
     },
   ],
 ];
@@ -121,13 +127,12 @@ export default function EcosystemSlider() {
     >
       <div className="about-ecosystem__inner">
         <div className="about-ecosystem__intro">
-          <span className="about-section-label">Our Ecosystem</span>
+          <span className="about-section-label">Our services</span>
           <h2 id="about-ecosystem-title">
-            Financial Solutions Designed Around <span>Your Needs</span>
+            Five areas of expertise, <span>one connected team</span>
           </h2>
           <p>
-            Comprehensive financial solutions for businesses and individuals,
-            powered by AI and built for real-world financial goals.
+            Books, plans, taxes and stock affect one another every day. Each service works alone or alongside the others.
           </p>
           <div className="about-ecosystem__graphic" aria-hidden="true">
             <svg viewBox="0 0 280 210" fill="none">

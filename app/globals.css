@@ -3384,6 +3384,18 @@ mark.search-match-highlight {
   max-width: 650px;
 }
 
+.faq__inline-link {
+  color: #078ed4;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq__inline-link:hover,
+.faq__inline-link:focus-visible {
+  color: #10234d;
+}
+
 .final-cta {
   padding: 96px 0;
   background: linear-gradient(120deg, #0b2146, #173d78 60%, #236c96);
@@ -3872,6 +3884,8 @@ footer {
   justify-content: space-between;
   font-size: 11px;
   color: #8da4c0;
+  flex-direction: column;
+  align-items: center;
 }
 
 .footer-bottom a {

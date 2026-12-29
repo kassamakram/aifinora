@@ -2,24 +2,32 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import EcosystemSlider from "./EcosystemSlider";
 import PrinciplesSection from "./PrinciplesSection";
+import TeamCarousel from "./TeamCarousel";
+import AboutFAQ from "./AboutFAQ";
 import "./about.css";
+
+export const metadata = {
+  title: "About AI Finora | Accounting and Finance Firm Since 2018",
+  description:
+    "Meet the people behind AI Finora, an accounting and finance firm serving US businesses since 2018. See how we work and protect your data.",
+};
 
 const companyHighlights = [
   {
     title: "Who We Serve",
-    description: "Businesses, growing teams, and individuals.",
+    description: "Small businesses, growing companies, owners with several entities, and individuals who want order in their personal finances.",
   },
   {
     title: "Problems We Solve",
-    description: "Complex, time-consuming, and error-prone financial tasks.",
+    description: "Overdue books, tight cash, unclear reports, stock that does not match the records, and tax deadlines that arrive before the paperwork is ready.",
   },
   {
     title: "What We Are",
-    description: "An AI-powered financial technology company.",
+    description: "A US accounting and finance firm, operated by Accountech Studio LLC of North Carolina.",
   },
   {
     title: "Our Advantage",
-    description: "A seamless blend of financial expertise and intelligent automation.",
+    description: "One team sees the whole picture, so a question about tax, stock or cash is answered from the same set of records.",
   },
 ];
 
@@ -38,23 +46,21 @@ export default function AboutPage() {
           <div className="about-hero__content">
             <span className="about-hero__eyebrow">ABOUT AI FINORA</span>
             <h1 id="about-hero-title">
-              Transforming Financial Management Through{" "}
-              <span>Intelligence and Innovation.</span>
+              The accounting and finance firm that stands{" "}
+              <span> behind your numbers</span>
             </h1>
             <p>
-              AI Finora is an AI-powered financial technology company that
-              helps businesses and individuals simplify accounting, automate
-              financial operations, and make smarter, data-driven decisions.
+              AI Finora has worked with business finances since 2018. Our specialists keep books accurate, explain what the figures mean and help owners in all 50 states plan their next decision.
             </p>
             <div className="about-hero__actions">
-              <a className="btn btn-primary" href="/service">
-                Explore Our Solutions <span className="arrow">→</span>
+              <a className="btn btn-primary" href="/contact-us">
+                Book a discovery call<span className="arrow">→</span>
               </a>
               <a
                 className="btn btn-light"
-                href="/contact-us"
+                href="/services"
               >
-                Get in Touch <span className="arrow">↗</span>
+                Explore our services<span className="arrow">↗</span>
               </a>
             </div>
           </div>
@@ -67,13 +73,11 @@ export default function AboutPage() {
               <span className="about-story__eyebrow">WHO WE ARE</span>
               </div>
               <h2 id="about-story-title">
-                An <span className="grad">AI-Powered</span> Financial
-                Technology Company
+                An <span className="grad">accounting </span>and finance firm for growing businesses
               </h2>
               <p className="about-story__intro">
-                AI Finora brings together financial expertise and intelligent
-                technology to help businesses and individuals manage,
-                automate, and grow their financial operations with confidence.
+                Text: AI Finora brings bookkeeping, planning, tax, inventory and personal finance together in one firm. Automation handles repetitive sorting and matching. Experienced people review the work and answer it.
+
               </p>
               <div className="about-story__highlights">
                 {companyHighlights.map((highlight, index) => (
@@ -125,13 +129,10 @@ export default function AboutPage() {
           <div className="about-journey__heading">
             <span className="about-journey__eyebrow">Our Story</span>
             <h2 id="about-journey-title">
-              The Story Behind <span>AI Finora</span>
+              Working with business finances<span> since 2018</span>
             </h2>
             <p>
-              Traditional financial management was manual, fragmented, and
-              slow. AI Finora was created to simplify finance by combining AI
-              with financial expertise, helping businesses make smarter and
-              faster decisions.
+              Accounting software has changed a great deal since 2018. The questions owners bring to us have not. Is the business really making money? Can it afford the next hire? What is due, and when?
             </p>
           </div>
           <div className="about-journey__visual">
@@ -150,8 +151,7 @@ export default function AboutPage() {
               <div>
                 <h3>The Challenge</h3>
                 <p>
-                  Financial management was largely manual, fragmented across
-                  tools, and slow to deliver clear, timely insights.
+                  Financial work was slow, manual and spread across too many places. Owners received reports late, and often without an explanation.
                 </p>
               </div>
             </article>
@@ -165,9 +165,7 @@ export default function AboutPage() {
               <div>
                 <h3>The Idea</h3>
                 <p>
-                  That&apos;s when AI Finora was born — a smart finance
-                  platform that combines AI with financial expertise to turn
-                  complex data into clear, actionable decisions.
+                  Combine sound accounting with sensible automation, so that specialists spend less time sorting transactions and more time examining them.
                 </p>
               </div>
             </article>
@@ -180,9 +178,7 @@ export default function AboutPage() {
               <div>
                 <h3>The Opportunity</h3>
                 <p>
-                  Advances in AI opened a new possibility — to bring data,
-                  automation, and financial expertise together for a simpler,
-                  more efficient way to manage finance.
+                  When records are current, an owner can act early: speak to a supplier, delay a purchase or prepare for a tax bill before it falls due.
                 </p>
               </div>
             </article>
@@ -197,9 +193,7 @@ export default function AboutPage() {
               <div>
                 <h3>The Evolution</h3>
                 <p>
-                  From a simple idea to a growing platform, AI Finora helps
-                  businesses streamline finance, gain deeper insights, and
-                  make faster, smarter decisions.
+                  Today AI Finora offers 23 services across five areas, from monthly books to financial planning. The principle is the same throughout: get the records right first, then build on them.
                 </p>
               </div>
             </article>
@@ -215,7 +209,7 @@ export default function AboutPage() {
               Mission &amp; Vision
             </span>
             <h2 id="about-mission-vision-title">
-              What Drives Us <span>Forward</span>
+              What guides our  <span>work </span>
             </h2>
             <p>
               Our mission and vision guide everything we build, from the
@@ -232,8 +226,7 @@ export default function AboutPage() {
               />
               <h3>Our Mission</h3>
               <p>
-                Make financial management smarter, simpler, and more
-                accessible through intelligent technology.
+                To help every client understand their numbers well enough to act on them.
               </p>
             </article>
             <article className="about-mission-vision-card purple about-mission-vision-card--vision">
@@ -245,18 +238,13 @@ export default function AboutPage() {
               />
               <h3>Our Vision</h3>
               <p>
-                Build a future where businesses and individuals can make
-                better financial decisions through AI-powered financial
-                intelligence.
+                A business world where reliable financial information is part of every owner’s week, whatever the size of the company.
               </p>
             </article>
           </div>
         </section>
 
-        <section
-          className="about-approach"
-          aria-labelledby="about-approach-title"
-        >
+        <section className="about-approach" aria-label="Our approach">
           <img
             className="about-approach__background"
             src="/assets/About image 5.png"
@@ -268,15 +256,42 @@ export default function AboutPage() {
               <span className="about-section-label about-section-label--light">
                 Our Approach
               </span>
-              <h2 id="about-approach-title">
-                Where Finance Meets
-                <span>Artificial Intelligence</span>
-              </h2>
+              <h2>Technology sorts. People decide.</h2>
               <p>
-                We combine financial expertise with advanced AI to automate
-                work, deliver clear insights, and create simpler, more
-                efficient financial workflows.
+                The AI in our name has a defined job. It organizes
+                transactions, matches payments and flags entries that need
+                attention. Our specialists review the work, investigate
+                differences and make every decision that calls for judgment.
               </p>
+              <p className="about-approach__example">
+                <strong>Example:</strong> A $5,000 payment to a supplier could
+                be a stock purchase, a deposit or an old invoice being settled.
+                Each one is recorded differently, and each changes the reports.
+                Software can suggest an answer. A specialist checks the invoice
+                before the entry is final.
+              </p>
+            </div>
+            <div className="about-approach__responsibilities">
+              <div className="about-approach__responsibilities-head">
+                <h3>Automation handles</h3>
+                <h3>Our specialists handle</h3>
+              </div>
+              <div className="about-approach__responsibilities-row">
+                <p>Organizing transactions</p>
+                <p>Reviewing how they are recorded</p>
+              </div>
+              <div className="about-approach__responsibilities-row">
+                <p>Matching payments</p>
+                <p>Investigating what does not match</p>
+              </div>
+              <div className="about-approach__responsibilities-row">
+                <p>Flagging unusual entries</p>
+                <p>Deciding what each entry means</p>
+              </div>
+              <div className="about-approach__responsibilities-row">
+                <p>Bringing figures together</p>
+                <p>Explaining the results to you</p>
+              </div>
             </div>
           </div>
         </section>
@@ -290,7 +305,7 @@ export default function AboutPage() {
           <div className="about-difference__inner">
             <div className="about-difference__copy">
               <span className="about-section-label">Why AI Finora</span>
-              <h2 id="about-difference-title">What Makes Us Different</h2>
+              <h2 id="about-difference-title">What makes our firm different</h2>
               <p>
                 A smarter, more efficient way to manage and grow your financial
                 operations with AI.
@@ -306,8 +321,8 @@ export default function AboutPage() {
                 </span>
                 <span className="about-difference-card__divider" />
                 <div>
-                  <h3>AI-Powered Innovation</h3>
-                  <p>Using AI to solve real financial challenges.</p>
+                  <h3>Reports with an explanation</h3>
+                  <p>Our team shows what changed, what caused it and which costs deserve a closer look.</p>
                 </div>
               </article>
               <article className="about-difference-card about-difference-card--intelligence">
@@ -319,8 +334,8 @@ export default function AboutPage() {
                 </span>
                 <span className="about-difference-card__divider" />
                 <div>
-                  <h3>Financial Intelligence</h3>
-                  <p>Turn your financial data into actionable insights.</p>
+                  <h3>Early warning on cash</h3>
+                  <p>A <a className="bold" href="/financial-planning-and-analysis">13-week cash flow</a> forecast sets expected receipts against upcoming bills, so a shortfall is visible while there is still time to act.</p>
                 </div>
               </article>
               <article className="about-difference-card about-difference-card--operations">
@@ -331,8 +346,8 @@ export default function AboutPage() {
                 </span>
                 <span className="about-difference-card__divider" />
                 <div>
-                  <h3>Simplified Operations</h3>
-                  <p>Automate, organize, and stay in control.</p>
+                  <h3>Every company in view</h3>
+                  <p>Through <a className="bold" href="/business-bookkeeping">Multi-entity accounting</a>, each business keeps its own books and the owner still sees the combined result.</p>
                 </div>
               </article>
               <article className="about-difference-card about-difference-card--scalable">
@@ -343,8 +358,8 @@ export default function AboutPage() {
                 </span>
                 <span className="about-difference-card__divider" />
                 <div>
-                  <h3>Scalable Solutions</h3>
-                  <p>Built to grow with your needs.</p>
+                  <h3>Support that adjusts</h3>
+                  <p>Begin with a single cleanup project or full monthly support. Add planning, tax or inventory services when the business needs them.</p>
                 </div>
               </article>
             </div>
@@ -353,6 +368,63 @@ export default function AboutPage() {
         <EcosystemSlider />
 
         <PrinciplesSection />
+
+        <section
+          className="about-team"
+          aria-labelledby="about-team-title"
+        >
+          <div className="about-team__inner">
+            <header className="about-team__heading">
+              <span className="about-section-label">Our team</span>
+              <h2 id="about-team-title">
+                The people behind your numbers
+              </h2>
+              <p>
+                Behind every set of accounts is someone&apos;s livelihood: a
+                payroll to meet, a family to support, a business built over
+                years. Our team takes that seriously. We ask questions, explain
+                our reasoning and speak up when something needs attention.
+              </p>
+            </header>
+
+            <div className="about-team__group">
+              <h3>Leadership</h3>
+              <div className="about-team__grid">
+                {[
+                  {
+                    name: "Syed",
+                    role: "Founder and CEO",
+                    text: "Leads the firm and sets the standard for how client work is done.",
+                  },
+                  {
+                    name: "Maham",
+                    role: "Founder and Strategic Lead",
+                    text: "Guides the firm’s direction and the way its services fit together.",
+                  },
+                  {
+                    name: "Brian",
+                    role: "Business Development",
+                    text: "Speaks with new clients and helps them find the right starting point.",
+                  },
+                ].map((member) => (
+                  <article className="about-team-card" key={member.name}>
+                    <div className="about-team-card__photo" aria-hidden="true" />
+                    <div className="about-team-card__content">
+                      <h4>{member.name}</h4>
+                      <span>{member.role}</span>
+                      <p>{member.text}</p>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            <div className="about-team__group">
+              <h3>Specialists and support</h3>
+              <TeamCarousel />
+            </div>
+          </div>
+        </section>
 
         <section
           className="about-trust"
@@ -370,15 +442,12 @@ export default function AboutPage() {
                 Trust &amp; Security
               </span>
               <h2 id="about-trust-title">
-                Built Around Trust
-                <span>and Responsibility</span>
+                How we protect your information
+                <span>and our standards</span>
               </h2>
             </div>
             <p className="about-trust__description">
-              Your financial data deserves the highest level of protection. We
-              follow strong security practices, data privacy standards, and
-              responsible AI principles to keep your information safe and
-              secure.
+              Sharing financial records takes confidence. These are the commitments behind every engagement.
             </p>
             <div className="about-trust__features" aria-label="Our commitments">
               <span>
@@ -390,6 +459,7 @@ export default function AboutPage() {
                   </svg>
                 </b>
                 <strong>Data Protection</strong>
+                <p>We request only the access the agreed work requires.</p>
               </span>
               <span>
                 <b aria-hidden="true">
@@ -399,6 +469,10 @@ export default function AboutPage() {
                   </svg>
                 </b>
                 <strong>Financial Data Privacy</strong>
+                <p>
+                  Before connecting to an account, we explain which systems and
+                  records we need and why.
+                </p>
               </span>
               <span>
                 <b aria-hidden="true">
@@ -409,6 +483,10 @@ export default function AboutPage() {
                   </svg>
                 </b>
                 <strong>Responsible AI</strong>
+                <p>
+                  Automation assists our specialists. It does not make the
+                  final accounting decision.
+                </p>
               </span>
               <span>
                 <b aria-hidden="true">
@@ -418,6 +496,10 @@ export default function AboutPage() {
                   </svg>
                 </b>
                 <strong>Security Practices</strong>
+                <p>
+                  We never ask for passwords, tax numbers or bank details
+                  through the website form.
+                </p>
               </span>
               <span>
                 <b aria-hidden="true">
@@ -428,8 +510,68 @@ export default function AboutPage() {
                   </svg>
                 </b>
                 <strong>Transparency & Accountability</strong>
+                <p>
+                  Services, fees and responsibilities are agreed before work
+                  begins.
+                </p>
               </span>
             </div>
+            <div className="about-trust__disclaimer">
+              <p>
+                We do not promise a particular refund, return or tax result. We
+                work to keep records accurate, minimize tax liability legally
+                and strengthen audit readiness.
+              </p>
+              <a href="/privacy">Read our privacy policy</a>
+            </div>
+          </div>
+        </section>
+
+        <section
+          className="about-company"
+          aria-labelledby="about-company-title"
+        >
+          <div className="about-company__inner">
+            <header className="about-company__heading">
+              <span className="about-section-label">Company details</span>
+              <h2 id="about-company-title">Know who you are working with</h2>
+            </header>
+            <dl className="about-company__details">
+              <div>
+                <dt>Company</dt>
+                <dd>
+                  AI Finora is a brand operated by Accountech Studio LLC, a
+                  North Carolina limited liability company
+                </dd>
+              </div>
+              <div>
+                <dt>Working since</dt>
+                <dd>2018</dd>
+              </div>
+              <div>
+                <dt>Office</dt>
+                <dd>
+                  45 Grant Mercer Drive, Youngsville, North Carolina [CONFIRM
+                  ZIP]
+                </dd>
+              </div>
+              <div>
+                <dt>Service area</dt>
+                <dd>Clients in all 50 states</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd>
+                  <a href="tel:+18283670905">(828) 367-0905</a>
+                </dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:sales@aifinora.com">sales@aifinora.com</a>
+                </dd>
+              </div>
+            </dl>
           </div>
         </section>
 
@@ -445,9 +587,9 @@ export default function AboutPage() {
           />
           <div className="about-why__inner">
             <div className="about-why__copy">
-              <span className="about-section-label">Why AI Finora</span>
+              <span className="about-section-label">Working together</span>
               <h2 id="about-why-title">
-                What Makes AI Finora <span>Different</span>
+                What to expect as a <span>client</span>
               </h2>
               <p>
                 A smarter, AI-powered approach to financial management that
@@ -460,8 +602,8 @@ export default function AboutPage() {
                   AI
                 </span>
                 <div>
-                  <h3>AI-Powered Innovation</h3>
-                  <p>Using AI to solve real financial challenges.</p>
+                  <h3>A proper first conversation</h3>
+                  <p>We learn how the business runs, which software it uses and what is causing concern.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--intelligence">
@@ -471,8 +613,8 @@ export default function AboutPage() {
                   </svg>
                 </span>
                 <div>
-                  <h3>Financial Intelligence</h3>
-                  <p>Turn your financial data into actionable insights.</p>
+                  <h3>A review before a price</h3>
+                  <p>We look at the state of the records first, so the proposal reflects the work involved.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--operations">
@@ -482,8 +624,8 @@ export default function AboutPage() {
                   </svg>
                 </span>
                 <div>
-                  <h3>Simplified Operations</h3>
-                  <p>Automate, organize, and stay in control.</p>
+                  <h3>An agreed plan</h3>
+                  <p>You approve the services, fees, reporting dates and responsibilities before work starts.</p>
                 </div>
               </article>
               <article className="about-why-card about-why-card--scalable">
@@ -493,13 +635,15 @@ export default function AboutPage() {
                   </svg>
                 </span>
                 <div>
-                  <h3>Scalable Solutions</h3>
-                  <p>Built to grow with your needs.</p>
+                  <h3>Results explained</h3>
+                  <p>We go through the reports with you, including the <a className="bold" href="/financial-planning-and-analysis">Profitability analysis</a> or stock findings that affect your next decision.</p>
                 </div>
               </article>
             </div>
           </div>
         </section>
+
+        <AboutFAQ />
 
         <section className="about-cta" aria-labelledby="about-cta-title">
           <div className="about-cta__panel">
@@ -513,39 +657,39 @@ export default function AboutPage() {
               <div className="about-cta__copy">
                 <span className="about-cta__eyebrow">
                   <span className="about-cta__eyebrow-mark" aria-hidden="true" />
-                  Ready to Transform Your Finances?
+                  Ready when you are
                   <svg viewBox="0 0 20 20" aria-hidden="true">
                     <path d="M3 14.5 8 9.5l3 3L17 6.5M11.5 6.5H17V12" />
                   </svg>
                 </span>
                 <h2 id="about-cta-title">
-                  Let&apos;s Build a Smarter
-                  <br />
-                  Financial Future <span>Together</span>
+                  Put your finances in <br /> capable
+                 <span> hands</span>
                 </h2>
                 <p>
-                  Explore our innovative solutions or get in touch with our team.
+                  Tell us where the business stands today. We will review the situation with you and recommend a clear next step.
                 </p>
               </div>
               <div className="about-cta__actions">
-                <a className="btn btn-primary" href="/service">
+                <a className="btn btn-primary" href="/contact-us">
                   <span className="about-cta__button-icon" aria-hidden="true">
                     <svg viewBox="0 0 20 20">
                       <path d="M4 10h11m-4-4 4 4-4 4" />
                     </svg>
                   </span>
-                  Explore Our Solutions
+                  Book a discovery call
+
                 </a>
                 <a
                   className="btn btn-light"
-                  href="/contact-us"
+                  href="/services"
                 >
                   <span className="about-cta__button-icon" aria-hidden="true">
                     <svg viewBox="0 0 20 20">
                       <path d="M3.5 5.5h13v9h-13zM4 6l6 5 6-5" />
                     </svg>
                   </span>
-                  Contact Our Team
+                   Explore our services
                 </a>
               </div>
             </div>

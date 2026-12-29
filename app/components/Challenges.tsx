@@ -33,7 +33,7 @@ export default function Challenges() {
           <article className="problem">
             <span className="num">03 /</span>
             <div className="ico">⌘</div>
-            <h3>I get reports, but they don’t help?</h3>
+            <h3>I get reports, but they don’t help</h3>
             <p>
               We explain what changed, which customers or products earn the most and where to look next.
             </p>
