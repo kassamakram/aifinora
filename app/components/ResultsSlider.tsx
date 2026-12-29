@@ -1,122 +1,66 @@
-"use client";
-
-import { useState } from "react";
-
-const studies = [
+const checks = [
   {
-    tag: "SERVICE BUSINESS / CASE STUDY 01",
-    title: "From delayed invoices to predictable cash flow.",
-    desc: "Automated invoicing, improved follow-up and clearer reporting helped a consulting business recover time and revenue visibility.",
-    url: "#",
-    metrics: [
-      { value: "40%", label: "Receivables reduction" },
-      { value: "12%", label: "Revenue increase" },
-      { value: "15–20h", label: "Weekly manual work saved" },
-      { value: "✓", label: "More predictable cash flow" },
-    ],
+    check: "Bank reconciliation",
+    ask: "Which transactions are still unmatched, and for how long?",
   },
   {
-    tag: "E-COMMERCE BRAND / CASE STUDY 02",
-    title: "Scaled with confidence and inventory control.",
-    desc: "Helped a DTC brand streamline multi-channel bookkeeping and gain real-time profitability insights.",
-    url: "#",
-    metrics: [
-      { value: "3.6x", label: "Revenue clarity" },
-      { value: "Real-time", label: "Profitability insights" },
-      { value: "Streamlined", label: "Bookkeeping workflows" },
-      { value: "✓", label: "Confident control" },
-    ],
+    check: "Uncategorized transactions",
+    ask: "Are any purchases or deposits waiting for a receipt?",
   },
   {
-    tag: "PROFESSIONAL AGENCY / CASE STUDY 03",
-    title: "More time for clients, less time on messy books.",
-    desc: "Built a streamlined financial system for a growing agency, reducing manual work and improving invoice accuracy.",
-    url: "#",
-    metrics: [
-      { value: "85%", label: "Less manual work" },
-      { value: "More", label: "Time for clients" },
-      { value: "Improved", label: "Financial accuracy" },
-      { value: "✓", label: "Streamlined system" },
-    ],
+    check: "Customer invoices",
+    ask: "Who is past their agreed payment date?",
+  },
+  {
+    check: "Supplier bills",
+    ask: "Are any overdue, duplicated or entered incorrectly?",
+  },
+  {
+    check: "Inventory",
+    ask: "Do your records match a count taken on the same date?",
+  },
+  {
+    check: "Owner spending",
+    ask: "Are personal costs kept apart from business costs?",
   },
 ];
 
 export default function ResultsSlider() {
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  const prevCase = () => {
-    setCurrentIndex((prev) => (prev - 1 + studies.length) % studies.length);
-  };
-
-  const nextCase = () => {
-    setCurrentIndex((prev) => (prev + 1) % studies.length);
-  };
-
-  const current = studies[currentIndex];
-
   return (
     <section className="section cs-section" id="results">
       <div className="cs-wrap">
         <div className="cs-intro center">
           <span className="eyebrow">Try this yourself</span>
           <h2>
-             Six checks that tell <span className="grad">you a lot about your books</span>
+            Six checks that tell{" "}
+            <span className="grad">you a lot about your books</span>
           </h2>
-          <p>
-            You can use this list even if you never hire us.
-          </p>
+          <p>You can use this list even if you never hire us.</p>
         </div>
+
         <div className="cs-area">
           <div className="cs-copy">
-            <span className="cs-tag">{current.tag}</span>
-            <h3>{current.title}</h3>
-            <p>{current.desc}</p>
-            <a
-              className="cs-link"
-              href={current.url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Read the published case study ↗
+            <span className="cs-tag">Check | Ask yourself</span>
+            <h3>Start with the questions that reveal the biggest gaps.</h3>
+            <p>
+              Review each area in your records, then bring any unanswered
+              questions to the team.
+            </p>
+            <a className="cs-link" href="/contact-us">
+              Go through it with us ↗
             </a>
           </div>
           <div className="cs-visual">
-            <h3>Results at a glance</h3>
-            <div className="cs-numbers">
-              {current.metrics.map((metric, idx) => (
-                <div className="cs-metric" key={idx}>
-                  <strong>{metric.value}</strong>
-                  <span>{metric.label}</span>
+            <h3>Six checks</h3>
+            <div className="cs-checklist">
+              {checks.map((item) => (
+                <div className="cs-check" key={item.check}>
+                  <strong>{item.check}</strong>
+                  <span>{item.ask}</span>
                 </div>
               ))}
             </div>
           </div>
-        </div>
-        <div className="cs-controls">
-          <button
-            className="cs-circle-btn"
-            onClick={prevCase}
-            aria-label="Previous case study"
-          >
-            ←
-          </button>
-          <div className="cs-pips">
-            {studies.map((_, idx) => (
-              <button
-                key={idx}
-                className={idx === currentIndex ? "cs-active" : ""}
-                aria-label={`Show case ${idx + 1}`}
-                onClick={() => setCurrentIndex(idx)}
-              />
-            ))}
-          </div>
-          <button
-            className="cs-circle-btn"
-            onClick={nextCase}
-            aria-label="Next case study"
-          >
-            →
-          </button>
         </div>
       </div>
     </section>

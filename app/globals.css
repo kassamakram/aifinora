@@ -5230,6 +5230,41 @@ footer {
   color: #c2cfdf
 }
 
+.cs-checklist {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  margin-top: 24px;
+  border: 1px solid rgba(182, 222, 240, .2);
+  border-radius: 11px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .065);
+}
+
+.cs-check {
+  display: grid;
+  grid-template-columns: minmax(150px, .8fr) minmax(0, 1.2fr);
+  gap: 18px;
+  padding: 13px 16px;
+  border-bottom: 1px solid rgba(182, 222, 240, .16);
+}
+
+.cs-check:last-child {
+  border-bottom: 0;
+}
+
+.cs-check strong {
+  color: #86e7ee;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.cs-check span {
+  color: #d4dfed;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
 .cs-controls {
   display: flex;
   justify-content: center;
@@ -5322,6 +5357,11 @@ footer {
 
   .cs-numbers .cs-metric {
     padding: 18px 14px;
+  }
+
+  .cs-check {
+    grid-template-columns: 1fr;
+    gap: 5px;
   }
 
   .cs-metric strong {
