@@ -195,3 +195,17 @@ main.contact-content .faq-q{color:var(--navy);font-family: 'Plus Jakarta Sans' !
     display: block;
   }
 }
+
+main.contact-content #inquiry{scroll-margin-top:80px}
+main.contact-content .field small{display:block;font-size:10.5px;color:var(--muted);margin-top:4px}
+main.contact-content .form :user-invalid{border-color:#c0392b;outline:1px solid #c0392b}
+main.contact-content .err{margin-top:14px;font-size:12px;color:#c0392b;font-weight:700}
+main.contact-content .service-grid{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(40,80,160,.06)}
+main.contact-content .service-card{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:18px;height:auto;min-height:0;padding:16px 24px;border-bottom:1px solid var(--line);transition:background .2s}
+main.contact-content .service-card:last-child{border-bottom:0}
+main.contact-content .service-card:hover,main.contact-content .service-card:focus-visible{background:#f1f8fc}
+main.contact-content .service-card b{font-size:14px;color:var(--navy)}
+main.contact-content .service-card .go{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--blue)}
+main.contact-content .service-card:hover .ico{background:var(--navy);color:#fff}
+main.contact-content .existing-customers{padding-top:30px}
+@media(max-width:640px){main.contact-content .service-card{grid-template-columns:44px minmax(0,1fr);row-gap:4px;padding:16px}main.contact-content .service-card .ico{grid-row:span 2}}
