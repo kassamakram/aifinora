@@ -23,6 +23,10 @@ const serviceGroups = [
   {
     category: "Financial Planning & Analysis (FP&A)",
     services: [
+      {
+        name: "Accounting and Bookkeeping",
+        slug: "accounting-and-bookkeeping-services",
+      },
       { name: "Business Bookkeeping", slug: "business-bookkeeping" },
       { name: "Cash Flow Management", slug: "cash-flow-management" },
       {
@@ -81,6 +85,34 @@ const serviceGroups = [
     ],
   },
 ];
+
+const serviceRoutes: Record<string, string> = {
+  "accounting-and-bookkeeping-services": "/accounting-and-bookkeeping-services/",
+  "ask-finora": "/ask-finora/",
+  "personal-bookkeeping": "/personal-bookkeeping/",
+  "personal-wealth-management": "/personal-wealth-management/",
+  "cash-flow-management": "/cash-flow-management/",
+  "business-bookkeeping": "/business-bookkeeping/",
+  "month-end-close-automation": "/month-end-close-automation/",
+  "financial-dashboards-and-insights": "/financial-dashboards-and-insights/",
+  "financial-reporting": "/financial-reporting/",
+  "financial-planning-and-analysis": "/financial-planning-and-analysis/",
+  "amazon-reconciliation": "/amazon-reconciliation/",
+  "sales-tax-filing": "/sales-tax-filing/",
+  "e-commerce-inventory-management": "/e-commerce-inventory-management/",
+  "revenue-recognition": "/revenue-recognition/",
+  "insurance-reconciliation": "/insurance-reconciliation/",
+  "billing-management": "/billing-management/",
+  "property-management-accounting": "/property-management-accounting/",
+  "insurance-mortgage-loan-accounting": "/insurance-mortgage-loan-accounting/",
+  "wealth-management": "/wealth-management/",
+  "client-billing": "/client-billing/",
+  "project-cost-accounting": "/project-cost-accounting/",
+  "key-service-industry-kpis": "/key-service-industry-kpis/",
+  "pos-reconciliation": "/pos-reconciliation/",
+  "inventory-management": "/inventory-management/",
+  "item-margin-analyzer": "/item-margin-analyzer/",
+};
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -142,7 +174,7 @@ export default function Header() {
           >
             <div className="services-menu-trigger">
               <Link
-                href="/service"
+                href="/service/"
                 className="services-menu-link"
                 onClick={closeMobileMenu}
                 aria-controls="services-mega-menu"
@@ -174,59 +206,7 @@ export default function Header() {
                       {group.services.map((service) => (
                         <li key={service.slug}>
                           <Link
-                            href={
-                              service.slug === "ask-finora"
-                                ? "/ask-finora"
-                                : service.slug === "wealth-management"
-                                  ? "/wealth-management"
-                                  : service.slug === "revenue-recognition"
-                                    ? "/revenue-recognition"
-                                    : service.slug === "e-commerce-inventory-management"
-                                      ? "/e-commerce-inventory-management"
-                                      : service.slug === "item-margin-analyzer"
-                                        ? "/item-margin-analyzer"
-                                        : service.slug === "pos-reconciliation"
-                                          ? "/pos-reconciliation"
-                                          : service.slug === "key-service-industry-kpis"
-                                            ? "/key-service-industry-kpis"
-                                            : service.slug === "project-cost-accounting"
-                                              ? "/project-cost-accounting"
-                                              : service.slug === "billing-management"
-                                                ? "/billing-management"
-                                                : service.slug === "client-billing"
-                                                  ? "/client-billing"
-                                                  : service.slug === "insurance-mortgage-loan-accounting"
-                                                    ? "/insurance-mortgage-loan-accounting"
-                                                    : service.slug === "property-management-accounting"
-                                                      ? "/property-management-accounting"
-                                                      : service.slug === "insurance-reconciliation"
-                                                        ? "/insurance-reconciliation"
-                                                        : service.slug === "inventory-management"
-                                                          ? "/inventory-management"
-                                                          : service.slug === "sales-tax-filing"
-                                                            ? "/sales-tax-filing"
-                                                            : service.slug === "amazon-reconciliation"
-                                                              ? "/amazon-reconciliation"
-
-                                                              : service.slug === "month-end-close-automation"
-                                                                ? "/month-end-close-automation"
-                                                                : service.slug === "financial-dashboards-and-insights"
-                                                                  ? "/financial-dashboards-and-insights"
-                                                                  : service.slug === "financial-reporting"
-                                                                    ? "/financial-reporting"
-                                                                    : service.slug === "personal-bookkeeping"
-                                                                      ? "/personal-bookkeeping"
-                                                                      : service.slug === "personal-wealth-management"
-                                                                        ? "/personal-wealth-management"
-                                                                        : service.slug === "business-bookkeeping"
-                                                                          ? "/business-bookkeeping"
-                                                                          : service.slug === "cash-flow-management"
-                                                                            ? "/cash-flow-management"
-                                                                            : service.slug === "financial-planning-and-analysis"
-                                                                              ? "/financial-planning-and-analysis"
-                                                                              : `/services#${service.slug}`
-
-                            }
+                            href={serviceRoutes[service.slug] ?? `/service/#${service.slug}`}
                             onClick={closeMobileMenu}
                           >
                             {service.name}
@@ -239,22 +219,22 @@ export default function Header() {
               </div>
               <div className="services-mega-menu__footer">
                 <span>Have a different kind of opportunity?</span>
-                <Link href="/become-our-partner" onClick={closeMobileMenu}>
+                <Link href="/become-our-partner/" onClick={closeMobileMenu}>
                   Become Our Partner <span aria-hidden="true">↗</span>
                 </Link>
               </div>
             </div>
           </div>
-          <Link href="/about" onClick={closeMobileMenu}>
+          <Link href="/about-us/" onClick={closeMobileMenu}>
             About
           </Link>
-          <Link href="/become-our-partner" onClick={closeMobileMenu}>
+          <Link href="/become-our-partner/" onClick={closeMobileMenu}>
             Become Our Partner
           </Link>
-          <Link href="/teams" onClick={closeMobileMenu}>
+          <Link href="/teams/" onClick={closeMobileMenu}>
             Team
           </Link>
-          <Link href="/contact-us" onClick={closeMobileMenu}>
+          <Link href="/contact-us/" onClick={closeMobileMenu}>
             Contact
           </Link>
         </nav>

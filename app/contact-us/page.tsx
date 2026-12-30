@@ -16,7 +16,7 @@ const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
 const ways = [
   { icon: MessageCircle, t: "I need help with my finances", d: "Tell us about your books, taxes, stock, budget or cash flow. We will suggest where to start.", l: "Ask about a service", h: "#inquiry" },
   { icon: LifeBuoy, t: "I am already a client", d: "Ask about your reports, your documents or an invoice.", l: "Get client help", h: "#inquiry" },
-  { icon: Handshake, t: "I want to work together", d: "Accounting firms, bookkeepers and consultants can bring us in on client work.", l: "See the partner program", h: "/become-our-partner" },
+  { icon: Handshake, t: "I want to work together", d: "Accounting firms, bookkeepers and consultants can bring us in on client work.", l: "See the partner program", h: "/become-our-partner/" },
 ];
 
 const prepare = [
@@ -33,11 +33,11 @@ const steps = [
 
 // TODO: point each link to the final service page once it is live.
 const services = [
-  ["Books behind or unclear", "see accounting and bookkeeping", "/services"],
-  ["Planning a hire, a loan or a budget", "see financial planning and analysis", "/financial-planning-and-analysis"],
-  ["Getting ready for a tax deadline", "see tax filing and preparation", "/sales-tax-filing"],
-  ["Stock counts that do not match", "see inventory management", "/inventory-management"],
-  ["Household money and personal budgets", "see personal finance", "/services"],
+  ["Books behind or unclear", "see accounting and bookkeeping", "/services/"],
+  ["Planning a hire, a loan or a budget", "see financial planning and analysis", "/financial-planning-and-analysis/"],
+  ["Getting ready for a tax deadline", "see tax filing and preparation", "/sales-tax-filing/"],
+  ["Stock counts that do not match", "see inventory management", "/inventory-management/"],
+  ["Household money and personal budgets", "see personal finance", "/services/"],
 ];
 
 const support = [
@@ -118,7 +118,7 @@ export default function ContactPage() {
                 <select id="topic" name="topic" required defaultValue=""><option value="" disabled aria-label="Select an option"></option><option>Accounting and bookkeeping</option><option>Financial planning and analysis</option><option>Tax filing and preparation</option><option>Inventory management</option><option>Personal finance</option><option>I am a current client</option><option>Partnership</option><option>I am not sure yet</option></select></div>
               <div className="field"><label htmlFor="message">Your message *</label><textarea id="message" name="message" required placeholder="For example: “We have not matched our bank account since March, and our lender wants reports.”" /></div>
               <p className="sub">Please leave out passwords, full account numbers, Social Security numbers and tax documents. If we need records later, we will explain how to share them.</p>
-              <label className="consent"><input type="checkbox" name="consent" required /> <span>I agree that AI Finora may use these details to reply to my message, as described in the <Link href="/privacy" className="link">Privacy Policy</Link>.</span></label>
+              <label className="consent"><input type="checkbox" name="consent" required /> <span>I agree that AI Finora may use these details to reply to my message, as described in the <Link href="/privacy/" className="link">Privacy Policy</Link>.</span></label>
               <div className="submit-row">
                 <button className="btn btn-dark" type="submit" disabled={status === "sending"}>Send my message <ArrowRight size={14} /></button>
                 {!ENDPOINT && <small>This design is a preview. No inquiry will be sent until a backend is connected.</small>}
@@ -263,7 +263,7 @@ export default function ContactPage() {
               <div className="eyebrow">Thoughtful communication</div>
               <h2>Your financial details <span className="grads">deserve care</span></h2>
               <p className="lead" style={{ maxWidth: 560 }}>We use what you send here to answer your message. Please keep account numbers and tax documents out of the form. If we work together, we will first explain which records we need and who will see them.</p>
-              <Link href="/privacy" className="link" style={{ marginTop: 22 }}>Read our Privacy Policy</Link>
+              <Link href="/privacy/" className="link" style={{ marginTop: 22 }}>Read our Privacy Policy</Link>
             </div>
           </div>
         </section>
@@ -277,7 +277,7 @@ export default function ContactPage() {
               <p>You do not need a full plan to contact us. Tell us the one thing you most want sorted out, and we will take it from there.</p>
               <div className="cta-btns">
                 <a href="#inquiry" className="btn btn-aqua">Send us a message <ArrowRight size={14} /></a>
-                <Link href="/services" className="btn btn-outline">See our services <ArrowUpRight size={14} /></Link>
+                <Link href="/services/" className="btn btn-outline">See our services <ArrowUpRight size={14} /></Link>
               </div>
             </div>
           </div>

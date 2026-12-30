@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import BackToTop from "./components/BackToTop";
+import InPageLinkBehavior from "./components/InPageLinkBehavior";
 
 export const metadata: Metadata = {
   title: "AI Finora — Make Every Number Move You Forward",
@@ -28,6 +29,7 @@ export default function RootLayout({
       </head>
       <body>
         {children}
+        <InPageLinkBehavior />
         <BackToTop />
       </body>
     </html>

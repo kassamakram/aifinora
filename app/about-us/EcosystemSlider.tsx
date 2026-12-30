@@ -195,7 +195,7 @@ export default function EcosystemSlider() {
                         </span>
                         <h3>{solution.title}</h3>
                         <p>{solution.description}</p>
-                        <a href="/service" className="about-solution-card__link">
+                        <a href="/service/" className="about-solution-card__link">
                           {solution.linkText}
                           <span aria-hidden="true">→</span>
                         </a>

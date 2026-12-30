@@ -324,7 +324,7 @@ export default function Profile({ member = defaultProfile }: ProfileProps) {
               </p>
             </div>
             <div className="profile-cta-sep" />
-            <Link href="/contact-us" className="profile-btn-cta">
+            <Link href="/contact-us/" className="profile-btn-cta">
               Contact Us →
             </Link>
           </div>

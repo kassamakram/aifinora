@@ -789,10 +789,10 @@ Ask about the data you have, the report you need, and the decisions your propert
                   team.
                 </p>
                 <div className="rwm-btns">
-                  <a className="rwm-btn rwm-primary" href="/contact-us">
+                  <a className="rwm-btn rwm-primary" href="/contact-us/">
                     Request a Consultation <span>↗</span>
                   </a>
-                  <a className="rwm-btn rwm-ghost" href="/property-management-accounting">
+                  <a className="rwm-btn rwm-ghost" href="/property-management-accounting/">
 Explore Property Accounting                   </a>
                 </div>
               </div>

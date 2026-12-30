@@ -245,7 +245,7 @@ export default function PersonalWealthManagementExperience() {
                 today, and make room for tomorrow.
               </p>
               <div className={styles.heroActions}>
-                <Link className={styles.primaryButton} href="/contact-us">
+                <Link className={styles.primaryButton} href="/contact-us/">
                   Discuss Your Financial Goals <span aria-hidden="true">→</span>
                 </Link>
                 <a className={styles.ghostButton} href="#overview">
@@ -607,8 +607,8 @@ export default function PersonalWealthManagementExperience() {
               <p>Explore a more organized view of your financial life, with clear assumptions and a conversation about your goals.</p>
             </div>
             <div className={styles.ctaActions}>
-              <Link className={styles.primaryButton} href="/contact-us">Explore Wealth Management <span aria-hidden="true">→</span></Link>
-              <Link className={styles.clearButton} href="/contact-us">Contact Our Team <span aria-hidden="true">↗</span></Link>
+              <Link className={styles.primaryButton} href="/contact-us/">Explore Wealth Management <span aria-hidden="true">→</span></Link>
+              <Link className={styles.clearButton} href="/contact-us/">Contact Our Team <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
         </div>

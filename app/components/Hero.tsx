@@ -14,7 +14,7 @@ export default function Hero() {
           <div className="hero-actions">
             <a
               className="btn btn-primary"
-              href="/contact-us"
+              href="/contact-us/"
             >
               Book a 20-minute discovery call<span className="arrow">↗</span>
             </a>

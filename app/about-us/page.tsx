@@ -53,12 +53,12 @@ export default function AboutPage() {
               AI Finora has worked with business finances since 2018. Our specialists keep books accurate, explain what the figures mean and help owners in all 50 states plan their next decision.
             </p>
             <div className="about-hero__actions">
-              <a className="btn btn-primary" href="/contact-us">
+              <a className="btn btn-primary" href="/contact-us/">
                 Book a discovery call<span className="arrow">→</span>
               </a>
               <a
                 className="btn btn-light"
-                href="/services"
+                href="/services/"
               >
                 Explore our services<span className="arrow">↗</span>
               </a>
@@ -335,7 +335,7 @@ export default function AboutPage() {
                 <span className="about-difference-card__divider" />
                 <div>
                   <h3>Early warning on cash</h3>
-                  <p>A <a className="bold" href="/financial-planning-and-analysis">13-week cash flow</a> forecast sets expected receipts against upcoming bills, so a shortfall is visible while there is still time to act.</p>
+                  <p>A <a className="bold" href="/financial-planning-and-analysis/">13-week cash flow</a> forecast sets expected receipts against upcoming bills, so a shortfall is visible while there is still time to act.</p>
                 </div>
               </article>
               <article className="about-difference-card about-difference-card--operations">
@@ -347,7 +347,7 @@ export default function AboutPage() {
                 <span className="about-difference-card__divider" />
                 <div>
                   <h3>Every company in view</h3>
-                  <p>Through <a className="bold" href="/business-bookkeeping">Multi-entity accounting</a>, each business keeps its own books and the owner still sees the combined result.</p>
+                  <p>Through <a className="bold" href="/business-bookkeeping/">Multi-entity accounting</a>, each business keeps its own books and the owner still sees the combined result.</p>
                 </div>
               </article>
               <article className="about-difference-card about-difference-card--scalable">
@@ -522,7 +522,7 @@ export default function AboutPage() {
                 work to keep records accurate, minimize tax liability legally
                 and strengthen audit readiness.
               </p>
-              <a href="/privacy">Read our privacy policy</a>
+              <a href="/privacy/">Read our privacy policy</a>
             </div>
           </div>
         </section>
@@ -636,7 +636,7 @@ export default function AboutPage() {
                 </span>
                 <div>
                   <h3>Results explained</h3>
-                  <p>We go through the reports with you, including the <a className="bold" href="/financial-planning-and-analysis">Profitability analysis</a> or stock findings that affect your next decision.</p>
+                  <p>We go through the reports with you, including the <a className="bold" href="/financial-planning-and-analysis/">Profitability analysis</a> or stock findings that affect your next decision.</p>
                 </div>
               </article>
             </div>
@@ -671,7 +671,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <div className="about-cta__actions">
-                <a className="btn btn-primary" href="/contact-us">
+                <a className="btn btn-primary" href="/contact-us/">
                   <span className="about-cta__button-icon" aria-hidden="true">
                     <svg viewBox="0 0 20 20">
                       <path d="M4 10h11m-4-4 4 4-4 4" />
@@ -682,7 +682,7 @@ export default function AboutPage() {
                 </a>
                 <a
                   className="btn btn-light"
-                  href="/services"
+                  href="/services/"
                 >
                   <span className="about-cta__button-icon" aria-hidden="true">
                     <svg viewBox="0 0 20 20">

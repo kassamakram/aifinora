@@ -358,7 +358,7 @@ export default function RevenueRecognition() {
                 Bring contract terms, performance obligations and revenue schedules into one structured workflow — with human-reviewed accounting procedures that support transparent reporting.
               </p>
               <div className="rev-btn-row">
-                <a className="rev-btn rev-btn-primary" href="/contact-us">
+                <a className="rev-btn rev-btn-primary" href="/contact-us/">
                  Discuss Your Accounting Requirements  <Icon name="arrow" />
                 </a>
                 <a className="rev-btn rev-btn-outline" href="#">
@@ -866,7 +866,7 @@ export default function RevenueRecognition() {
                 <h2>Make each reporting period <span className="rev-gradient-text"> easier to explain.</span></h2>
                 <p>Discuss your contracts, systems and reporting requirements with our team.</p>
               </div>
-              <a className="rev-btn rev-btn-white" href="/contact-us" target="_blank" rel="noopener">
+              <a className="rev-btn rev-btn-white" href="/contact-us/" target="_blank" rel="noopener">
                 Request a Revenue Recognition Consultation <Icon name="arrow" />
               </a>
             </div>

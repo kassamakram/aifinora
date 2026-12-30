@@ -320,7 +320,7 @@ export default function Team() {
                 </a>
                 <a
                   className="team-btn team-btn-secondary"
-                  href="/contact-us"
+                  href="/contact-us/"
                 >
                   Let&apos;s Connect <span>→</span>
                 </a>
@@ -737,7 +737,7 @@ export default function Team() {
             <div className="team-cta-actions">
               <a
                 className="team-btn team-btn-cyan"
-                href="/contact-us"
+                href="/contact-us/"
               >
                 Let&apos;s Connect <ArrowIcon />
               </a>
@@ -779,7 +779,7 @@ export default function Team() {
                 <p>{selectedPerson.bio}</p>
                 <a
                   className="team-btn team-btn-dark"
-                  href="/profile"
+                  href="/profile/"
                 >
                   Connect with Our Team <ArrowIcon />
                 </a>

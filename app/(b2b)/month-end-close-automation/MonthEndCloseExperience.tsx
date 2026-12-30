@@ -228,7 +228,7 @@ export default function MonthEndCloseExperience() {
               moving—without losing sight of what still needs attention.
             </p>
             <div className="herobtns">
-              <Link className="btn btn-primary" href="/contact-us">
+              <Link className="btn btn-primary" href="/contact-us/">
                 Schedule a Demo <span className="arrow">→</span>
               </Link>
               <a className="btn btn-outline" href="#dashboard">
@@ -744,7 +744,7 @@ export default function MonthEndCloseExperience() {
                 and its approval requirements.
               </p>
             </div>
-            <Link className="btn btn-primary" href="/contact-us">
+            <Link className="btn btn-primary" href="/contact-us/">
               Improve Your Close Process <span className="arrow">→</span>
             </Link>
           </div>

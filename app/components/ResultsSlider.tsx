@@ -46,7 +46,7 @@ export default function ResultsSlider() {
               Review each area in your records, then bring any unanswered
               questions to the team.
             </p>
-            <a className="cs-link" href="/contact-us">
+            <a className="cs-link" href="/contact-us/">
               Go through it with us ↗
             </a>
           </div>

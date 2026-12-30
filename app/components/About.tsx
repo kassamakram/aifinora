@@ -17,7 +17,7 @@ export default function About() {
             <p>
               The work has taught us to fix the foundation first, because a forecast built on unchecked books is only a guess. It has also taught us to deal with small problems early. A question about last week’s payment takes minutes. The same question a year later can take days.
             </p>
-            <a className="btn btn-primary" href="/about">
+            <a className="btn btn-primary" href="/about-us/">
               Learn more about AI Finora<span className="arrow">→</span>
             </a>
           </div>

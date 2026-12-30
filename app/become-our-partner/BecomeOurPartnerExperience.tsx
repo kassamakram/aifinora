@@ -374,11 +374,11 @@ export default function BecomeOurPartner() {
 
             </p>
             <div className="bp-buttons bp-scroll-in">
-              <a href="/teams" className="bp-btn bp-btn-primary">
+              <a href="/teams/" className="bp-btn bp-btn-primary">
 Apply to Become a Partner
                 <Icon name="arrow" />
               </a>
-              <a href="/service" className="bp-btn bp-btn-outline">
+              <a href="/service/" className="bp-btn bp-btn-outline">
 See How It Works              </a>
             </div>
           </div>
@@ -1131,11 +1131,11 @@ No fictional partner quote, revenue figure, or client result is being presented 
               </p>
             </div>
             <div className="bp-final-actions">
-              <a href="/teams" className="bp-btn bp-btn-primary">
+              <a href="/teams/" className="bp-btn bp-btn-primary">
 Become an AI Finora Partner 
                 <Icon name="arrow" />
               </a>
-              <a href="/contact-us" className="bp-btn bp-btn-ghost">
+              <a href="/contact-us/" className="bp-btn bp-btn-ghost">
 Talk to Our Team
                             <Icon name="up" />
               </a>

@@ -13,7 +13,7 @@ export default function Services() {
           </p>
           <a
             className="btn btn-primary"
-            href="/service"
+            href="/service/"
           >
             See all services<span className="arrow">↗</span>
           </a>
@@ -35,7 +35,7 @@ export default function Services() {
               
 
             </ul>
-            <a href="/personal-bookkeeping">
+            <a href="/personal-bookkeeping/">
               Explore accounting and bookkeeping<span>↗</span>
             </a>
           </article>
@@ -56,7 +56,7 @@ export default function Services() {
               
 
             </ul>
-            <a href="/financial-reporting">
+            <a href="/financial-reporting/">
               Explore financial planning and analysis<span>↗</span>
             </a>
           </article>
@@ -73,7 +73,7 @@ export default function Services() {
               <li>Property tax</li>
               
             </ul>
-            <a href="/sales-tax-filing">
+            <a href="/sales-tax-filing/">
               Explore tax filing and preparation<span>↗</span>
             </a>
           </article>
@@ -89,7 +89,7 @@ export default function Services() {
               <li>Inventory controls</li>
               
             </ul>
-            <a href="/inventory-management">
+            <a href="/inventory-management/">
               Explore inventory management<span>↗</span>
             </a>
           </article>
@@ -105,7 +105,7 @@ export default function Services() {
               <li>Wealth management: assets, debts and net worth in one view</li>
               
             </ul>
-            <a href="/personal-wealth-management">
+            <a href="/personal-wealth-management/">
               Explore personal finance<span>↗</span>
             </a>
           </article>

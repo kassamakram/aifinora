@@ -16,7 +16,7 @@ export default function FinalCTA() {
 
           </p>
           <div className="buttons">
-            <a className="btn btn-light" href="/contact-us">
+            <a className="btn btn-light" href="/contact-us/">
               Talk to Our Team ↗
             </a>
           </div>

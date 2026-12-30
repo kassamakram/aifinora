@@ -49,7 +49,7 @@ export default function AboutFAQ() {
               {faq.question === "Can AI Finora help if records and stock do not agree?" ? (
                 <p>
                   Yes. An{" "}
-                  <a href="/inventory-management" className="faq__inline-link">
+                  <a href="/inventory-management/" className="faq__inline-link">
                     inventory reconciliation
                   </a>{" "}
                   compares a physical count with the accounting records. Our team

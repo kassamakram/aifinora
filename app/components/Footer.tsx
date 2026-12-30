@@ -133,19 +133,19 @@ export default function Footer() {
           </div>
           <div>
             <h4>Explore</h4>
-            <Link href="/service">Our Services</Link>
-            <Link href="/become-our-partner">Become Our Partner</Link>
-            <Link href="/#results">FAQS</Link>
-            <Link href="/teams">Team</Link>
-            <Link href="/contact-us">Contact</Link>
+            <Link href="/service/">Our Services</Link>
+            <Link href="/become-our-partner/">Become Our Partner</Link>
+            <Link href="//#results">FAQS</Link>
+            <Link href="/teams/">Team</Link>
+            <Link href="/contact-us/">Contact</Link>
           </div>
           <div>
             <h4>Services</h4>
-            <Link href="/ask-finora">Ask Finora</Link>
-            <Link href="/pos-reconciliation">Pos Reconciliation</Link>
-            <Link href="/month-end-close-automation">Month End Close Automation</Link>
-            <Link href="/financial-reporting">Financial Reporting</Link>
-            <Link href="/project-cost-accounting">Project Cost Accounting</Link>
+            <Link href="/ask-finora/">Ask Finora</Link>
+            <Link href="/pos-reconciliation/">Pos Reconciliation</Link>
+            <Link href="/month-end-close-automation/">Month End Close Automation</Link>
+            <Link href="/financial-reporting/">Financial Reporting</Link>
+            <Link href="/project-cost-accounting/">Project Cost Accounting</Link>
           </div>
           <div className="footer-contact-col">
             <h4>Get in Touch</h4>
